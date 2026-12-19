@@ -26,6 +26,9 @@ window.LS = window.LS || {};
       document.head.appendChild(s);
     });
   LS.loadScript = loadScript;
+  /* Pinyin for Chinese text: pinyin-pro (MIT, free), loaded only when needed. */
+  LS.ensurePinyin = () => (window.pinyinPro ? Promise.resolve(true)
+    : loadScript('https://cdn.jsdelivr.net/npm/pinyin-pro@3/dist/index.js').then(() => !!window.pinyinPro, () => false));
 
   /* ───────────── Offline dictionary + lemmatiser ───────────── */
   const dicts = {};
@@ -80,6 +83,10 @@ window.LS = window.LS || {};
     const d = buildDict(lang);
     if (!d.size) return null;
     const w = word.toLowerCase();
+    if (lang === 'zh' || lang === 'ja') { // no inflection: the word or nothing
+      const e = d.get(w);
+      return e ? { entry: e, matched: w, exact: true } : null;
+    }
     for (const c of candidates(w)) if (d.has(c)) return { entry: d.get(c), matched: c, exact: c === w };
     // compound noun: longest known tail (Rosensorte → …sorte, Holzbrücke → Brücke)
     for (let i = 2; i < w.length - 3; i++) {
@@ -151,7 +158,7 @@ window.LS = window.LS || {};
   if (speech.supported) speechSynthesis.onvoiceschanged = () => {};
 
   /* ───────────── Local provider: free, on-device, honest ───────────── */
-  const TESS_LANG = { de: 'deu', en: 'eng', fr: 'fra', es: 'spa', vi: 'vie', it: 'ita' };
+  const TESS_LANG = { de: 'deu', en: 'eng', fr: 'fra', es: 'spa', vi: 'vie', it: 'ita', zh: 'chi_sim', ja: 'jpn' };
 
   const LocalProvider = {
     id: 'local',
@@ -162,13 +169,14 @@ window.LS = window.LS || {};
       if (hit) {
         const e = hit.entry;
         let gloss = e.gloss, note = e.note, glossSource = 'offline dictionary';
-        if (explain !== 'en') {
+        const gl = (LS.DICT_GLOSS || {})[lang] || 'en'; // language the dictionary is written in
+        if (explain !== gl) {
           const [g, n] = await Promise.all([
-            BrowserTranslator.translate(gloss, 'en', explain),
-            note ? BrowserTranslator.translate(note, 'en', explain) : null,
+            BrowserTranslator.translate(gloss, gl, explain),
+            note ? BrowserTranslator.translate(note, gl, explain) : null,
           ]);
           if (g) { gloss = g; glossSource = 'offline dictionary + browser translator'; }
-          else glossSource = 'offline dictionary (English — your browser has no built-in translator for ' + (LS.LANGUAGES[explain] || {}).name + ')';
+          else glossSource = 'offline dictionary (' + ((LS.LANGUAGES[gl] || {}).name || gl) + ' — your browser has no built-in translator for ' + (LS.LANGUAGES[explain] || {}).name + ')';
           if (n) note = n;
         }
         return {
@@ -210,6 +218,7 @@ window.LS = window.LS || {};
 
     /* DEMO: cloze questions built from the text itself. */
     async questions(text, level, { lang } = {}) {
+      if (lang === 'zh') return this.questionsZh(text, level);
       const sents = LS.text.sentences(text).filter((s) => s.split(/\s+/).length >= 5);
       const d = buildDict(lang || 'de');
       const qs = [];
@@ -226,6 +235,24 @@ window.LS = window.LS || {};
         qs.push({ q: s.replace(target, '_____'), en: 'Fill the gap with the word from the text.', options, answer: options.indexOf(target) });
       }
       return { questions: qs, source: 'cloze generator', live: false, d: !!d };
+    },
+
+    /* DEMO for Chinese: gap-fill with two-character words from the text. */
+    async questionsZh(text, level) {
+      const sents = LS.text.sentences(text, 'zh').filter((s) => s.length >= 8);
+      const pool = [...new Set(LS.text.words(text, 'zh').filter((w) => w.length >= 2))];
+      const qs = [];
+      for (const s of sents) {
+        if (qs.length >= Math.min(3, 1 + Math.floor(LS.levelIndex(level) / 2))) break;
+        const ws = LS.text.words(s, 'zh').filter((w) => w.length >= 2);
+        if (!ws.length) continue;
+        const target = ws[Math.floor(ws.length / 2)];
+        const distract = pool.filter((p) => p !== target).sort(() => Math.random() - 0.5).slice(0, 2);
+        if (distract.length < 2) continue;
+        const options = [target, ...distract].sort(() => Math.random() - 0.5);
+        qs.push({ q: s.replace(target, '_____'), en: 'Fill the gap with the word from the text.', options, answer: options.indexOf(target) });
+      }
+      return { questions: qs, source: 'cloze generator', live: false };
     },
 
     async ocr(image, lang, onProgress = () => {}) {

@@ -778,3 +778,24 @@ body.cam-open { overflow: hidden; }
 .fc-crop b[data-h="tr"] { right: -14px; top: -14px; cursor: nesw-resize; } .fc-crop b[data-h="tr"]::after { right: 10px; top: 10px; border-left: 0; border-bottom: 0; }
 .fc-crop b[data-h="bl"] { left: -14px; bottom: -14px; cursor: nesw-resize; } .fc-crop b[data-h="bl"]::after { left: 10px; bottom: 10px; border-right: 0; border-top: 0; }
 .fc-crop b[data-h="br"] { right: -14px; bottom: -14px; cursor: nwse-resize; } .fc-crop b[data-h="br"]::after { right: 10px; bottom: 10px; border-left: 0; border-top: 0; }
+
+/* ───────── Chinese: characters, pinyin above, or pinyin only ───────── */
+:lang(zh) { font-family: "Songti SC", "STSong", "Noto Serif SC", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", var(--serif, Georgia), serif; }
+.text.zh { font-size: 1.28rem; line-height: 2; letter-spacing: 0.02em; }
+.text.zh[data-script="ruby"], #cmp.zh[data-script="ruby"] { line-height: 2.6; }
+.text.zh[data-script="pinyin"], #cmp.zh[data-script="pinyin"] { font-family: var(--serif, Georgia), serif; letter-spacing: 0; line-height: 1.9; font-size: 1.18rem; }
+.zh ruby { ruby-position: over; ruby-align: center; }
+.zh rt, .q-text rt, .opts rt, .script-pick rt { font-family: var(--sans); font-size: 0.5em; letter-spacing: 0; color: var(--ink-2); font-weight: 500; }
+.zh .w { padding: 0 0.04em; border-radius: 4px; }
+.text.zh .tr { font-size: 1rem; line-height: 1.6; letter-spacing: 0; }
+.script-pick { display: inline-flex; gap: 0; margin: 0.4rem 0 1.2rem; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: var(--card); }
+.script-pick button { border: 0; background: transparent; padding: 0.45rem 0.95rem; min-height: 40px; border-radius: 999px; font-size: 0.95rem; color: var(--ink); cursor: pointer; font-family: "Songti SC", "STSong", "Noto Serif SC", serif; line-height: 1.6; }
+.script-pick button[data-script="pinyin"] { font-family: var(--sans); }
+.script-pick button[aria-checked="true"] { background: var(--ink); color: var(--paper-2); }
+.script-pick button[aria-checked="true"] rt { color: var(--paper-2); opacity: 0.8; }
+.script-pick button:focus-visible { outline: 2px solid var(--rose-deep); outline-offset: 2px; }
+.compare .row .script-pick { margin: 0 0 0 0.6rem; }
+.wc-py { display: block; font-family: var(--sans); font-size: 0.95rem; color: var(--rose-deep); letter-spacing: 0.02em; margin-top: 0.1rem; }
+.vcard .wc-py { display: inline; margin-left: 0.5rem; }
+.ch-title:lang(zh), .bookpage h1:lang(zh) { letter-spacing: 0.06em; }
+.text.zh > .para:first-child::first-letter, .text.zh > .pair:first-child > .para::first-letter { float: none; font-size: inherit; font-family: inherit; line-height: inherit; padding: 0; color: inherit; }

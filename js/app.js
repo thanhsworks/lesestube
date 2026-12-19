@@ -47,6 +47,44 @@
     });
   }
 
+  /* Text that exists in several languages (titleEn / titleVi, blurb / blurbVi …): pick the explanation language. */
+  function pick(o, key) {
+    if (!o) return '';
+    const ex = set().explain, cap = ex.charAt(0).toUpperCase() + ex.slice(1);
+    return o[key + cap] || o[key + 'En'] || (key === 'blurb' ? o.blurb : '') || o[key + 'Vi'] || '';
+  }
+  const ZH_NUM = ['一', '二', '三', '四', '五', '六', '七', '八', '九', '十'];
+  const chLabel = (lang, n) => (lang === 'zh' ? `第${ZH_NUM[n - 1] || n}章` : lang === 'de' ? `Kapitel ${n}` : `Chapter ${n}`);
+  const PRAISE = {
+    de: { right: 'Richtig! ✓', all: 'Wunderbar!', some: 'Gut gemacht!', none: 'Weiter so!' },
+    zh: { right: '答对了！✓', all: '太棒了！', some: '做得好！', none: '加油！' },
+  };
+  const praise = (k) => (PRAISE[(R.book && R.book.lang) || set().learn] || PRAISE.de)[k];
+  const storiesFor = (lang) => LS.STORIES.filter((b) => (b.lang || 'de') === lang);
+
+  /* Chinese can be shown as characters, characters with pinyin above, or pinyin only. */
+  function scriptPick() {
+    const cur = set().zhScript || 'ruby';
+    const opts = [['hanzi', '汉字'], ['ruby', '<ruby>汉<rt>hàn</rt></ruby><ruby>字<rt>zì</rt></ruby>'], ['pinyin', 'pīnyīn']];
+    return `<div class="script-pick" role="radiogroup" aria-label="How to show Chinese">${opts.map(([k, l]) =>
+      `<button type="button" role="radio" data-script="${k}" aria-checked="${k === cur}" title="${{ hanzi: 'Characters only', ruby: 'Pinyin above the characters', pinyin: 'Pinyin only' }[k]}">${l}</button>`).join('')}</div>`;
+  }
+  function bindScriptPick(root, redraw) {
+    $$('[data-script]', root).forEach((b) => (b.onclick = async () => {
+      S.setting('zhScript', b.dataset.script);
+      T.script = b.dataset.script;
+      $$('[data-script]', root).forEach((x) => x.setAttribute('aria-checked', x === b));
+      if (b.dataset.script !== 'hanzi' && !(await LS.ensurePinyin())) LS.toast('Pinyin needs an internet connection the first time.');
+      redraw();
+    }));
+  }
+  /* Draw now; if pinyin is wanted but not loaded yet, draw again once it is. */
+  function withPinyin(lang, redraw) {
+    if (lang !== 'zh') return;
+    T.script = set().zhScript || 'ruby';
+    if (T.script !== 'hanzi' && !window.pinyinPro) LS.ensurePinyin().then((ok) => ok && redraw());
+  }
+
   const lvlRange = (book) => (book.kind === 'story' ? 'A1 – C2' : 'Your text');
   const langName = (c) => (LS.LANGUAGES[c] || {}).name || c;
 
@@ -96,8 +134,8 @@
     return `<a class="book" href="${href}" style="--tint:${book.tint || '#e8d9bf'}">
       <div class="cover">${coverHTML(book)}<span class="spine"></span>${book.kind === 'story' ? `<span class="cover-lvl" title="Reading level">${(pr && pr.level) || set().level}</span>` : ''}${pr ? `<span class="cover-tag">${done >= n ? 'Read ✓' : 'Continue'}</span>` : ''}</div>
       <div class="book-meta">
-        <h3>${esc(book.title)}</h3>
-        <p class="sub">${esc(book.titleEn || book.author || '')}</p>
+        <h3 translate="no">${esc(book.title)}</h3>
+        <p class="sub">${esc(pick(book, 'title') || book.author || '')}</p>
       </div></a>`;
   }
 
@@ -196,6 +234,15 @@
       </button>`).join('')}
     </div>`;
   }
+  /* The Chinese stories are written for Vietnamese speakers, so learning Chinese
+   * switches explanations to Vietnamese (and back again when you leave). */
+  function setLearn(code) {
+    const s = set();
+    if (code === 'zh' && s.explain !== 'vi') { s.explainBefore = s.explain; s.explain = 'vi'; }
+    else if (code !== 'zh' && s.learn === 'zh' && s.explainBefore) { s.explain = s.explainBefore; delete s.explainBefore; }
+    s.learn = code;
+    S.save();
+  }
   function bindFlagMenu(view) {
     const btn = $('#flagbtn', view), menu = $('.flag-menu', view);
     if (!btn || !menu) return;
@@ -214,7 +261,7 @@
       const b = e.target.closest('[data-learn]');
       if (!b || b.disabled) return;
       open(false);
-      if (b.dataset.learn !== set().learn) { S.setting('learn', b.dataset.learn); updateChip(); route(); }
+      if (b.dataset.learn !== set().learn) { setLearn(b.dataset.learn); updateChip(); route(); }
     };
     const outside = () => open(false);
     const onKey = (e) => { if (e.key === 'Escape' && !menu.hidden) { open(false); btn.focus(); } };
@@ -225,16 +272,17 @@
 
   /* Home-page animation: an open storybook whose pages keep turning. Pure CSS; still under reduced motion. */
   function flipBook() {
+    const zh = set().learn === 'zh';
     const pics = ['rosenhaus', 'mila-tea', 'little-chef', 'pip-candle', 'tulips', 'witch-reading'];
     const page = (img, title) => `<div class="fb-page">${img ? `<img src="assets/img/${img}.jpg" alt="">` : ''}${title ? `<b>${title}</b>` : ''}<i></i></div>`;
     const leaves = [0, 1, 2].map((i) => `<div class="fb-leaf" style="--i:${i}">
-      <div class="fb-face fb-front">${page(pics[i * 2], ['Kapitel 1', 'Kapitel 2', 'Kapitel 3'][i])}</div>
+      <div class="fb-face fb-front">${page(pics[i * 2], chLabel(set().learn, i + 1))}</div>
       <div class="fb-face fb-back">${page(pics[i * 2 + 1], '')}</div></div>`).join('');
     return `<div class="flipbook" role="img" aria-label="An open storybook with its pages turning">
       <div class="fb-wash"></div>
       <div class="fb-book">
         <div class="fb-cover"></div>
-        <div class="fb-left">${page('cherry-picnic', 'Es war einmal …')}</div>
+        <div class="fb-left">${page('cherry-picnic', zh ? '从前……' : 'Es war einmal …')}</div>
         <div class="fb-right">${page('', '')}</div>
         ${leaves}
       </div>
@@ -259,7 +307,7 @@
     view.innerHTML = `
       <section class="hero">
         <div class="hero-text">
-          <h1>Read <span class="flag-pick"><button class="flag-rot" id="flagbtn" type="button" aria-haspopup="menu" aria-expanded="false" aria-label="Learning ${L}. Change language" title="Learning ${L} · change"><span class="flag-card">${flagSVG(s.learn)}</span></button></span> stories <em>at your level.</em></h1>
+          <h1>${set().explain === 'vi' ? 'Đọc truyện' : 'Read'} <span class="flag-pick"><button class="flag-rot" id="flagbtn" type="button" aria-haspopup="menu" aria-expanded="false" aria-label="Learning ${L}. Change language" title="Learning ${L} · change"><span class="flag-card">${flagSVG(s.learn)}</span></button></span>${set().explain === 'vi' ? '' : ' stories'} <em>${set().explain === 'vi' ? 'hợp trình độ của bạn.' : 'at your level.'}</em></h1>
           ${flagMenu(s.learn)}
           <p class="lede">Learn by reading what you like ❤️ Choose a story, or add your own book.</p>
           <div class="row"><button type="button" class="btn big" id="to-stories">Start reading ${icon('arrow')}</button><a class="btn big accent" href="#/add">${icon('upload')} Add a book</a></div>
@@ -277,9 +325,9 @@
       <section class="shelf" id="stories" tabindex="-1">
         <header class="shelf-head"><h2>What do you feel like reading?</h2></header>
         <div class="moods" role="group" aria-label="Filter stories by mood">${['All', '❤️ Favourites', ...MOODS].map((m, i) => `<button type="button" data-mood="${m}" aria-pressed="${i === 0}">${m}</button>`).join('')}</div>
-        <div class="books" id="story-books">${LS.STORIES.map((b) => {
+        <div class="books" id="story-books">${storiesFor(s.learn).map((b) => {
             const fav = !!(st().favs || {})[b.id];
-            return `<div class="book-item" data-id="${b.id}">${bookCard({ ...b, kind: 'story' })}<button type="button" class="fav" aria-pressed="${fav}" aria-label="${fav ? 'Remove' : 'Add'} “${esc(b.title)}” ${fav ? 'from' : 'to'} your favourites" title="${fav ? 'In your favourites' : 'Add to favourites'}">${fav ? '❤️' : '🤍'}</button></div>`;
+            return `<div class="book-item" data-id="${b.id}" data-base="${b.base || b.id}">${bookCard({ ...b, kind: 'story' })}<button type="button" class="fav" aria-pressed="${fav}" aria-label="${fav ? 'Remove' : 'Add'} “${esc(b.title)}” ${fav ? 'from' : 'to'} your favourites" title="${fav ? 'In your favourites' : 'Add to favourites'}">${fav ? '❤️' : '🤍'}</button></div>`;
           }).join('')}
           <a class="book add-card" href="#/add"><div class="cover"><div><span class="add-heart" aria-hidden="true">❤️</span><strong>Not your kind of story?</strong><span>Add a book you like and read it at your level.</span></div></div><div class="book-meta"><h3>Add your own book</h3><p class="sub">Novel, comic, recipe…</p></div></a>
         </div>
@@ -297,7 +345,7 @@
     bindLevelBar($('.lvbar', view));
     bindFlagMenu(view);
     const cards = $$('#story-books .book-item', view);
-    cards.forEach((c) => { c.dataset.moods = (STORY_MOODS[c.dataset.id] || []).join('|'); });
+    cards.forEach((c) => { c.dataset.moods = (STORY_MOODS[c.dataset.base] || []).join('|'); });
     let mood = 'All';
     const applyMood = () => {
       const favs = st().favs || {};
@@ -360,9 +408,9 @@
           <div class="big-cover">${coverHTML(book)}<span class="spine"></span></div>
           <div class="bookpage-info">
             <p class="eyebrow">${book.kind === 'story' ? 'Lesestube original · ' + langName(book.lang) : 'My book · ' + esc(book.source || 'import')}</p>
-            <h1>${esc(book.title)}</h1>
-            ${book.titleEn ? `<p class="sub">${esc(book.titleEn)}</p>` : ''}
-            ${book.blurb ? `<p class="lede">${esc(book.blurb)}</p>` : ''}
+            <h1 translate="no" lang="${book.lang}">${esc(book.title)}</h1>
+            ${pick(book, 'title') ? `<p class="sub">${esc(pick(book, 'title'))}</p>` : ''}
+            ${pick(book, 'blurb') ? `<p class="lede">${esc(pick(book, 'blurb'))}</p>` : ''}
             ${book.kind === 'story' ? `<div class="hero-level"><span>Read at</span>${levelPills(lvl)}</div>
               <p class="level-blurb">${LS.LEVEL_INFO[lvl].blurb}</p>` : ''}
             <div class="row">
@@ -372,7 +420,7 @@
             <ol class="chapters">${chs.map((c, i) => `
               <li><a href="#/read/${id}/${i}">
                 ${c.art ? `<img src="${c.art}" alt="">` : `<span class="num">${i + 1}</span>`}
-                <span><strong>${esc(c.title)}</strong>${c.titleEn ? `<em>${esc(c.titleEn)}</em>` : ''}</span>
+                <span><strong translate="no" lang="${book.lang}">${esc(c.title)}</strong>${pick(c, 'title') ? `<em>${esc(pick(c, 'title'))}</em>` : ''}</span>
                 ${p.done && p.done[i] ? `<span class="check" title="Completed">${icon('check')}</span>` : ''}
               </a></li>`).join('')}</ol>
           </div>
@@ -524,13 +572,15 @@
     });
     const chap = book.chapters[ch];
     const isStory = book.kind === 'story';
+    const lang = book.lang || set().learn;
+    T.lang = lang;
 
     view.innerHTML = `
       <div class="reader">
         <div class="rbar">
           <a class="iconbtn" href="${isStory ? '#/' : '#/book/' + id}" title="Back to library" aria-label="Back">${icon('back')}</a>
           <div class="rbar-title">
-            <strong>${esc(book.title)}</strong>
+            <strong translate="no">${esc(book.title)}</strong>
             <select id="chsel" aria-label="Chapter">${book.chapters.map((c, i) => `<option value="${i}" ${i === ch ? 'selected' : ''}>${i + 1}. ${esc(c.title)}</option>`).join('')}</select>
           </div>
           <div class="rbar-levels"><span class="rbar-label">Level</span>${isStory
@@ -546,9 +596,10 @@
 
         <article class="page" lang="${book.lang || set().learn}">
           ${chap.art ? `<figure class="ch-art"><img src="${chap.art}" alt=""></figure>` : ''}
-          <p class="ch-num">Kapitel ${ch + 1} <span>of ${book.chapters.length}</span></p>
-          <h1 class="ch-title">${esc(chap.title)}</h1>
-          ${chap.titleEn ? `<p class="ch-sub">${esc(chap.titleEn)}</p>` : ''}
+          <p class="ch-num">${chLabel(lang, ch + 1)} <span>of ${book.chapters.length}</span></p>
+          <h1 class="ch-title" translate="no">${esc(chap.title)}</h1>
+          ${pick(chap, 'title') ? `<p class="ch-sub">${esc(pick(chap, 'title'))}</p>` : ''}
+          ${lang === 'zh' ? scriptPick() : ''}
           ${set().tipSeen ? '' : `<div class="coach" id="coach">
             <p><strong>How to read here</strong></p>
             <ul><li>${icon('star')} <b>Tap any word</b> to see what it means.</li>
@@ -557,7 +608,7 @@
             <button class="btn sm" id="coach-ok">Got it</button></div>`}
           <div id="adapt-note"></div>
           <div id="tr-note"></div>
-          <div class="text" id="text"></div>
+          <div class="text${lang === 'zh' ? ' zh' : ''}" id="text" translate="no"></div>
           <div class="legend" id="legend"></div>
           <section class="quiz" id="quiz"></section>
           <nav class="ch-nav">
@@ -569,6 +620,8 @@
 
     renderText();
     renderQuiz();
+    withPinyin(lang, () => { if (R.id === id && R.ch === ch) keepPlace(renderText); });
+    bindScriptPick(view, () => { keepPlace(renderText); renderQuiz(); });
 
     $('#chsel').onchange = (e) => (location.hash = `#/read/${id}/${e.target.value}`);
     $$('[data-rl]', view).forEach((b) => (b.onclick = () => switchLevel(b.dataset.rl)));
@@ -631,9 +684,10 @@
     let si = 0;
     const tr = !!set().showTr;
     $('#text').classList.toggle('with-tr', tr);
+    $('#text').dataset.script = T.lang === 'zh' ? T.script : '';
     $('#text').innerHTML = paras()
       .map((p, pi) => {
-        const para = `<p class="para" data-p="${pi}">${T.sentences(p).map((s) => `<span class="s" data-s="${si++}">${T.tokenize(s, cls)}</span>`).join(' ')}</p>`;
+        const para = `<p class="para" data-p="${pi}">${T.sentences(p).map((s) => `<span class="s" data-s="${si++}" data-t="${esc(T.plain(s))}">${T.tokenize(s, cls)}</span>`).join(T.isCJK(T.lang) && T.script !== 'pinyin' ? '' : ' ')}</p>`;
         return tr ? `<div class="pair">${para}<p class="tr" data-tr="${pi}" lang="${set().explain}"><span class="muted">Translating…</span></p></div>` : para;
       })
       .join('');
@@ -658,15 +712,17 @@
     let out = trCache.get(key), info = '', live = true;
     if (!out) {
       const chap = book.chapters[ch];
-      const lvEn = book.kind === 'story' && chap.en && chap.en[R.level];
-      if (lvEn) {
-        out = lvEn.slice();
+      const own = book.kind === 'story' && to !== from && chap[to] && chap[to][R.level];
+      const base = book.kind === 'story' && ['en', 'vi'].find((l) => l !== from && chap[l] && chap[l][R.level]);
+      if (own) {
+        out = own.slice();
         info = `Hand-written translation of the ${R.level} text, paragraph by paragraph.`;
-        if (to !== 'en') {
-          const t = await Promise.all(out.map((x) => LS.Smart.translate(x, 'en', to)));
-          if (t.every(Boolean)) { out = t.map((x) => x.text); info = `Translated into ${langName(to)} on your device from the hand-written English.`; }
-          else info = `Shown in English: your browser has no built-in translator for ${langName(to)}.`;
-        }
+      } else if (base && to !== from) {
+        out = chap[base][R.level].slice();
+        info = `Hand-written translation of the ${R.level} text, paragraph by paragraph.`;
+        const t = await Promise.all(out.map((x) => LS.Smart.translate(x, base, to)));
+        if (t.every(Boolean)) { out = t.map((x) => x.text); info = `Translated into ${langName(to)} on your device from the hand-written ${langName(base)}.`; }
+        else info = `Shown in ${langName(base)}: your browser has no built-in translator for ${langName(to)}.`;
       } else if (to === from) {
         out = src.slice(); info = 'Your explanation language is the same as the book’s language.';
       } else {
@@ -766,7 +822,8 @@
     $$('.w.active').forEach((x) => x.classList.remove('active'));
     w.classList.add('active');
     const word = w.dataset.w;
-    const sentence = (w.closest('.s') || w.parentElement).textContent.trim();
+    const sEl = w.closest('.s');
+    const sentence = sEl ? sEl.dataset.t : (T.isCJK(T.lang) ? w.dataset.w : w.parentElement.textContent.trim());
     const lang = (R.book && R.book.lang) || set().learn;
     openWordCard(w, word, sentence, lang, (R.book && R.book.title) || '', R.id);
   }
@@ -780,14 +837,15 @@
     card.classList.add('open');
     placeCard(card, anchor);
     const level = R.level || set().level;
-    const r = await LS.Smart.lookup(word, { lang, explain: set().explain, sentence, level });
+    const [r] = await Promise.all([LS.Smart.lookup(word, { lang, explain: set().explain, sentence, level }), lang === 'zh' ? LS.ensurePinyin() : null]);
+    const py = lang === 'zh' && window.pinyinPro ? T.pinyin(r.lemma || word) : '';
     const saved = S.hasWord(r.lemma || word);
     const posLabel = r.pos ? (r.pos.startsWith('n') ? 'noun' : POS[r.pos] || r.pos) : '';
-    const art = r.pos && ART[r.pos];
-    const exHTML = esc(sentence).replace(new RegExp(`(^|[^\\p{L}])(${word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})(?=[^\\p{L}]|$)`, 'u'), '$1<b>$2</b>');
+    const art = lang === 'de' && r.pos && ART[r.pos];
+    const exHTML = lang === 'zh' ? esc(sentence).replace(esc(word), '<b>$&</b>') : esc(sentence).replace(new RegExp(`(^|[^\\p{L}])(${word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})(?=[^\\p{L}]|$)`, 'u'), '$1<b>$2</b>');
     card.innerHTML = `
       <div class="wc-head">
-        <div class="wc-word">${art ? `<span class="wc-art ${r.pos.slice(2)}">${art}</span>` : ''}<strong>${esc(r.lemma || word)}</strong>
+        <div class="wc-word">${art ? `<span class="wc-art ${r.pos.slice(2)}">${art}</span>` : ''}<strong translate="no" lang="${lang}">${esc(r.lemma || word)}</strong>${py ? `<span class="wc-py">${esc(py)}</span>` : ''}
           ${r.lemma && r.lemma.toLowerCase() !== word.toLowerCase() ? `<span class="wc-form">from “${esc(word)}”</span>` : ''}</div>
         <div class="wc-tags">${posLabel ? `<span class="tag">${posLabel}</span>` : ''}${r.level ? `<span class="tag lvl">${r.level}</span>` : ''}
           <button class="iconbtn sm" data-x title="Close">${icon('x')}</button></div>
@@ -799,7 +857,7 @@
         : `<p class="wc-note">Not in the offline sample dictionary yet${LS.Smart.hasBrowserTranslator() ? ', and your browser’s translator couldn’t help' : ''}.
            ${LS.Smart.hasBrowserTranslator() ? '' : 'In Chrome, the built-in translator fills these gaps automatically.'}
            <a href="https://${lang}.wiktionary.org/wiki/${encodeURIComponent(word)}" target="_blank" rel="noopener">Look it up on Wiktionary ↗</a></p>`}
-      <blockquote class="wc-ex"><span class="label">In this story</span>${exHTML}
+      <blockquote class="wc-ex"><span class="label">In this story</span><span translate="no" lang="${lang}">${exHTML}</span>
         <button class="link sm" data-trs>${icon('translate')} Translate sentence</button><span class="wc-trs"></span></blockquote>
       <div class="wc-actions">
         <button class="btn ghost sm" data-say>${icon('sound')} Hear it</button>
@@ -866,6 +924,10 @@
     drawQuiz(qs, live, level);
   }
 
+  const hintLang = (q) => (q[set().explain] ? set().explain : q.en ? 'en' : 'vi');
+  /* Quiz text in Chinese follows the pinyin setting, without tappable words. */
+  const quizText = (t) => (T.lang === 'zh' && T.script !== 'hanzi' && window.pinyinPro
+    ? T.tokenize(t, null).replace(/<span class="w" data-w="[^"]*">/g, '<span>') : esc(T.plain(t)));
   function drawQuiz(qs, live, level) {
     const box = $('#quiz');
     const band = LS.band(level);
@@ -875,15 +937,17 @@
       <header><h2>Check your understanding</h2>${live ? '' : badge('demo')}<span class="tag">${bandName} questions · ${level}</span></header>
       ${qs.map((q, i) => `
         <div class="q" data-q="${i}">
-          <p class="q-text">${i + 1}. ${esc(q.q)}</p>
-          <p class="q-hint" data-hint="${i}">${esc(q.en || '')}</p>
-          <div class="opts">${q.options.map((o, j) => `<button data-o="${j}">${esc(o)}</button>`).join('')}</div>
+          <p class="q-text">${i + 1}. <span translate="no" lang="${T.lang}">${quizText(q.q)}</span></p>
+          <p class="q-hint" data-hint="${i}" data-from="${hintLang(q)}">${esc(q[hintLang(q)] || '')}</p>
+          <div class="opts" translate="no" lang="${T.lang}">${q.options.map((o, j) => `<button data-o="${j}">${quizText(o)}</button>`).join('')}</div>
           <p class="q-fb"></p>
         </div>`).join('')}
       <div class="q-result"></div>`;
-    if (set().explain !== 'en') {
-      $$('[data-hint]', box).forEach(async (el) => { const t = await LS.Smart.translate(el.textContent, 'en', set().explain); if (t) el.textContent = t.text; });
-    }
+    $$('[data-hint]', box).forEach(async (el) => {
+      if (el.dataset.from === set().explain || !el.textContent) return;
+      const t = await LS.Smart.translate(el.textContent, el.dataset.from, set().explain);
+      if (t) el.textContent = t.text;
+    });
     const answers = {};
     $$('.q', box).forEach((qel) => {
       const i = +qel.dataset.q;
@@ -893,7 +957,7 @@
         answers[i] = ok;
         b.classList.add(ok ? 'right' : 'wrong');
         if (!ok) $(`[data-o="${qs[i].answer}"]`, qel).classList.add('right');
-        $('.q-fb', qel).textContent = ok ? 'Richtig! ✓' : 'Not quite — the right answer is highlighted.';
+        $('.q-fb', qel).textContent = ok ? praise('right') : 'Not quite — the right answer is highlighted.';
         if (Object.keys(answers).length === qs.length) {
           const score = Object.values(answers).filter(Boolean).length;
           const p = S.progress(R.id);
@@ -901,7 +965,7 @@
           p.done[R.ch] = true;
           S.touch(R.id, {});
           $('.q-result', box).innerHTML = `<div class="celebrate"><img src="assets/img/cats-roses.jpg" alt=""><div>
-            <h3>${score === qs.length ? 'Wunderbar!' : score ? 'Gut gemacht!' : 'Weiter so!'}</h3>
+            <h3 translate="no">${praise(score === qs.length ? 'all' : score ? 'some' : 'none')}</h3>
             <p>${score} of ${qs.length} correct at ${level}. Chapter marked as read.</p>
             ${R.book.kind === 'story' && level !== 'C2' && score === qs.length ? `<button class="btn ghost sm" id="up">Try this chapter at ${LS.LEVELS[LS.levelIndex(level) + 1]}</button>` : ''}
           </div></div>`;
@@ -977,7 +1041,7 @@
       this.idx = i; this.mark();
       let started = false;
       const t0 = Date.now();
-      LS.Smart.speech.speak(ss[i].textContent, {
+      LS.Smart.speech.speak(ss[i].dataset.t || ss[i].textContent, {
         lang: (R.book && R.book.lang) || set().learn, rate: set().rate, voiceURI: set().voice,
         onstart: () => { started = true; },
         onend: () => {
@@ -1009,10 +1073,12 @@
     let right = LS.LEVELS[Math.min(5, LS.levelIndex(left) + 1)];
     if (right === left) left = 'C1';
     R.book = book; R.id = id; R.ch = ch; R.level = left;
+    T.lang = book.lang;
 
     const draw = () => {
       const chap = book.chapters[ch];
       const A = chap.text[left], B = chap.text[right];
+      $('#cmp').dataset.script = book.lang === 'zh' ? T.script : '';
       const sa = T.stats(A), sb = T.stats(B);
       const tok = (parts, cls) => parts.map((x) => (/^\s+$/.test(x.t) ? x.t : x.op === 'same' ? T.tokenize(x.t) : `<mark class="${cls}">${T.tokenize(x.t)}</mark>`)).join('');
       $('#cmp').innerHTML = `
@@ -1028,15 +1094,17 @@
     view.innerHTML = `
       <section class="compare">
         <a class="back" href="#/read/${id}/${ch}">${icon('back')} Back to reading</a>
-        <header><p class="eyebrow">${esc(book.title)} · Kapitel ${ch + 1}</p><h1>Compare levels</h1>
+        <header><p class="eyebrow"><span translate="no">${esc(book.title)} · ${chLabel(book.lang, ch + 1)}</span></p><h1>Compare levels</h1>
           <p class="lede">Same story, same paragraphs. <mark class="del">Struck words</mark> appear only on the left, <mark class="add">highlighted words</mark> are new on the right. Tap any word to look it up.</p>
-          <div class="row"><select id="cmpch">${book.chapters.map((c, i) => `<option value="${i}" ${i === ch ? 'selected' : ''}>${i + 1}. ${esc(c.title)}</option>`).join('')}</select></div>
+          <div class="row"><select id="cmpch" translate="no">${book.chapters.map((c, i) => `<option value="${i}" ${i === ch ? 'selected' : ''}>${i + 1}. ${esc(c.title)}</option>`).join('')}</select>${book.lang === 'zh' ? scriptPick() : ''}</div>
         </header>
-        <div id="cmp" lang="${book.lang}"></div>
+        <div id="cmp" class="${book.lang === 'zh' ? 'zh' : ''}" lang="${book.lang}" translate="no"></div>
       </section>`;
     $('#cmpch').onchange = (e) => (location.hash = `#/compare/${id}/${e.target.value}`);
     $('#cmp').addEventListener('click', onWordClick);
     draw();
+    withPinyin(book.lang, draw);
+    bindScriptPick(view, draw);
   }
 
   /* ═══════════════ VOCABULARY ═══════════════ */
@@ -1053,14 +1121,15 @@
         ${v.length ? '' : `<div class="empty"><img src="assets/img/winter-cat.jpg" alt=""><div><h3>No words yet</h3><p>Open a story, tap a word you don’t know, and press “Save word”.</p></div></div>`}
         <div class="vocab-list">${v.map((w) => `
           <article class="vcard ${w.box >= 3 ? 'known' : ''}">
-            <div class="v-top"><div>${ART[w.pos] ? `<span class="wc-art ${w.pos.slice(2)}">${ART[w.pos]}</span>` : ''}<strong>${esc(w.lemma)}</strong></div>
+            <div class="v-top"><div>${(w.lang || 'de') === 'de' && ART[w.pos] ? `<span class="wc-art ${w.pos.slice(2)}">${ART[w.pos]}</span>` : ''}<strong translate="no" lang="${w.lang || 'de'}">${esc(w.lemma)}</strong>${w.lang === 'zh' ? `<span class="wc-py" data-py="${esc(w.lemma)}"></span>` : ''}</div>
               <div class="v-acts"><button class="iconbtn sm" data-say="${esc(w.lemma)}" data-lang="${w.lang || 'de'}" title="Hear it">${icon('sound')}</button><button class="iconbtn sm" data-del="${esc(w.lemma)}" title="Remove">${icon('trash')}</button></div></div>
             <p class="v-tr">${esc(w.translation)}</p>
-            ${w.example ? `<p class="v-ex">“${esc(w.example)}”</p>` : ''}
+            ${w.example ? `<p class="v-ex" translate="no" lang="${w.lang || 'de'}">“${esc(w.example)}”</p>` : ''}
             <p class="tiny">${esc(w.bookTitle || '')}${w.level ? ' · ' + w.level : ''} · ${'●'.repeat(Math.min(3, w.box || 0))}${'○'.repeat(3 - Math.min(3, w.box || 0))}</p>
           </article>`).join('')}</div>
       </section>`;
     $$('[data-del]', view).forEach((b) => (b.onclick = () => { S.removeWord(b.dataset.del); renderVocab(); updateVocabCount(); }));
+    if (v.some((w) => w.lang === 'zh')) LS.ensurePinyin().then((ok) => ok && $$('[data-py]', view).forEach((el) => (el.textContent = T.pinyin(el.dataset.py))));
     $$('[data-say]', view).forEach((b) => (b.onclick = () => LS.Smart.speech.speak(b.dataset.say, { lang: b.dataset.lang, rate: set().rate, voiceURI: set().voice })));
     const csv = $('#csv');
     if (csv) csv.onclick = () => {
@@ -1294,7 +1363,7 @@
           <strong>Drop a file here or choose one</strong>
           <span class="muted">PDF · EPUB · TXT · JPG · PNG (several images = several pages)</span>
         </label>
-        <p class="center"><button class="link" id="sample">…or try a sample: “Die Sterntaler” (Brothers Grimm, public domain)</button></p>
+        ${lang === 'de' ? '<p class="center"><button class="link" id="sample">…or try a sample: “Die Sterntaler” (Brothers Grimm, public domain)</button></p>' : ''}
         <div id="up-status"></div>
         <div id="up-result"></div>
       </section>`;
@@ -1303,7 +1372,7 @@
     ['dragleave', 'drop'].forEach((ev) => drop.addEventListener(ev, () => drop.classList.remove('over')));
     drop.addEventListener('drop', (e) => { e.preventDefault(); handle([...e.dataTransfer.files]); });
     $('#file').onchange = (e) => handle([...e.target.files]);
-    $('#sample').onclick = async () => {
+    if ($('#sample')) $('#sample').onclick = async () => {
       handle([new File([LS.SAMPLE_TEXT || ''], 'Die Sterntaler.txt', { type: 'text/plain' })]);
     };
 
@@ -1350,7 +1419,7 @@
           </div>
         </div>`;
       $('#savebook').onclick = () => {
-        const chapters = isImg ? T.chapters($('#raw').value, 'Seite') : r.chapters;
+        const chapters = isImg ? T.chapters($('#raw').value, lang === 'zh' ? '部分' : 'Seite') : r.chapters;
         if (!chapters.length) return LS.toast('No text to save.');
         const book = { id: 'u' + Date.now().toString(36), title: $('#bt').value.trim() || 'Mein Buch', author: $('#ba').value.trim(), lang, source: r.source, chapters };
         try { S.saveBook(book); } catch { return LS.toast('This book is too large for browser storage. Try a smaller file.', 4000); }
@@ -1397,7 +1466,7 @@
         const m = modal(`
       ${first ? `<img class="modal-art" src="assets/img/paper-boat.jpg" alt="">` : ''}
       <div class="modal-body">
-        <h2>${first ? 'Learn German by reading stories' : 'Settings'}</h2>
+        <h2>${first ? `Learn ${langName(s.learn)} by reading stories` : 'Settings'}</h2>
         ${first ? '<p class="lede">Every story here is written at six levels. Choose yours, then tap any word you don’t know while you read.</p>' : ''}
         <div class="field-grid">
           <label class="field">I’m learning<select id="s-learn">${opt((l) => l.learnable, s.learn)}<optgroup label="Coming soon">${Object.entries(LS.LANGUAGES).filter(([, l]) => !l.learnable).map(([c, l]) => `<option disabled>${l.name}</option>`).join('')}</optgroup></select></label>
@@ -1420,6 +1489,7 @@
         <div class="row end"><button class="btn" id="s-done">${first ? 'Start reading' : 'Done'}</button></div>
       </div>`, { onClose: () => { if (first) { S.setting('onboarded', true); } } });
     let lvl = s.level;
+    const explain0 = s.explain;
     $$('[data-sl]', m.el).forEach((b) => (b.onclick = () => {
       lvl = b.dataset.sl;
       $$('[data-sl]', m.el).forEach((x) => { x.classList.toggle('on', x === b); x.setAttribute('aria-checked', x === b); });
@@ -1427,7 +1497,10 @@
     const reset = $('#s-reset', m.el);
     if (reset) reset.onclick = async () => { if (await ask('Erase progress, vocabulary and your books from this device? This cannot be undone.', 'Erase everything')) { S.reset(); location.hash = '#/'; route(); updateChip(); } };
     $('#s-done', m.el).onclick = () => {
-      Object.assign(s, { learn: $('#s-learn', m.el).value, explain: $('#s-explain', m.el).value, level: lvl, onboarded: true });
+      const newLearn = $('#s-learn', m.el).value, newExplain = $('#s-explain', m.el).value;
+      if (newLearn !== s.learn) setLearn(newLearn); // learning Chinese switches explanations to Vietnamese
+      if (newExplain !== explain0) s.explain = newExplain; // …unless you picked another language here
+      Object.assign(s, { level: lvl, onboarded: true });
       if ($('#s-prov', m.el)) Object.assign(s.ai, { provider: $('#s-prov', m.el).value, model: $('#s-model', m.el).value.trim(), endpoint: $('#s-end', m.el).value.trim(), key: $('#s-key', m.el).value.trim() });
       S.save(); m.close(); updateChip();
       if (first) location.hash = '#/'; route();
@@ -1465,6 +1538,8 @@
     const navKey = { edit: '', book: '', read: '', compare: '', about: '', scan: 'add', upload: 'add' }[sec] ?? sec;
     $$('[data-nav]').forEach((a) => a.classList.toggle('on', a.dataset.nav === navKey));
     document.body.dataset.view = sec || 'library';
+    T.lang = set().learn;
+    document.documentElement.lang = set().explain === 'vi' ? 'vi' : 'en';
     for (const [re, fn] of routes) {
       const m = h.match(re);
       if (m) { if (!['read'].includes(sec)) window.scrollTo(0, 0); fn(...m.slice(1)); return; }

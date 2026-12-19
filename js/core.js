@@ -64,11 +64,117 @@ window.LS = window.LS || {};
   const WORD = /[\p{L}\p{M}]+(?:[-'’][\p{L}\p{M}]+)*/gu;
   const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
+  /* ── Chinese (and other scripts without spaces) ──
+   * Words come from the browser's own word splitter (Intl.Segmenter), then
+   * neighbours are joined again when the dictionary knows the longer word,
+   * so names like 莉娜 stay one tappable word. */
+  const HAN = /\p{Script=Han}/u;
+  const isCJK = (lang) => lang === 'zh' || lang === 'ja';
+  let zhSeg = null, zhKnown = null;
+  function known() {
+    if (zhKnown) return zhKnown;
+    const raw = (LS.DICT_RAW || {}).zh || '';
+    zhKnown = new Map(raw.split('\n').map((l) => l.split('|')).filter((x) => x[0].trim()).map((x) => [x[0].trim(), (x[1] || '').trim()]));
+    return zhKnown;
+  }
+  /* The built-in stories mark word boundaries with spaces ("莉娜 十 岁 。");
+   * the spaces are never shown. Other text is split by the browser + dictionary. */
+  const SPACED = /\p{Script=Han} +\p{Script=Han}/u;
+  function segmentZh(text) {
+    if (SPACED.test(text)) {
+      const out = [];
+      text.split(/ +/).forEach((chunk) => {
+        (chunk.match(/[\p{Script=Han}\p{L}\p{N}·]+|[^\p{Script=Han}\p{L}\p{N}·]+/gu) || []).forEach((t) => out.push({ t, w: /[\p{Script=Han}\p{L}\p{N}]/u.test(t) }));
+      });
+      return out;
+    }
+    zhSeg = zhSeg || (window.Intl && Intl.Segmenter ? new Intl.Segmenter('zh', { granularity: 'word' }) : null);
+    let segs = zhSeg
+      ? [...zhSeg.segment(text)].map((x) => ({ t: x.segment, w: !!x.isWordLike }))
+      : [...text].map((c) => ({ t: c, w: HAN.test(c) }));
+    const K = known(), out = [];
+    for (let i = 0; i < segs.length; ) {
+      let best = 1;
+      if (segs[i].w) {
+        let acc = segs[i].t;
+        for (let j = i + 1; j < Math.min(segs.length, i + 5) && segs[j].w; j++) {
+          acc += segs[j].t;
+          if (acc.length > 6) break;
+          if (K.has(acc)) best = j - i + 1;
+        }
+      }
+      const t = segs.slice(i, i + best).map((x) => x.t).join('');
+      out.push({ t, w: segs[i].w && (HAN.test(t) || /\p{L}/u.test(t)) });
+      i += best;
+    }
+    return out;
+  }
+
+  /* Pinyin (from the free pinyin-pro library, loaded on demand). */
+  const PUNCT_PY = { '，': ',', '。': '.', '！': '!', '？': '?', '：': ':', '；': ';', '、': ',', '“': ' “', '”': '”', '‘': ' ‘', '’': '’', '（': ' (', '）': ')', '《': ' «', '》': '»', '…': '…', '——': ' –' };
+  const OPENERS = /[“‘（《]$/;
+  const pyOf = (word) => (window.pinyinPro ? window.pinyinPro.pinyin(word, { type: 'array', toneType: 'symbol' }) : null);
+
+  const cap = (x) => x.charAt(0).toUpperCase() + x.slice(1);
+  /* Pinyin of a whole word; names start with a capital letter. */
+  function wordPinyin(t) {
+    const py = pyOf(t);
+    if (!py) return '';
+    const w = py.join('');
+    return known().get(t) === 'pn' ? cap(w) : w;
+  }
+  function tokenizeZh(sentence, classify) {
+    const mode = window.pinyinPro ? LS.text.script : 'hanzi';
+    const segs = segmentZh(sentence);
+    // Pinyin of the whole sentence at once, so tone changes (一个 yí gè, 不是 bú shì) and
+    // readings that depend on context come out right; then handed out character by character.
+    let pys = [], k = 0;
+    if (mode !== 'hanzi') {
+      const han = (sentence.match(/\p{Script=Han}/gu) || []).join('');
+      pys = han ? window.pinyinPro.pinyin(han, { type: 'array', toneType: 'symbol' }) : [];
+    }
+    const take = (t) => [...t].map((c) => (HAN.test(c) ? pys[k++] || '' : c));
+    let capNext = true, glue = true; // capital at sentence/quote start; no space after an opening quote
+    const html = segs.map(({ t, w }) => {
+      if (!w) {
+        if (/^\s+$/.test(t)) return mode === 'pinyin' ? ' ' : '';
+        if (mode !== 'pinyin') return esc(t);
+        const p = t.replace(/——|[，。！？：；、“”‘’（）《》…]/g, (c) => PUNCT_PY[c] || c);
+        if (/[.!?:]/.test(p) || /[“‘]/.test(p)) capNext = true;
+        glue = OPENERS.test(t.trim());
+        return esc(p);
+      }
+      const cls = classify ? classify(t) : '';
+      const open = `<span class="w${cls ? ' ' + cls : ''}" data-w="${esc(t)}">`;
+      if (mode === 'hanzi' || !HAN.test(t)) { capNext = false; glue = false; return open + esc(t) + '</span>'; }
+      if (mode === 'ruby') {
+        const py = take(t), pn = known().get(t) === 'pn';
+        return open + [...t].map((c, i) => `<ruby>${esc(c)}<rt>${esc(pn && i === 0 ? cap(py[i] || '') : py[i] || '')}</rt></ruby>`).join('') + '</span>';
+      }
+      let word = take(t).join('');
+      if (capNext || known().get(t) === 'pn') word = cap(word);
+      const sp = glue ? '' : ' ';
+      capNext = false; glue = false;
+      return sp + open + esc(word) + '</span>';
+    }).join('');
+    return mode === 'pinyin' ? html.replace(/^ /, '').replace(/ {2,}/g, ' ') : html;
+  }
+
   LS.text = {
     esc,
-    words: (s) => s.match(WORD) || [],
+    lang: null, // language of the text being shown (set by the reader)
+    script: 'hanzi', // Chinese: 'hanzi' | 'ruby' (pinyin above) | 'pinyin'
+    isCJK,
+    segmentZh,
+    pinyin: (word) => wordPinyin(word),
+    plain: (s) => (SPACED.test(s) ? s.replace(/ +/g, '') : s), // story text without its word-boundary spaces
+    words(s, lang = LS.text.lang) {
+      if (isCJK(lang)) return segmentZh(s).filter((x) => x.w).map((x) => x.t);
+      return s.match(WORD) || [];
+    },
     /* Sentence split that keeps closing quotes with their sentence. */
-    sentences(p) {
+    sentences(p, lang = LS.text.lang) {
+      if (isCJK(lang)) return (p.match(/[^。！？!?…]+(?:[。！？!?…]+[”’」』"]*|$)/g) || [p]).map((x) => x.trim()).filter(Boolean);
       const out = p.match(/[^.!?…]+(?:[.!?…]+[“”"»«’]*|$)/g) || [p];
       // merge fragments that are only quotes/punctuation, and splits after abbreviations
       const res = [];
@@ -83,7 +189,8 @@ window.LS = window.LS || {};
       return res;
     },
     /* Wrap words in tappable spans; returns HTML. */
-    tokenize(sentence, classify) {
+    tokenize(sentence, classify, lang = LS.text.lang) {
+      if (isCJK(lang)) return tokenizeZh(sentence, classify);
       let html = '', last = 0;
       sentence.replace(WORD, (m, off) => {
         html += esc(sentence.slice(last, off));
@@ -95,8 +202,9 @@ window.LS = window.LS || {};
       return html + esc(sentence.slice(last));
     },
     /* Word-level diff (LCS). Returns [{t, op:'same'|'add'|'del'}] on tokens incl. spaces. */
-    diff(a, b) {
-      const ta = a.split(/(\s+)/).filter(Boolean), tb = b.split(/(\s+)/).filter(Boolean);
+    diff(a, b, lang = LS.text.lang) {
+      const split = (x) => (isCJK(lang) ? segmentZh(x).map((y) => y.t) : x.split(/(\s+)/).filter(Boolean));
+      const ta = split(a), tb = split(b);
       const key = (t) => t.toLowerCase().replace(/[.,;:!?„“”"–]/g, '');
       const n = ta.length, m = tb.length;
       const dp = Array.from({ length: n + 1 }, () => new Uint16Array(m + 1));
@@ -123,7 +231,9 @@ window.LS = window.LS || {};
     /* Turn raw text into paragraphs. */
     paragraphs(raw) {
       let t = raw.replace(/\r/g, '').replace(/[ \t]+/g, ' ').replace(/-\n(?=[a-zäöüß])/g, ''); // join hyphenated line breaks
-      let paras = t.split(/\n\s*\n/).map((p) => p.replace(/\n/g, ' ').trim()).filter(Boolean);
+      if (isCJK(LS.text.lang)) t = t.replace(/(\p{Script=Han}|[，。！？、：；“”]) +(?=\p{Script=Han}|[，。！？、：；“”])/gu, '$1'); // OCR puts spaces between characters
+      const nl = isCJK(LS.text.lang) ? '' : ' ';
+      let paras = t.split(/\n\s*\n/).map((p) => p.replace(/\n/g, nl).trim()).filter(Boolean);
       if (paras.length <= 1 && t.includes('\n')) {
         // single newlines only: treat lines ending with . ! ? as paragraph ends
         paras = t.split(/(?<=[.!?“”"])\s*\n/).map((p) => p.replace(/\n/g, ' ').trim()).filter(Boolean);
@@ -133,7 +243,7 @@ window.LS = window.LS || {};
         const s = LS.text.sentences(p);
         if (s.length <= 7) return [p];
         const out = [];
-        for (let i = 0; i < s.length; i += 5) out.push(s.slice(i, i + 5).join(' '));
+        for (let i = 0; i < s.length; i += 5) out.push(s.slice(i, i + 5).join(nl));
         return out;
       });
     },

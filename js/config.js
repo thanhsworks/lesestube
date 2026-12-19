@@ -23,9 +23,12 @@ LS.LANGUAGES = {
   fr: { name: 'French', native: 'Français', bcp47: 'fr-FR', learnable: false, explain: true },
   es: { name: 'Spanish', native: 'Español', bcp47: 'es-ES', learnable: false, explain: true },
   it: { name: 'Italian', native: 'Italiano', bcp47: 'it-IT', learnable: false, explain: true },
-  zh: { name: 'Chinese', native: '中文', bcp47: 'zh-CN', learnable: false, explain: true },
+  zh: { name: 'Chinese', native: '中文', bcp47: 'zh-CN', learnable: true, explain: true },
   ja: { name: 'Japanese', native: '日本語', bcp47: 'ja-JP', learnable: false, explain: true },
 };
+
+/* Which language each offline dictionary is written in. */
+LS.DICT_GLOSS = { de: 'en', zh: 'vi' };
 
 LS.levelIndex = (lvl) => Math.max(0, LS.LEVELS.indexOf(lvl));
 LS.band = (lvl) => lvl[0]; // 'A' | 'B' | 'C'
