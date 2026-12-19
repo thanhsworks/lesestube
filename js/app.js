@@ -94,7 +94,7 @@
     const done = pr ? Object.keys(pr.done || {}).length : 0;
     const href = book.kind === 'story' ? `#/read/${book.id}/${pr ? pr.chapter : 0}` : `#/book/${book.id}`;
     return `<a class="book" href="${href}" style="--tint:${book.tint || '#e8d9bf'}">
-      <div class="cover">${coverHTML(book)}<span class="spine"></span>${pr ? `<span class="cover-tag">${done >= n ? 'Read ✓' : 'Continue'}</span>` : ''}</div>
+      <div class="cover">${coverHTML(book)}<span class="spine"></span>${book.kind === 'story' ? `<span class="cover-lvl" title="Reading level">${(pr && pr.level) || set().level}</span>` : ''}${pr ? `<span class="cover-tag">${done >= n ? 'Read ✓' : 'Continue'}</span>` : ''}</div>
       <div class="book-meta">
         <h3>${esc(book.title)}</h3>
         <p class="sub">${esc(book.titleEn || book.author || '')}</p>
@@ -134,7 +134,13 @@
       $$('.lvbar-stop', bar).forEach((s, j) => s.classList.toggle('past', j <= k));
       track.setAttribute('aria-valuenow', k + 1);
       track.setAttribute('aria-valuetext', `${l} · ${LS.LEVEL_INFO[l].name}`);
-      if (commit && l !== set().level) { S.setting('level', l); updateChip(); }
+      if (commit && l !== set().level) {
+        S.setting('level', l); updateChip();
+        // The bar sets the level of every story, including ones you've already opened.
+        LS.STORIES.forEach((b) => { const pr = st().progress[b.id]; if (pr) pr.level = l; });
+        S.save();
+      }
+      $$('.cover-lvl').forEach((t) => { t.textContent = l; });
     };
     const kFromX = (x) => {
       const r = track.getBoundingClientRect();
