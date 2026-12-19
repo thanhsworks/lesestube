@@ -37,11 +37,10 @@ body {
   background-color: var(--paper);
   /* paper grain + soft watercolour washes */
   background-image:
-    radial-gradient(ellipse 60% 40% at 8% 0%, rgba(233, 180, 160, 0.16), transparent 70%),
-    radial-gradient(ellipse 50% 40% at 100% 12%, rgba(169, 198, 216, 0.18), transparent 70%),
-    radial-gradient(ellipse 60% 50% at 80% 100%, rgba(157, 183, 155, 0.14), transparent 70%),
-    url("../assets/paper.jpg");
-  background-size: auto, auto, auto, 640px 640px;
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .28 0 0 0 0 .2 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
+    radial-gradient(ellipse 60% 40% at 8% 0%, rgba(233, 180, 160, 0.22), transparent 70%),
+    radial-gradient(ellipse 50% 40% at 100% 12%, rgba(169, 198, 216, 0.25), transparent 70%),
+    radial-gradient(ellipse 60% 50% at 80% 100%, rgba(157, 183, 155, 0.2), transparent 70%);
   background-attachment: fixed;
   min-height: 100vh;
   padding-bottom: env(safe-area-inset-bottom);
@@ -639,7 +638,7 @@ button.flag-rot:focus-visible { outline: 2px solid var(--rose-deep); outline-off
 .btn.btn-warn { background: var(--rose-deep); border-color: var(--rose-deep); color: #fff; }
 
 /* paper grain over the illustrations, so they look printed on the page (files stay untouched) */
-img[src*="assets/img/"] {
+img[src*="assets/img/"], .cover svg {
   -webkit-mask-image: url("../assets/grain.png"); mask-image: url("../assets/grain.png");
   -webkit-mask-size: 320px 320px; mask-size: 320px 320px;
   -webkit-mask-repeat: repeat; mask-repeat: repeat;
