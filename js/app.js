@@ -239,9 +239,6 @@
   /* ═══════════════ LIBRARY ═══════════════ */
   function renderLibrary() {
     const s = set();
-    const recent = Object.entries(st().progress).sort((a, b) => b[1].updated - a[1].updated).find(([id]) => getBook(id));
-    const startHref = recent ? `#/read/${recent[0]}/${recent[1].chapter}` : `#/read/${LS.STORIES[0].id}/0`;
-    const startLabel = recent ? `Continue “${esc(getBook(recent[0]).title)}”` : 'Start reading';
     const ub = st().userBooks;
     const L = langName(s.learn);
     view.innerHTML = `
@@ -251,7 +248,7 @@
           <h1>Read <span class="flag-pick"><button class="flag-rot" id="flagbtn" type="button" aria-haspopup="menu" aria-expanded="false" aria-label="Learning ${L}. Change language" title="Learning ${L} · change"><span class="flag-card">${flagSVG(s.learn)}</span></button></span> stories <em>at your level.</em></h1>
           ${flagMenu(s.learn)}
           <p class="lede">Each story is written six times, from beginner to fluent. Tap any word you don’t know to see what it means.</p>
-          <div class="row"><a class="btn big" href="${startHref}">${startLabel} ${icon('arrow')}</a><a class="btn big accent" href="#/add">${icon('upload')} Add a book</a></div>
+          <div class="row"><button type="button" class="btn big" id="to-stories">Start reading ${icon('arrow')}</button><a class="btn big accent" href="#/add">${icon('upload')} Add a book</a></div>
           ${levelBar(s.level)}
         </div>
         <div class="hero-art">${flipBook()}</div>
@@ -263,7 +260,7 @@
         <li><span>3</span><div><strong>Tap a word</strong><p>See its meaning, hear it, and save it to your words.</p></div></li>
       </ol>
 
-      <section class="shelf">
+      <section class="shelf" id="stories" tabindex="-1">
         <header class="shelf-head"><h2>Stories</h2></header>
         <div class="books">${LS.STORIES.map((b) => bookCard({ ...b, kind: 'story' })).join('')}</div>
       </section>
@@ -278,6 +275,7 @@
       <footer class="foot">Free and private: no account, everything stays on this device. <a href="#/about">What works and what’s a demo?</a></footer>`;
     bindLevelBar($('.lvbar', view));
     bindFlagMenu(view);
+    $('#to-stories', view).onclick = () => { const sh = $('#stories', view); sh.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); sh.focus({ preventScroll: true }); };
   }
 
   /* ═══════════════ ADD A BOOK (chooser) ═══════════════ */

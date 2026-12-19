@@ -696,3 +696,4 @@ img[src*="assets/img/"], .cover svg {
 @media (max-width: 720px) { .flipbook { margin: 0 auto; } }
 .hero-art:has(.flipbook) { width: 100%; }
 @media (max-width: 720px) { .hero-art:has(.flipbook) { max-width: 300px; } }
+#stories:focus { outline: none; }
