@@ -657,3 +657,42 @@ img[src*="assets/img/"], .cover svg {
   -webkit-mask-repeat: repeat, no-repeat; mask-repeat: repeat, no-repeat;
   -webkit-mask-composite: source-in; mask-composite: intersect;
 }
+
+/* ───────── home: page-turning storybook ───────── */
+.flipbook { position: relative; width: 100%; max-width: 460px; margin-left: auto; aspect-ratio: 1; display: grid; place-items: center; perspective: 1600px; }
+.fb-wash { position: absolute; inset: 4%; border-radius: 46% 54% 48% 52% / 52% 46% 54% 48%;
+  background: radial-gradient(circle at 30% 30%, rgba(242, 212, 143, 0.55), transparent 55%), radial-gradient(circle at 72% 38%, rgba(227, 160, 143, 0.45), transparent 55%),
+    radial-gradient(circle at 50% 78%, rgba(157, 183, 155, 0.5), transparent 60%), radial-gradient(circle at 50% 50%, rgba(169, 198, 216, 0.35), transparent 70%);
+  filter: blur(6px); }
+.fb-book { position: relative; width: 88%; aspect-ratio: 1.5; transform: rotateX(24deg) rotateZ(-3deg); transform-style: preserve-3d; margin-top: -4%; }
+.fb-cover { position: absolute; inset: -3.5% -3%; border-radius: 10px; background: linear-gradient(90deg, #a95a48, #c47863 48%, #8f4a3b 50%, #c47863 52%, #a95a48); box-shadow: 0 18px 30px -12px rgba(59, 50, 41, 0.45); transform: translateZ(-2px); }
+.fb-left, .fb-right, .fb-leaf { position: absolute; top: 0; height: 100%; width: 50%; }
+.fb-left { left: 0; } .fb-right, .fb-leaf { left: 50%; }
+.fb-leaf { transform-origin: 0 50%; transform-style: preserve-3d; transform: translateZ(calc(1px + (2 - var(--i)) * 0.4px));
+  animation: fb-turn 9s cubic-bezier(0.45, 0.05, 0.35, 1) infinite; animation-delay: calc(var(--i) * 3s - 0.6s); }
+.fb-face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.fb-back { transform: rotateY(180deg); }
+.fb-page { position: absolute; inset: 0; padding: 11% 12% 10%; overflow: hidden; display: flex; flex-direction: column; gap: 6%;
+  background: #fdf8ee url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .28 0 0 0 0 .2 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+.fb-left .fb-page, .fb-back .fb-page { border-radius: 8px 2px 2px 8px; box-shadow: inset -18px 0 22px -14px rgba(59, 50, 41, 0.35); }
+.fb-right .fb-page, .fb-front .fb-page { border-radius: 2px 8px 8px 2px; box-shadow: inset 18px 0 22px -14px rgba(59, 50, 41, 0.35); }
+.fb-page img { width: 70%; aspect-ratio: 1; object-fit: cover; align-self: center; border-radius: 50%; -webkit-mask-image: radial-gradient(circle, #000 55%, transparent 72%); mask-image: radial-gradient(circle, #000 55%, transparent 72%); }
+.fb-page b { font-family: var(--display); font-weight: 400; font-size: clamp(0.7rem, 2.2vw, 1rem); color: var(--rose-deep); text-align: center; }
+.fb-page i { flex: 1; background: repeating-linear-gradient(transparent 0 9px, rgba(107, 92, 76, 0.28) 9px 11px, transparent 11px 16px); background-size: 100% 16px;
+  -webkit-mask-image: linear-gradient(90deg, #000 70%, transparent), linear-gradient(#000, #000); mask-image: linear-gradient(90deg, #000 88%, transparent 100%); }
+.fb-front::after, .fb-back::after { content: ''; position: absolute; inset: 0; pointer-events: none; opacity: 0; animation: fb-shade 9s ease-in-out infinite; animation-delay: calc(var(--i) * 3s - 0.6s); }
+.fb-front::after { background: linear-gradient(90deg, rgba(59, 50, 41, 0.25), transparent 70%); }
+.fb-back::after { background: linear-gradient(270deg, rgba(59, 50, 41, 0.25), transparent 70%); }
+.fb-shadow { position: absolute; bottom: 14%; width: 70%; height: 8%; border-radius: 50%; background: rgba(59, 50, 41, 0.18); filter: blur(12px); z-index: -1; }
+@keyframes fb-turn {
+  0%, 8% { transform: translateZ(calc(1px + (2 - var(--i)) * 0.4px)) rotateY(0deg); }
+  20% { transform: translateZ(8px) rotateY(-60deg) skewY(-2deg); }
+  33% { transform: translateZ(8px) rotateY(-130deg) skewY(1deg); }
+  42%, 100% { transform: translateZ(calc(1px + var(--i) * 0.4px)) rotateY(-180deg); }
+}
+@keyframes fb-fade { 0% { opacity: 0; } 5%, 90% { opacity: 1; } 98%, 100% { opacity: 0; } }
+.fb-face { animation: fb-fade 9s linear infinite; animation-delay: calc(var(--i) * 3s - 0.6s); }
+@keyframes fb-shade { 0%, 8% { opacity: 0; } 22% { opacity: 1; } 42%, 100% { opacity: 0; } }
+@media (max-width: 720px) { .flipbook { margin: 0 auto; } }
+.hero-art:has(.flipbook) { width: 100%; }
+@media (max-width: 720px) { .hero-art:has(.flipbook) { max-width: 300px; } }

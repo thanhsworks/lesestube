@@ -217,6 +217,25 @@
     onCleanup(() => { document.removeEventListener('click', outside); document.removeEventListener('keydown', onKey); });
   }
 
+  /* Home-page animation: an open storybook whose pages keep turning. Pure CSS; still under reduced motion. */
+  function flipBook() {
+    const pics = ['rosenhaus', 'mila-tea', 'little-chef', 'pip-candle', 'tulips', 'witch-reading'];
+    const page = (img, title) => `<div class="fb-page">${img ? `<img src="assets/img/${img}.jpg" alt="">` : ''}${title ? `<b>${title}</b>` : ''}<i></i></div>`;
+    const leaves = [0, 1, 2].map((i) => `<div class="fb-leaf" style="--i:${i}">
+      <div class="fb-face fb-front">${page(pics[i * 2], ['Kapitel 1', 'Kapitel 2', 'Kapitel 3'][i])}</div>
+      <div class="fb-face fb-back">${page(pics[i * 2 + 1], '')}</div></div>`).join('');
+    return `<div class="flipbook" role="img" aria-label="An open storybook with its pages turning">
+      <div class="fb-wash"></div>
+      <div class="fb-book">
+        <div class="fb-cover"></div>
+        <div class="fb-left">${page('cherry-picnic', 'Es war einmal …')}</div>
+        <div class="fb-right">${page('', '')}</div>
+        ${leaves}
+      </div>
+      <div class="fb-shadow"></div>
+    </div>`;
+  }
+
   /* ═══════════════ LIBRARY ═══════════════ */
   function renderLibrary() {
     const s = set();
@@ -235,7 +254,7 @@
           <div class="row"><a class="btn big" href="${startHref}">${startLabel} ${icon('arrow')}</a><a class="btn big accent" href="#/add">${icon('upload')} Add a book</a></div>
           ${levelBar(s.level)}
         </div>
-        <div class="hero-art"><img src="assets/img/library.jpg" alt="Woodland animals reading together in a cosy lantern-lit library"></div>
+        <div class="hero-art">${flipBook()}</div>
       </section>
 
       <ol class="how">
