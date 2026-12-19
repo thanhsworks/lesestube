@@ -235,7 +235,7 @@
           <div class="row"><a class="btn big" href="${startHref}">${startLabel} ${icon('arrow')}</a><a class="btn big accent" href="#/add">${icon('upload')} Add a book</a></div>
           ${levelBar(s.level)}
         </div>
-        <div class="hero-art"><img src="assets/img/library.jpg" alt="Woodland animals reading together under a lantern-lit bookshelf"></div>
+        <div class="hero-art"><img src="assets/img/library.jpg" alt="Woodland animals reading together in a cosy lantern-lit library"></div>
       </section>
 
       <ol class="how">
@@ -1128,7 +1128,7 @@
     view.innerHTML = `
       <section class="tool">
         <a class="back" href="#/add">${icon('back')} Add a book</a>
-        <header class="tool-head"><img src="assets/img/raccoon-reading.jpg" alt="">
+        <header class="tool-head"><img src="assets/img/squirrel-reading.jpg" alt="">
           <div><p class="eyebrow">Your own books, your own shelf</p><h1>Upload a book ${badge('live', 'Text extraction runs in your browser with free open-source libraries')}</h1>
           <p class="lede">PDF, EPUB, TXT, JPG or PNG. The text is extracted on your device, split into chapters, and saved to “My books”. Nothing is uploaded anywhere.</p></div>
         </header>
