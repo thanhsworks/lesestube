@@ -637,3 +637,24 @@ button.flag-rot:focus-visible { outline: 2px solid var(--rose-deep); outline-off
 .flag-menu .ic { width: 1.1rem; height: 1.1rem; color: var(--rose-deep); }
 .flag-menu em { font-style: normal; font-size: 0.7rem; padding: 0.15rem 0.5rem; border-radius: 99px; background: rgba(59, 50, 41, 0.06); color: var(--muted); }
 .btn.btn-warn { background: var(--rose-deep); border-color: var(--rose-deep); color: #fff; }
+
+/* paper grain over the illustrations, so they look printed on the page (files stay untouched) */
+img[src*="assets/img/"] {
+  -webkit-mask-image: url("../assets/grain.png"); mask-image: url("../assets/grain.png");
+  -webkit-mask-size: 320px 320px; mask-size: 320px 320px;
+  -webkit-mask-repeat: repeat; mask-repeat: repeat;
+}
+/* keep the soft watercolour edges where pictures already fade out */
+.hero-art img[src*="assets/img/"] {
+  -webkit-mask-image: url("../assets/grain.png"), radial-gradient(ellipse 72% 72% at 50% 50%, #000 62%, transparent 100%);
+  mask-image: url("../assets/grain.png"), radial-gradient(ellipse 72% 72% at 50% 50%, #000 62%, transparent 100%);
+}
+.ch-art img[src*="assets/img/"], .tool-head img[src*="assets/img/"] {
+  -webkit-mask-image: url("../assets/grain.png"), radial-gradient(ellipse 70% 70% at 50% 50%, #000 60%, transparent 100%);
+  mask-image: url("../assets/grain.png"), radial-gradient(ellipse 70% 70% at 50% 50%, #000 60%, transparent 100%);
+}
+.hero-art img[src*="assets/img/"], .ch-art img[src*="assets/img/"], .tool-head img[src*="assets/img/"] {
+  -webkit-mask-size: 320px 320px, 100% 100%; mask-size: 320px 320px, 100% 100%;
+  -webkit-mask-repeat: repeat, no-repeat; mask-repeat: repeat, no-repeat;
+  -webkit-mask-composite: source-in; mask-composite: intersect;
+}
