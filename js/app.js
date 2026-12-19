@@ -1101,96 +1101,132 @@
   /* ═══════════════ SCANNER ═══════════════ */
   function renderScan() {
     const lang = set().learn;
+    const pages = []; // text of each page scanned so far
     view.innerHTML = `
-      <section class="tool">
+      <section class="tool scan-review" hidden>
         <a class="back" href="#/add">${icon('back')} Add a book</a>
-        <header class="tool-head"><img src="assets/img/candle-hall.jpg" alt="">
-          <div><p class="eyebrow">From paper to tappable text</p><h1>Book scanner ${badge('live', 'Text recognition runs in your browser (Tesseract.js, free & open source)')}</h1>
-          <p class="lede">Photograph a page of a physical book. The text is read from the photo right here in your browser, you correct anything it got wrong, and it becomes a chapter you can read with every tap-a-word feature.</p></div>
-        </header>
-
-        <ol class="steps">
-          <li class="step">
-            <h3><span>1</span> Capture the page</h3>
-            <div class="capture">
-              <div class="cam" hidden><video playsinline autoplay muted></video><div class="cam-frame"></div>
-                <div class="row center"><button class="btn" id="shoot">${icon('camera')} Take photo</button><button class="btn ghost" id="camoff">Cancel</button></div></div>
-              <div class="row cap-btns">
-                <button class="btn" id="camon">${icon('camera')} Use camera</button>
-                <label class="btn ghost">${icon('image')} Take or choose a photo<input type="file" accept="image/*" capture="environment" id="photo" hidden></label>
-              </div>
-              <p class="tiny">Tips: flat page, good light, fill the frame with the text. Language: <strong>${langName(lang)}</strong> (change in Settings).</p>
-            </div>
-          </li>
-          <li class="step" id="s2" hidden>
-            <h3><span>2</span> Reading the text</h3>
-            <div class="ocr-grid"><canvas id="preview"></canvas><div><div class="progress"><span></span></div><p class="ocr-status muted"></p></div></div>
-          </li>
-          <li class="step" id="s3" hidden>
-            <h3><span>3</span> Correct the text</h3>
-            <p class="muted">Fix any misread letters. Keep an empty line between paragraphs.</p>
-            <textarea id="ocrtext" rows="12" lang="${lang}" spellcheck="true"></textarea>
-            <div class="row">
-              <label class="field">Chapter title<input id="chtitle" placeholder="e.g. Seite 12"></label>
-              <label class="field">Add to<select id="target"><option value="new">A new book…</option>${st().userBooks.map((b) => `<option value="${b.id}">${esc(b.title)}</option>`).join('')}</select></label>
-              <label class="field" id="newtitle-wrap">New book title<input id="newtitle" placeholder="My scanned book"></label>
-            </div>
-            <button class="btn" id="mkch">Turn into a chapter ${icon('arrow')}</button>
-          </li>
-        </ol>
+        <h1>Check the text</h1>
+        <p class="muted">Fix any letters the camera misread. Leave an empty line between paragraphs.</p>
+        <textarea id="ocrtext" rows="14" lang="${lang}" spellcheck="true"></textarea>
+        <label class="field">Book title<input id="newtitle" placeholder="My scanned book"></label>
+        ${st().userBooks.length ? `<label class="field">Add to<select id="target"><option value="new">A new book</option>${st().userBooks.map((b) => `<option value="${b.id}">${esc(b.title)}</option>`).join('')}</select></label>` : ''}
+        <div class="row"><button class="btn big" id="mkch">Save and read ${icon('arrow')}</button><button class="btn big ghost" id="more">${icon('camera')} Scan another page</button></div>
       </section>`;
 
-    let stream = null;
-    const video = $('video', view);
-    const stopCam = () => { if (stream) stream.getTracks().forEach((t) => t.stop()); stream = null; $('.cam', view) && ($('.cam', view).hidden = true); };
-    onCleanup(stopCam);
-    $('#camon').onclick = async () => {
+    /* full-screen camera, laid over everything */
+    const cam = document.createElement('div');
+    cam.className = 'fullcam';
+    cam.setAttribute('role', 'dialog');
+    cam.setAttribute('aria-label', 'Camera');
+    cam.innerHTML = `
+      <video playsinline autoplay muted></video>
+      <canvas class="fc-shot" hidden></canvas>
+      <div class="fc-guide" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="fc-top">
+        <button type="button" class="fc-round" id="fc-close" aria-label="Close camera">✕</button>
+        <p class="fc-hint">Fit the page inside the frame</p>
+        <span class="fc-count" hidden></span>
+      </div>
+      <div class="fc-nocam" hidden>
+        <p>Can't open the camera here.</p>
+        <label class="btn big accent">${icon('image')} Take or choose a photo<input type="file" accept="image/*" capture="environment" hidden class="fc-file"></label>
+      </div>
+      <div class="fc-busy" hidden><div class="fc-spin"></div><p class="fc-status">Reading the text…</p><div class="progress"><span></span></div></div>
+      <div class="fc-bar fc-live">
+        <label class="fc-round fc-gallery" aria-label="Choose a photo instead">${icon('image')}<input type="file" accept="image/*" hidden class="fc-file"></label>
+        <button type="button" class="fc-shutter" id="fc-shoot" aria-label="Take photo"><span></span></button>
+        <span class="fc-round fc-spacer" aria-hidden="true"></span>
+      </div>
+      <div class="fc-bar fc-confirm" hidden>
+        <button type="button" class="btn big ghost fc-light" id="fc-retake">Retake</button>
+        <button type="button" class="btn big accent" id="fc-use">Use photo ${icon('arrow')}</button>
+      </div>`;
+    document.body.appendChild(cam);
+    document.body.classList.add('cam-open');
+
+    const video = $('video', cam), shot = $('.fc-shot', cam);
+    let stream = null, photo = null;
+    const show = (sel, on) => $$(sel, cam).forEach((el) => (el.hidden = !on));
+    const stopCam = () => { if (stream) stream.getTracks().forEach((t) => t.stop()); stream = null; };
+    const closeCam = () => { stopCam(); cam.hidden = true; document.body.classList.remove('cam-open'); };
+    onCleanup(() => { stopCam(); cam.remove(); document.body.classList.remove('cam-open'); });
+
+    async function openCam() {
+      cam.hidden = false; document.body.classList.add('cam-open');
+      photo = null; shot.hidden = true; video.hidden = false;
+      show('.fc-busy, .fc-confirm', false); show('.fc-live, .fc-guide', true);
+      const count = $('.fc-count', cam);
+      count.hidden = !pages.length; count.textContent = `Page ${pages.length + 1}`;
       try {
-        stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment', width: { ideal: 1920 } } });
-        video.srcObject = stream; $('.cam', view).hidden = false;
-      } catch (e) { LS.toast('Camera not available here — use “Take or choose a photo” instead.', 4000); }
-    };
-    $('#camoff').onclick = stopCam;
-    $('#shoot').onclick = () => {
+        if (!navigator.mediaDevices?.getUserMedia) throw new Error('no camera');
+        stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment', width: { ideal: 1920 }, height: { ideal: 1440 } }, audio: false });
+        video.srcObject = stream;
+        show('.fc-nocam', false);
+      } catch {
+        show('.fc-nocam', true); show('.fc-live, .fc-guide', false); video.hidden = true;
+      }
+    }
+    function preview(canvas) {
+      photo = canvas;
+      shot.width = canvas.width; shot.height = canvas.height;
+      shot.getContext('2d').drawImage(canvas, 0, 0);
+      stopCam(); video.hidden = true; shot.hidden = false;
+      show('.fc-live, .fc-guide, .fc-nocam', false); show('.fc-confirm', true);
+    }
+
+    $('#fc-close', cam).onclick = () => { if (pages.length) closeCam(); else { closeCam(); location.hash = '#/add'; } };
+    $('#fc-shoot', cam).onclick = () => {
+      if (!video.videoWidth) return;
       const c = document.createElement('canvas');
       c.width = video.videoWidth; c.height = video.videoHeight;
       c.getContext('2d').drawImage(video, 0, 0);
-      stopCam();
-      c.toBlob((b) => runOCR(new File([b], 'camera.jpg', { type: 'image/jpeg' })), 'image/jpeg', 0.92);
+      cam.classList.remove('flash'); void cam.offsetWidth; cam.classList.add('flash');
+      preview(c);
     };
-    $('#photo').onchange = (e) => e.target.files[0] && runOCR(e.target.files[0]);
-    $('#target').onchange = (e) => ($('#newtitle-wrap').hidden = e.target.value !== 'new');
-
-    async function runOCR(file) {
-      $('#s2').hidden = false;
-      $('#s2').scrollIntoView({ behavior: 'smooth', block: 'center' });
-      const canvas = await LS.importers.prepareImage(file);
-      const pv = $('#preview');
-      pv.width = canvas.width; pv.height = canvas.height;
-      pv.getContext('2d').drawImage(canvas, 0, 0);
-      const bar = $('#s2 .progress span'), status = $('.ocr-status');
+    $$('.fc-file', cam).forEach((inp) => (inp.onchange = async (e) => {
+      const f = e.target.files[0]; e.target.value = '';
+      if (f) preview(await LS.importers.prepareImage(f));
+    }));
+    $('#fc-retake', cam).onclick = openCam;
+    $('#fc-use', cam).onclick = async () => {
+      show('.fc-confirm', false); show('.fc-busy', true);
+      const bar = $('.fc-busy .progress span', cam), status = $('.fc-status', cam);
+      bar.style.width = '0%'; status.textContent = 'Reading the text…';
       try {
-        const r = await LS.Smart.ocr(canvas, lang, ({ status: s, progress }) => { status.textContent = s; bar.style.width = Math.round(progress * 100) + '%'; });
-        bar.style.width = '100%';
-        status.innerHTML = `Done · ${esc(r.source)}${r.confidence ? ` · confidence ${Math.round(r.confidence)}%` : ''}`;
-        $('#ocrtext').value = T.paragraphs(r.text).join('\n\n');
-        $('#s3').hidden = false;
-        $('#s3').scrollIntoView({ behavior: 'smooth', block: 'start' });
-      } catch (e) { status.textContent = 'Could not read the text: ' + e.message; }
-    }
+        const r = await LS.Smart.ocr(photo, lang, ({ progress }) => { bar.style.width = Math.round(progress * 100) + '%'; });
+        const text = T.paragraphs(r.text).join('\n\n');
+        if (!text.trim()) throw new Error('No text found');
+        pages.push(text);
+        $('#ocrtext').value = pages.join('\n\n');
+        $('.scan-review', view).hidden = false;
+        closeCam();
+        window.scrollTo(0, 0);
+      } catch (e) {
+        show('.fc-busy', false); show('.fc-confirm', true);
+        LS.toast('Couldn’t find text in that photo. Try again with more light and the page flat.', 4500);
+      }
+    };
+    $('#more').onclick = () => { pages.length = 0; pages.push($('#ocrtext').value.trim()); openCam(); };
+    const tgt = $('#target');
+    if (tgt) tgt.onchange = () => ($('#newtitle').closest('label').hidden = tgt.value !== 'new');
 
     $('#mkch').onclick = () => {
       const text = $('#ocrtext').value.trim();
       if (!text) return LS.toast('There is no text to save yet.');
-      const target = $('#target').value;
-      const chTitle = $('#chtitle').value.trim() || 'Gescannte Seite';
-      const newCh = { title: chTitle, paras: T.paragraphs(text) };
+      const target = tgt ? tgt.value : 'new';
       let book;
-      if (target === 'new') book = { id: 'u' + Date.now().toString(36), title: $('#newtitle').value.trim() || 'Mein gescanntes Buch', author: '', lang, source: 'scanner', chapters: [newCh] };
-      else { book = S.loadBook(target); book.chapters.push(newCh); }
+      if (target === 'new') {
+        const title = $('#newtitle').value.trim() || 'My scanned book';
+        book = { id: 'u' + Date.now().toString(36), title, author: '', lang, source: 'scanner', chapters: [{ title: 'Page 1', paras: T.paragraphs(text) }] };
+      } else {
+        book = S.loadBook(target);
+        book.chapters.push({ title: `Page ${book.chapters.length + 1}`, paras: T.paragraphs(text) });
+      }
       try { S.saveBook(book); } catch { return LS.toast('Device storage is full — remove a book first.'); }
       location.hash = `#/read/${book.id}/${book.chapters.length - 1}`;
     };
+
+    openCam();
   }
 
   /* ═══════════════ UPLOAD ═══════════════ */
