@@ -253,10 +253,9 @@
     view.innerHTML = `
       <section class="hero">
         <div class="hero-text">
-          <p class="eyebrow">Learn ${L} by reading what you like</p>
           <h1>Read <span class="flag-pick"><button class="flag-rot" id="flagbtn" type="button" aria-haspopup="menu" aria-expanded="false" aria-label="Learning ${L}. Change language" title="Learning ${L} · change"><span class="flag-card">${flagSVG(s.learn)}</span></button></span> stories <em>at your level.</em></h1>
           ${flagMenu(s.learn)}
-          <p class="lede">Learn by reading what you like. Choose a story, or add your own book.</p>
+          <p class="lede">Learn by reading what you like ❤️ Choose a story, or add your own book.</p>
           <div class="row"><button type="button" class="btn big" id="to-stories">Start reading ${icon('arrow')}</button><a class="btn big accent" href="#/add">${icon('upload')} Add a book</a></div>
           ${levelBar(s.level)}
         </div>
@@ -271,11 +270,14 @@
 
       <section class="shelf" id="stories" tabindex="-1">
         <header class="shelf-head"><h2>What do you feel like reading?</h2></header>
-        <div class="moods" role="group" aria-label="Filter stories by mood">${['All', ...MOODS].map((m, i) => `<button type="button" data-mood="${m}" aria-pressed="${i === 0}">${m}</button>`).join('')}</div>
-        <div class="books" id="story-books">${LS.STORIES.map((b) => bookCard({ ...b, kind: 'story' })).join('')}
-          <a class="book add-card" href="#/add"><div class="cover"><div>${icon('plus')}<strong>Not your kind of story?</strong><span>Add a book you like and read it at your level.</span></div></div><div class="book-meta"><h3>Add your own book</h3><p class="sub">Novel, comic, recipe…</p></div></a>
+        <div class="moods" role="group" aria-label="Filter stories by mood">${['All', '❤️ Favourites', ...MOODS].map((m, i) => `<button type="button" data-mood="${m}" aria-pressed="${i === 0}">${m}</button>`).join('')}</div>
+        <div class="books" id="story-books">${LS.STORIES.map((b) => {
+            const fav = !!(st().favs || {})[b.id];
+            return `<div class="book-item" data-id="${b.id}">${bookCard({ ...b, kind: 'story' })}<button type="button" class="fav" aria-pressed="${fav}" aria-label="${fav ? 'Remove' : 'Add'} “${esc(b.title)}” ${fav ? 'from' : 'to'} your favourites" title="${fav ? 'In your favourites' : 'Add to favourites'}">${fav ? '❤️' : '🤍'}</button></div>`;
+          }).join('')}
+          <a class="book add-card" href="#/add"><div class="cover"><div><span class="add-heart" aria-hidden="true">❤️</span><strong>Not your kind of story?</strong><span>Add a book you like and read it at your level.</span></div></div><div class="book-meta"><h3>Add your own book</h3><p class="sub">Novel, comic, recipe…</p></div></a>
         </div>
-        <p class="moods-none" hidden>No story with that mood yet. <a href="#/add">Add your own book</a>.</p>
+        <p class="moods-none" hidden></p>
       </section>
 
       <section class="shelf mine">
@@ -288,14 +290,38 @@
       <footer class="foot">Free and private: no account, everything stays on this device. <a href="#/about">What works and what’s a demo?</a></footer>`;
     bindLevelBar($('.lvbar', view));
     bindFlagMenu(view);
-    const cards = $$('#story-books .book:not(.add-card)', view);
-    cards.forEach((c, i) => { c.dataset.moods = (STORY_MOODS[LS.STORIES[i].id] || []).join('|'); });
-    $$('[data-mood]', view).forEach((b) => (b.onclick = () => {
-      const m = b.dataset.mood;
-      $$('[data-mood]', view).forEach((x) => x.setAttribute('aria-pressed', x === b));
+    const cards = $$('#story-books .book-item', view);
+    cards.forEach((c) => { c.dataset.moods = (STORY_MOODS[c.dataset.id] || []).join('|'); });
+    let mood = 'All';
+    const applyMood = () => {
+      const favs = st().favs || {};
       let shown = 0;
-      cards.forEach((c) => { const on = m === 'All' || c.dataset.moods.split('|').includes(m); c.hidden = !on; shown += on; });
-      $('.moods-none', view).hidden = shown > 0;
+      cards.forEach((c) => {
+        const on = mood === 'All' || (mood === '❤️ Favourites' ? !!favs[c.dataset.id] : c.dataset.moods.split('|').includes(mood));
+        c.hidden = !on; shown += on;
+      });
+      const none = $('.moods-none', view);
+      none.hidden = shown > 0;
+      none.innerHTML = mood === '❤️ Favourites' ? 'No favourites yet. Tap the 🤍 on a story you like.' : 'No story with that mood yet. <a href="#/add">Add your own book</a>.';
+    };
+    $$('[data-mood]', view).forEach((b) => (b.onclick = () => {
+      mood = b.dataset.mood;
+      $$('[data-mood]', view).forEach((x) => x.setAttribute('aria-pressed', x === b));
+      applyMood();
+    }));
+    $$('.fav', view).forEach((b) => (b.onclick = () => {
+      const id = b.closest('.book-item').dataset.id, title = getBook(id).title;
+      const state = st(); state.favs = state.favs || {};
+      const on = !state.favs[id];
+      if (on) state.favs[id] = Date.now(); else delete state.favs[id];
+      S.save();
+      b.textContent = on ? '❤️' : '🤍';
+      b.setAttribute('aria-pressed', on);
+      b.setAttribute('aria-label', `${on ? 'Remove' : 'Add'} “${title}” ${on ? 'from' : 'to'} your favourites`);
+      b.title = on ? 'In your favourites' : 'Add to favourites';
+      b.classList.remove('pop'); void b.offsetWidth; if (on) b.classList.add('pop');
+      LS.toast(on ? `❤️ Added “${title}” to your favourites` : `Removed “${title}” from your favourites`);
+      applyMood();
     }));
     $('#to-stories', view).onclick = () => { const sh = $('#stories', view); sh.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); sh.focus({ preventScroll: true }); };
   }
