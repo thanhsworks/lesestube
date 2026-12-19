@@ -1339,7 +1339,7 @@
       Object.assign(s, { learn: $('#s-learn', m.el).value, explain: $('#s-explain', m.el).value, level: lvl, onboarded: true });
       if ($('#s-prov', m.el)) Object.assign(s.ai, { provider: $('#s-prov', m.el).value, model: $('#s-model', m.el).value.trim(), endpoint: $('#s-end', m.el).value.trim(), key: $('#s-key', m.el).value.trim() });
       S.save(); m.close(); updateChip();
-      if (first) location.hash = `#/read/${LS.STORIES[0].id}/0`; else route();
+      if (first) location.hash = '#/'; route();
     };
   }
 
@@ -1385,6 +1385,11 @@
   $('#chip').onclick = () => openSettings(false);
   updateChip();
   updateVocabCount();
+  // Opening the site (a link, a bookmark, a new tab) always starts on the home page;
+  // only a reload keeps the page you were on.
+  const nav = performance.getEntriesByType('navigation')[0];
+  if (location.hash && location.hash !== '#/' && !(nav && nav.type === 'reload')) history.replaceState(null, '', location.pathname + location.search + '#/');
   route();
-  if (!set().onboarded) setTimeout(() => openSettings(true), 400);
+  // First visit: no pop-up; the home page already lets people pick their level and language.
+  if (!set().onboarded) S.setting('onboarded', true);
 })();
