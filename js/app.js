@@ -1120,7 +1120,8 @@
     cam.setAttribute('aria-label', 'Camera');
     cam.innerHTML = `
       <video playsinline autoplay muted></video>
-      <canvas class="fc-shot" hidden></canvas>
+      <div class="fc-stage" hidden><canvas class="fc-shot"></canvas>
+        <div class="fc-crop"><b data-h="tl"></b><b data-h="tr"></b><b data-h="bl"></b><b data-h="br"></b></div></div>
       <div class="fc-guide" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
       <div class="fc-top">
         <button type="button" class="fc-round" id="fc-close" aria-label="Close camera">✕</button>
@@ -1144,7 +1145,8 @@
     document.body.appendChild(cam);
     document.body.classList.add('cam-open');
 
-    const video = $('video', cam), shot = $('.fc-shot', cam);
+    const video = $('video', cam), shot = $('.fc-shot', cam), stage = $('.fc-stage', cam), box = $('.fc-crop', cam), hint = $('.fc-hint', cam);
+    let crop = { l: 0.06, t: 0.06, r: 0.94, b: 0.94 }; // part of the photo to read, as fractions
     let stream = null, photo = null;
     const show = (sel, on) => $$(sel, cam).forEach((el) => (el.hidden = !on));
     const stopCam = () => { if (stream) stream.getTracks().forEach((t) => t.stop()); stream = null; };
@@ -1153,7 +1155,7 @@
 
     async function openCam() {
       cam.hidden = false; document.body.classList.add('cam-open');
-      photo = null; shot.hidden = true; video.hidden = false;
+      photo = null; stage.hidden = true; video.hidden = false; hint.textContent = 'Fit the page inside the frame';
       show('.fc-busy, .fc-confirm', false); show('.fc-live, .fc-guide', true);
       const count = $('.fc-count', cam);
       count.hidden = !pages.length; count.textContent = `Page ${pages.length + 1}`;
@@ -1170,8 +1172,55 @@
       photo = canvas;
       shot.width = canvas.width; shot.height = canvas.height;
       shot.getContext('2d').drawImage(canvas, 0, 0);
-      stopCam(); video.hidden = true; shot.hidden = false;
+      stopCam(); video.hidden = true; stage.hidden = false;
       show('.fc-live, .fc-guide, .fc-nocam', false); show('.fc-confirm', true);
+      hint.textContent = 'Drag the corners around the text';
+      crop = { l: 0.06, t: 0.06, r: 0.94, b: 0.94 };
+      layoutStage();
+    }
+    // Fit the photo between the top and bottom bars, then draw the crop box over it.
+    function layoutStage() {
+      if (stage.hidden || !photo) return;
+      const W = cam.clientWidth - 32, H = cam.clientHeight - 84 - 150;
+      const k = Math.min(W / photo.width, H / photo.height);
+      const w = photo.width * k, h = photo.height * k;
+      Object.assign(stage.style, { width: w + 'px', height: h + 'px', left: (cam.clientWidth - w) / 2 + 'px', top: 84 + (H - h) / 2 + 'px' });
+      drawBox();
+    }
+    function drawBox() {
+      Object.assign(box.style, { left: crop.l * 100 + '%', top: crop.t * 100 + '%', width: (crop.r - crop.l) * 100 + '%', height: (crop.b - crop.t) * 100 + '%' });
+    }
+    const onResize = () => layoutStage();
+    window.addEventListener('resize', onResize);
+    onCleanup(() => window.removeEventListener('resize', onResize));
+    // Drag a corner to resize, or drag inside the box to move it.
+    box.onpointerdown = (e) => {
+      e.preventDefault();
+      const h = e.target.dataset.h || 'move';
+      const r = stage.getBoundingClientRect(), start = { ...crop }, x0 = e.clientX, y0 = e.clientY, MIN = 0.08;
+      box.setPointerCapture(e.pointerId);
+      box.onpointermove = (m) => {
+        const dx = (m.clientX - x0) / r.width, dy = (m.clientY - y0) / r.height, c = { ...start };
+        if (h === 'move') {
+          const w = start.r - start.l, ht = start.b - start.t;
+          c.l = Math.min(Math.max(0, start.l + dx), 1 - w); c.r = c.l + w;
+          c.t = Math.min(Math.max(0, start.t + dy), 1 - ht); c.b = c.t + ht;
+        } else {
+          if (h.includes('l')) c.l = Math.min(Math.max(0, start.l + dx), start.r - MIN);
+          if (h.includes('r')) c.r = Math.max(Math.min(1, start.r + dx), start.l + MIN);
+          if (h.includes('t')) c.t = Math.min(Math.max(0, start.t + dy), start.b - MIN);
+          if (h.includes('b')) c.b = Math.max(Math.min(1, start.b + dy), start.t + MIN);
+        }
+        crop = c; drawBox();
+      };
+      box.onpointerup = box.onpointercancel = () => { box.onpointermove = null; };
+    };
+    function cropped() {
+      const x = Math.round(crop.l * photo.width), y = Math.round(crop.t * photo.height);
+      const w = Math.round((crop.r - crop.l) * photo.width), h = Math.round((crop.b - crop.t) * photo.height);
+      const c = document.createElement('canvas'); c.width = w; c.height = h;
+      c.getContext('2d').drawImage(photo, x, y, w, h, 0, 0, w, h);
+      return c;
     }
 
     $('#fc-close', cam).onclick = () => { if (pages.length) closeCam(); else { closeCam(); location.hash = '#/add'; } };
@@ -1193,7 +1242,7 @@
       const bar = $('.fc-busy .progress span', cam), status = $('.fc-status', cam);
       bar.style.width = '0%'; status.textContent = 'Reading the text…';
       try {
-        const r = await LS.Smart.ocr(photo, lang, ({ progress }) => { bar.style.width = Math.round(progress * 100) + '%'; });
+        const r = await LS.Smart.ocr(cropped(), lang, ({ progress }) => { bar.style.width = Math.round(progress * 100) + '%'; });
         const text = T.paragraphs(r.text).join('\n\n');
         if (!text.trim()) throw new Error('No text found');
         pages.push(text);
