@@ -697,3 +697,19 @@ img[src*="assets/img/"], .cover svg {
 .hero-art:has(.flipbook) { width: 100%; }
 @media (max-width: 720px) { .hero-art:has(.flipbook) { max-width: 300px; } }
 #stories:focus { outline: none; }
+
+/* ───────── mood filter + "add a book you like" card ───────── */
+.moods { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: -0.4rem 0 1.6rem; }
+.moods button { font-family: var(--sans); font-size: 0.88rem; padding: 0.5rem 0.95rem; min-height: 40px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; transition: background 0.2s, border-color 0.2s; }
+.moods button:hover { border-color: var(--rose); }
+.moods button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper-2); }
+.moods button:focus-visible { outline: 2px solid var(--rose-deep); outline-offset: 2px; }
+.book[hidden] { display: none; }
+.add-card .cover { background: var(--card); border: 2px dashed var(--rose); box-shadow: none; display: grid; place-items: center; text-align: center; padding: 1rem; }
+.add-card .cover > div { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; }
+.add-card .cover .ic { width: 2rem; height: 2rem; padding: 0.4rem; border-radius: 50%; background: var(--rose-deep); color: #fff; }
+.add-card .cover strong { font-family: var(--display); font-weight: 400; font-size: 1.1rem; color: var(--ink); line-height: 1.2; }
+.add-card .cover span { font-family: var(--sans); font-size: 0.82rem; color: var(--ink-2); }
+.add-card:hover .cover { transform: translateY(-4px); border-color: var(--rose-deep); }
+.moods-none { font-family: var(--sans); color: var(--muted); }
+@media (max-width: 720px) { .moods { flex-wrap: nowrap; overflow-x: auto; margin-inline: -1rem; padding: 0 1rem 0.3rem; scrollbar-width: none; } .moods button { flex: none; } }

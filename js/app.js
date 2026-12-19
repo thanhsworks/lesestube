@@ -236,6 +236,15 @@
     </div>`;
   }
 
+  /* Moods for the story shelf, so readers can pick what they feel like reading. */
+  const MOODS = ['Cosy', 'Animals', 'Food', 'Family & friends', 'Magic', 'Nature'];
+  const STORY_MOODS = {
+    rosenhaus: ['Family & friends', 'Nature', 'Animals'], bruecke: ['Animals', 'Nature', 'Cosy'], wasserfall: ['Nature', 'Magic'],
+    baecker: ['Food', 'Animals'], pip: ['Animals', 'Cosy', 'Family & friends'], sessel: ['Cosy', 'Magic', 'Animals'],
+    pfannkuchen: ['Food', 'Family & friends'], tulpen: ['Nature', 'Family & friends', 'Animals'], kirschen: ['Family & friends', 'Nature', 'Food'],
+    wolke: ['Animals', 'Cosy', 'Food'],
+  };
+
   /* ═══════════════ LIBRARY ═══════════════ */
   function renderLibrary() {
     const s = set();
@@ -244,10 +253,10 @@
     view.innerHTML = `
       <section class="hero">
         <div class="hero-text">
-          <p class="eyebrow">Learn ${L} by reading</p>
+          <p class="eyebrow">Learn ${L} by reading what you like</p>
           <h1>Read <span class="flag-pick"><button class="flag-rot" id="flagbtn" type="button" aria-haspopup="menu" aria-expanded="false" aria-label="Learning ${L}. Change language" title="Learning ${L} · change"><span class="flag-card">${flagSVG(s.learn)}</span></button></span> stories <em>at your level.</em></h1>
           ${flagMenu(s.learn)}
-          <p class="lede">Each story is written six times, from beginner to fluent. Tap any word you don’t know to see what it means.</p>
+          <p class="lede">Learn by reading what you like. Choose a story, or add your own book.</p>
           <div class="row"><button type="button" class="btn big" id="to-stories">Start reading ${icon('arrow')}</button><a class="btn big accent" href="#/add">${icon('upload')} Add a book</a></div>
           ${levelBar(s.level)}
         </div>
@@ -255,14 +264,18 @@
       </section>
 
       <ol class="how">
-        <li><span>1</span><div><strong>Pick a story or add a book</strong><p>Choose one below, or photograph or upload your own.</p></div></li>
-        <li><span>2</span><div><strong>Read at your level</strong><p>Too hard or too easy? Switch from A1 to C2 any time.</p></div></li>
+        <li><span>1</span><div><strong>Choose what you like</strong><p>A story below, or your own book: photograph or upload it.</p></div></li>
+        <li><span>2</span><div><strong>Read at your level</strong><p>Every story comes in six levels. Switch from A1 to C2 any time.</p></div></li>
         <li><span>3</span><div><strong>Tap a word</strong><p>See its meaning, hear it, and save it to your words.</p></div></li>
       </ol>
 
       <section class="shelf" id="stories" tabindex="-1">
-        <header class="shelf-head"><h2>Stories</h2></header>
-        <div class="books">${LS.STORIES.map((b) => bookCard({ ...b, kind: 'story' })).join('')}</div>
+        <header class="shelf-head"><h2>What do you feel like reading?</h2></header>
+        <div class="moods" role="group" aria-label="Filter stories by mood">${['All', ...MOODS].map((m, i) => `<button type="button" data-mood="${m}" aria-pressed="${i === 0}">${m}</button>`).join('')}</div>
+        <div class="books" id="story-books">${LS.STORIES.map((b) => bookCard({ ...b, kind: 'story' })).join('')}
+          <a class="book add-card" href="#/add"><div class="cover"><div>${icon('plus')}<strong>Not your kind of story?</strong><span>Add a book you like and read it at your level.</span></div></div><div class="book-meta"><h3>Add your own book</h3><p class="sub">Novel, comic, recipe…</p></div></a>
+        </div>
+        <p class="moods-none" hidden>No story with that mood yet. <a href="#/add">Add your own book</a>.</p>
       </section>
 
       <section class="shelf mine">
@@ -275,6 +288,15 @@
       <footer class="foot">Free and private: no account, everything stays on this device. <a href="#/about">What works and what’s a demo?</a></footer>`;
     bindLevelBar($('.lvbar', view));
     bindFlagMenu(view);
+    const cards = $$('#story-books .book:not(.add-card)', view);
+    cards.forEach((c, i) => { c.dataset.moods = (STORY_MOODS[LS.STORIES[i].id] || []).join('|'); });
+    $$('[data-mood]', view).forEach((b) => (b.onclick = () => {
+      const m = b.dataset.mood;
+      $$('[data-mood]', view).forEach((x) => x.setAttribute('aria-pressed', x === b));
+      let shown = 0;
+      cards.forEach((c) => { const on = m === 'All' || c.dataset.moods.split('|').includes(m); c.hidden = !on; shown += on; });
+      $('.moods-none', view).hidden = shown > 0;
+    }));
     $('#to-stories', view).onclick = () => { const sh = $('#stories', view); sh.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); sh.focus({ preventScroll: true }); };
   }
 
