@@ -291,13 +291,7 @@
   }
 
   /* Moods for the story shelf, so readers can pick what they feel like reading. */
-  const MOODS = ['Cosy', 'Animals', 'Food', 'Family & friends', 'Magic', 'Nature'];
-  const STORY_MOODS = {
-    rosenhaus: ['Family & friends', 'Nature', 'Animals'], bruecke: ['Animals', 'Nature', 'Cosy'], wasserfall: ['Nature', 'Magic'],
-    baecker: ['Food', 'Animals'], pip: ['Animals', 'Cosy', 'Family & friends'], sessel: ['Cosy', 'Magic', 'Animals'],
-    pfannkuchen: ['Food', 'Family & friends'], tulpen: ['Nature', 'Family & friends', 'Animals'], kirschen: ['Family & friends', 'Nature', 'Food'],
-    wolke: ['Animals', 'Cosy', 'Food'],
-  };
+  const MOODS = ['Cosy', 'Food', 'Family & friends', 'Hobbies', 'Travel', 'Nature'];
 
   /* ═══════════════ LIBRARY ═══════════════ */
   function renderLibrary() {
@@ -345,7 +339,7 @@
     bindLevelBar($('.lvbar', view));
     bindFlagMenu(view);
     const cards = $$('#story-books .book-item', view);
-    cards.forEach((c) => { c.dataset.moods = (STORY_MOODS[c.dataset.base] || []).join('|'); });
+    cards.forEach((c) => { c.dataset.moods = (getBook(c.dataset.id).moods || []).join('|'); });
     let mood = 'All';
     const applyMood = () => {
       const favs = st().favs || {};
@@ -581,7 +575,7 @@
           <a class="iconbtn" href="${isStory ? '#/' : '#/book/' + id}" title="Back to library" aria-label="Back">${icon('back')}</a>
           <div class="rbar-title">
             <strong translate="no">${esc(book.title)}</strong>
-            <select id="chsel" aria-label="Chapter">${book.chapters.map((c, i) => `<option value="${i}" ${i === ch ? 'selected' : ''}>${i + 1}. ${esc(c.title)}</option>`).join('')}</select>
+            <select id="chsel" aria-label="Chapter" ${book.chapters.length > 1 ? '' : 'hidden'}>${book.chapters.map((c, i) => `<option value="${i}" ${i === ch ? 'selected' : ''}>${i + 1}. ${esc(c.title)}</option>`).join('')}</select>
           </div>
           <div class="rbar-levels"><span class="rbar-label">Level</span>${isStory
             ? levelPills(R.level, { name: 'rl', small: true })
@@ -596,7 +590,7 @@
 
         <article class="page" lang="${book.lang || set().learn}">
           ${chap.art ? `<figure class="ch-art"><img src="${chap.art}" alt=""></figure>` : ''}
-          <p class="ch-num">${chLabel(lang, ch + 1)} <span>of ${book.chapters.length}</span></p>
+          ${book.chapters.length > 1 ? `<p class="ch-num">${chLabel(lang, ch + 1)} <span>of ${book.chapters.length}</span></p>` : ''}
           <h1 class="ch-title" translate="no">${esc(chap.title)}</h1>
           ${pick(chap, 'title') ? `<p class="ch-sub">${esc(pick(chap, 'title'))}</p>` : ''}
           ${lang === 'zh' ? scriptPick() : ''}
@@ -610,6 +604,7 @@
           <div id="tr-note"></div>
           <div class="text${lang === 'zh' ? ' zh' : ''}" id="text" translate="no"></div>
           <div class="legend" id="legend"></div>
+          <section class="phrases" id="phrases" hidden></section>
           <section class="quiz" id="quiz"></section>
           <nav class="ch-nav">
             ${ch > 0 ? `<a class="btn ghost" href="#/read/${id}/${ch - 1}">${icon('back')} ${esc(book.chapters[ch - 1].title)}</a>` : '<span></span>'}
@@ -619,9 +614,10 @@
       </div>`;
 
     renderText();
+    renderPhrases();
     renderQuiz();
-    withPinyin(lang, () => { if (R.id === id && R.ch === ch) keepPlace(renderText); });
-    bindScriptPick(view, () => { keepPlace(renderText); renderQuiz(); });
+    withPinyin(lang, () => { if (R.id === id && R.ch === ch) { keepPlace(renderText); renderPhrases(); } });
+    bindScriptPick(view, () => { keepPlace(renderText); renderPhrases(); renderQuiz(); });
 
     $('#chsel').onchange = (e) => (location.hash = `#/read/${id}/${e.target.value}`);
     $$('[data-rl]', view).forEach((b) => (b.onclick = () => switchLevel(b.dataset.rl)));
@@ -636,6 +632,7 @@
       keepPlace(renderText);
     };
     $('#text').addEventListener('click', onWordClick);
+    $('#phrases').addEventListener('click', onWordClick);
 
     // restore place
     if (p.chapter === ch && (p.para || p.frac)) requestAnimationFrame(() => scrollToPlace(p.para || 0, p.frac || 0));
@@ -687,7 +684,9 @@
     $('#text').dataset.script = T.lang === 'zh' ? T.script : '';
     $('#text').innerHTML = paras()
       .map((p, pi) => {
-        const para = `<p class="para" data-p="${pi}">${T.sentences(p).map((s) => `<span class="s" data-s="${si++}" data-t="${esc(T.plain(s))}">${T.tokenize(s, cls)}</span>`).join(T.isCJK(T.lang) && T.script !== 'pinyin' ? '' : ' ')}</p>`;
+        const gap = T.isCJK(T.lang) && T.script !== 'pinyin' ? '' : ' ';
+        const line = (l) => T.sentences(l).map((s) => `<span class="s" data-s="${si++}" data-t="${esc(T.plain(s))}">${T.tokenize(s, cls)}</span>`).join(gap);
+        const para = `<p class="para" data-p="${pi}">${p.split('\n').map(line).join('<br>')}</p>`; // dialogue: one line per speaker
         return tr ? `<div class="pair">${para}<p class="tr" data-tr="${pi}" lang="${set().explain}"><span class="muted">Translating…</span></p></div>` : para;
       })
       .join('');
@@ -699,6 +698,19 @@
     $('#hl').onclick = () => { S.setting('highlight', !set().highlight); keepPlace(renderText); };
   }
 
+
+  /* Everyday phrases from the story, ready to use: tap a word, or hear the whole phrase. */
+  function renderPhrases() {
+    const box = $('#phrases'), list = R.book.chapters[R.ch].phrases || [];
+    if (!box) return;
+    box.hidden = !list.length;
+    box.innerHTML = `<header><h2>Useful phrases</h2><p class="muted">From this story, ready to use today. Tap the speaker to hear one.</p></header>
+      <ul>${list.map(([t, gloss]) => `<li>
+        <button class="iconbtn sm" data-say="${esc(T.plain(t))}" title="Hear it" aria-label="Hear it">${icon('sound')}</button>
+        <div><p class="ph-t" translate="no" lang="${T.lang}"><span class="s" data-t="${esc(T.plain(t))}">${T.tokenize(t, null)}</span></p>
+        <p class="ph-g" translate="no">${esc(gloss)}</p></div></li>`).join('')}</ul>`;
+    $$('[data-say]', box).forEach((b) => (b.onclick = () => { Audio.pause(); LS.Smart.speech.speak(b.dataset.say, { lang: T.lang, rate: set().rate, voiceURI: set().voice }); }));
+  }
 
   /* Whole-chapter translation. Built-in stories carry a hand-written English translation;
    * your own books go through LS.Smart.translate (browser translator or a connected AI). */
@@ -745,7 +757,7 @@
     if (R.book !== book || R.ch !== ch || !set().showTr) return; // reader moved on meanwhile
     $$('.tr').forEach((el) => {
       const i = +el.dataset.tr;
-      el.innerHTML = out ? esc(out[i] || '') : '<span class="muted">No translation available.</span>';
+      el.innerHTML = out ? esc(out[i] || '').replace(/\n/g, '<br>') : '<span class="muted">No translation available.</span>';
     });
     note.innerHTML = `<p class="note">${badge(live ? 'live' : 'demo', live ? 'Works on your device' : 'Needs a translator')} ${esc(info)}</p>`;
   }
@@ -1094,9 +1106,9 @@
     view.innerHTML = `
       <section class="compare">
         <a class="back" href="#/read/${id}/${ch}">${icon('back')} Back to reading</a>
-        <header><p class="eyebrow"><span translate="no">${esc(book.title)} · ${chLabel(book.lang, ch + 1)}</span></p><h1>Compare levels</h1>
+        <header><p class="eyebrow"><span translate="no">${esc(book.title)}${book.chapters.length > 1 ? ` · ${chLabel(book.lang, ch + 1)}` : ''}</span></p><h1>Compare levels</h1>
           <p class="lede">Same story, same paragraphs. <mark class="del">Struck words</mark> appear only on the left, <mark class="add">highlighted words</mark> are new on the right. Tap any word to look it up.</p>
-          <div class="row"><select id="cmpch" translate="no">${book.chapters.map((c, i) => `<option value="${i}" ${i === ch ? 'selected' : ''}>${i + 1}. ${esc(c.title)}</option>`).join('')}</select>${book.lang === 'zh' ? scriptPick() : ''}</div>
+          <div class="row"><select id="cmpch" translate="no" ${book.chapters.length > 1 ? '' : 'hidden'}>${book.chapters.map((c, i) => `<option value="${i}" ${i === ch ? 'selected' : ''}>${i + 1}. ${esc(c.title)}</option>`).join('')}</select>${book.lang === 'zh' ? scriptPick() : ''}</div>
         </header>
         <div id="cmp" class="${book.lang === 'zh' ? 'zh' : ''}" lang="${book.lang}" translate="no"></div>
       </section>`;
@@ -1434,7 +1446,7 @@
     const rows = [
       ['live', 'Six-level stories & level switching', 'Prewritten by hand for every level; switching keeps your paragraph.'],
       ['live', 'Compare levels', 'Word-level differences computed in your browser.'],
-      ['live', 'Tap a word', `Offline learner dictionary (${LS.Smart.dictLookup ? 'sample, ~400 words' : ''}) with grammar notes. ${tr ? 'Your browser’s built-in translator is available and fills gaps.' : 'Chrome’s built-in translator (when available) fills gaps; otherwise you get a Wiktionary link.'}`],
+      ['live', 'Tap a word', `Offline learner dictionary (${LS.Smart.dictLookup ? 'about 2,500 words' : ''}) with grammar notes. ${tr ? 'Your browser’s built-in translator is available and fills gaps.' : 'Chrome’s built-in translator (when available) fills gaps; otherwise you get a Wiktionary link.'}`],
       ['live', 'Explanation language', tr ? 'Glosses are translated on-device into your explanation language.' : 'Non-English explanations need a browser with a built-in translator, or an AI service; otherwise English is shown.'],
       ['live', 'Read aloud', 'Your device’s own voices (Web Speech API): play, pause, speed, sentence highlighting.'],
       ['live', 'Vocabulary, flashcards, progress', 'Saved in this browser only (localStorage). Export as CSV.'],

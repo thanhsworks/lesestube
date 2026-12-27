@@ -80,6 +80,8 @@ window.LS = window.LS || {};
   /* The built-in stories mark word boundaries with spaces ("莉娜 十 岁 。");
    * the spaces are never shown. Other text is split by the browser + dictionary. */
   const SPACED = /\p{Script=Han} +\p{Script=Han}/u;
+  // Same spaces around a single word (“ 好 ！”): always next to a Chinese character or full-width mark.
+  const NEAR_PUNCT = / +(?=[，。！？：；、])|(?<=\p{Script=Han}) +(?=[”’…])|(?<=[“‘，。！？：；、]) +(?=\p{Script=Han})/gu;
   function segmentZh(text) {
     if (SPACED.test(text)) {
       const out = [];
@@ -116,15 +118,19 @@ window.LS = window.LS || {};
   const pyOf = (word) => (window.pinyinPro ? window.pinyinPro.pinyin(word, { type: 'array', toneType: 'symbol' }) : null);
 
   const cap = (x) => x.charAt(0).toUpperCase() + x.slice(1);
+  /* 这儿 is "zhèr", not "zhèér": 儿 at the end of a word only colours the last syllable. */
+  const REAL_ER = /(?:女|婴|幼|孤|少|胎|孩|男|混血)儿$/;
+  const erhua = (t, py) => { if (t.length > 1 && t.endsWith('儿') && !REAL_ER.test(t) && py.length === t.length) py[py.length - 1] = 'r'; return py; };
   /* Pinyin of a whole word; names start with a capital letter. */
   function wordPinyin(t) {
     const py = pyOf(t);
     if (!py) return '';
-    const w = py.join('');
+    const w = erhua(t, py).join('');
     return known().get(t) === 'pn' ? cap(w) : w;
   }
   function tokenizeZh(sentence, classify) {
     const mode = window.pinyinPro ? LS.text.script : 'hanzi';
+    if (!SPACED.test(sentence)) sentence = sentence.replace(NEAR_PUNCT, '');
     const segs = segmentZh(sentence);
     // Pinyin of the whole sentence at once, so tone changes (一个 yí gè, 不是 bú shì) and
     // readings that depend on context come out right; then handed out character by character.
@@ -133,7 +139,7 @@ window.LS = window.LS || {};
       const han = (sentence.match(/\p{Script=Han}/gu) || []).join('');
       pys = han ? window.pinyinPro.pinyin(han, { type: 'array', toneType: 'symbol' }) : [];
     }
-    const take = (t) => [...t].map((c) => (HAN.test(c) ? pys[k++] || '' : c));
+    const take = (t) => erhua(t, [...t].map((c) => (HAN.test(c) ? pys[k++] || '' : c)));
     let capNext = true, glue = true; // capital at sentence/quote start; no space after an opening quote
     const html = segs.map(({ t, w }) => {
       if (!w) {
@@ -141,12 +147,12 @@ window.LS = window.LS || {};
         if (mode !== 'pinyin') return esc(t);
         const p = t.replace(/——|[，。！？：；、“”‘’（）《》…]/g, (c) => PUNCT_PY[c] || c);
         if (/[.!?:]/.test(p) || /[“‘]/.test(p)) capNext = true;
-        glue = OPENERS.test(t.trim());
+        glue = OPENERS.test(t.trim()) || t === '-';
         return esc(p);
       }
       const cls = classify ? classify(t) : '';
       const open = `<span class="w${cls ? ' ' + cls : ''}" data-w="${esc(t)}">`;
-      if (mode === 'hanzi' || !HAN.test(t)) { capNext = false; glue = false; return open + esc(t) + '</span>'; }
+      if (mode === 'hanzi' || !HAN.test(t)) { const sp = mode === 'pinyin' && !glue ? ' ' : ''; capNext = false; glue = false; return sp + open + esc(t) + '</span>'; }
       if (mode === 'ruby') {
         const py = take(t), pn = known().get(t) === 'pn';
         return open + [...t].map((c, i) => `<ruby>${esc(c)}<rt>${esc(pn && i === 0 ? cap(py[i] || '') : py[i] || '')}</rt></ruby>`).join('') + '</span>';
@@ -167,13 +173,14 @@ window.LS = window.LS || {};
     isCJK,
     segmentZh,
     pinyin: (word) => wordPinyin(word),
-    plain: (s) => (SPACED.test(s) ? s.replace(/ +/g, '') : s), // story text without its word-boundary spaces
+    plain: (s) => (SPACED.test(s) ? s.replace(/ +/g, '') : s.replace(NEAR_PUNCT, '')), // story text without its word-boundary spaces
     words(s, lang = LS.text.lang) {
       if (isCJK(lang)) return segmentZh(s).filter((x) => x.w).map((x) => x.t);
       return s.match(WORD) || [];
     },
     /* Sentence split that keeps closing quotes with their sentence. */
     sentences(p, lang = LS.text.lang) {
+      if (p.includes('\n')) return p.split('\n').flatMap((l) => LS.text.sentences(l, lang)); // dialogue lines
       if (isCJK(lang)) return (p.match(/[^。！？!?…]+(?:[。！？!?…]+[”’」』"]*|$)/g) || [p]).map((x) => x.trim()).filter(Boolean);
       const out = p.match(/[^.!?…]+(?:[.!?…]+[“”"»«’]*|$)/g) || [p];
       // merge fragments that are only quotes/punctuation, and splits after abbreviations
@@ -183,7 +190,7 @@ window.LS = window.LS || {};
         if (!t) return;
         const prev = res[res.length - 1] || '';
         const openQuote = (prev.match(/„/g) || []).length > (prev.match(/“/g) || []).length; // inside „…“
-        if (res.length && (openQuote || /^[“”"»«’,;:–-]/.test(t) || /\b(?:z\.B|Nr|Dr|Hr|Fr|ca|usw|bzw)\.$/.test(prev))) res[res.length - 1] += ' ' + t;
+        if (res.length && (openQuote || /^[“”"»«’,;:–-]/.test(t) || /\b(?:z\.B|Nr|Dr|Hr|Fr|ca|usw|bzw)\.$/.test(prev))) res[res.length - 1] += s.trimEnd(); // keeps the original spacing
         else res.push(t);
       });
       return res;

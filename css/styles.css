@@ -253,6 +253,17 @@ main { max-width: 1180px; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 2.5rem) 6r
 .sw { width: 18px; height: 8px; border-radius: 3px; display: inline-block; }
 .sw.new { background: var(--new); } .sw.hard { background: var(--hard); } .sw.saved { background: var(--saved); }
 
+/* useful phrases */
+.phrases { padding: 2rem 0 0; }
+.phrases header h2 { margin: 0; }
+.phrases header p { margin: 0.2rem 0 1rem; }
+.phrases ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 0.7rem; }
+.phrases li { display: flex; gap: 0.5rem; align-items: flex-start; background: var(--card); border-radius: var(--radius); padding: 0.8rem 0.9rem; box-shadow: var(--shadow); }
+.phrases .iconbtn { flex: none; }
+.ph-t { margin: 0; font-size: 1.05rem; line-height: 1.5; }
+.ph-t[lang="zh"] { line-height: 1.9; }
+.ph-g { margin: 0.1rem 0 0; font-family: var(--sans); font-size: 0.84rem; color: var(--ink-2); }
+
 /* quiz */
 .quiz { padding: 2rem 0; }
 .quiz header { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin-bottom: 1rem; }
@@ -326,7 +337,7 @@ main { max-width: 1180px; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 2.5rem) 6r
 .cmp-head select { width: auto; font-weight: 600; font-family: var(--sans); }
 .stat { font-family: var(--sans); font-size: 0.76rem; color: var(--muted); }
 .cmp-row { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; padding: 1.2rem 0; border-bottom: 1px dashed var(--line); }
-.cmp-col { margin: 0; font-size: 1.08rem; line-height: 1.8; position: relative; }
+.cmp-col { white-space: pre-line; margin: 0; font-size: 1.08rem; line-height: 1.8; position: relative; }
 .cmp-col::before { content: attr(data-l); position: absolute; top: -0.2rem; right: 0; font-family: var(--sans); font-size: 0.66rem; font-weight: 600; color: var(--muted); display: none; }
 
 /* ───────── tool pages (vocab, scan, upload, about) ───────── */
@@ -785,7 +796,7 @@ body.cam-open { overflow: hidden; }
 .text.zh[data-script="ruby"], #cmp.zh[data-script="ruby"] { line-height: 2.6; }
 .text.zh[data-script="pinyin"], #cmp.zh[data-script="pinyin"] { font-family: var(--serif, Georgia), serif; letter-spacing: 0; line-height: 1.9; font-size: 1.18rem; }
 .zh ruby { ruby-position: over; ruby-align: center; }
-.zh rt, .q-text rt, .opts rt, .script-pick rt { font-family: var(--sans); font-size: 0.5em; letter-spacing: 0; color: var(--ink-2); font-weight: 500; }
+.zh rt, .ph-t rt, .q-text rt, .opts rt, .script-pick rt { font-family: var(--sans); font-size: 0.5em; letter-spacing: 0; color: var(--ink-2); font-weight: 500; }
 .zh .w { padding: 0 0.04em; border-radius: 4px; }
 .text.zh .tr { font-size: 1rem; line-height: 1.6; letter-spacing: 0; }
 .script-pick { display: inline-flex; gap: 0; margin: 0.4rem 0 1.2rem; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: var(--card); }

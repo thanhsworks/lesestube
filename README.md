@@ -17,10 +17,10 @@ the scanner and uploads, because browsers limit those on `file://` pages.
 
 | Feature | Status | How |
 |---|---|---|
-| 10 stories × 6 levels, level switching that keeps your place | Live | Hand-written texts in `js/data/stories.js` and `stories-more.js`. Every level tells the full plot with every detail, only in simpler or richer German |
+| 16 everyday stories × 6 levels, in German and in Chinese, level switching that keeps your place | Live | Hand-written texts in `js/data/stories-de.js` and `stories-zh.js`. Every level tells the full plot with every detail, only in simpler or richer German |
 | Whole-chapter translation | Live | A hand-written English translation for each level of each chapter; other languages and your own books use the browser’s translator |
 | Compare levels side by side | Live | Word-level diff in the browser |
-| Tap a word: translation, note, example | Live | Offline dictionary (~550 entries) + the browser's built-in Translator API (recent Chrome) for gaps |
+| Tap a word: translation, note, example | Live | Offline dictionary (about 2,500 entries per language) + the browser's built-in Translator API (recent Chrome) for gaps |
 | Read aloud (play, pause, speed, voice) | Live | Web Speech API, using your device's own voices |
 | Vocabulary list, flashcards, CSV export | Live | localStorage |
 | Comprehension questions for the stories | Live | Hand-written, by band A / B / C |
@@ -37,9 +37,10 @@ Free libraries load from jsDelivr only when they are first needed.
 index.html            page shell + icon sprite
 css/styles.css        watercolour storybook theme, responsive
 js/config.js          languages + CEFR levels   ← add languages here
-js/data/stories.js    prewritten stories (A1–C2) + per-level translations + questions
-js/data/stories-more.js  five more stories, same format
-js/data/dict-de-more.js  extra dictionary entries for the stories
+js/data/stories-de.js  16 German stories (A1–C2) + English + phrases + questions
+js/data/stories-zh.js  the same stories in Chinese + Vietnamese
+js/data/dict-de-more.js, dict-de-everyday.js  extra dictionary entries for the stories
+js/data/dict-zh.js    offline Chinese–Vietnamese dictionary
 js/data/dict-de.js    offline German learner dictionary
 js/data/sample.js     public-domain sample ("Die Sterntaler")
 js/core.js            storage on this device + text tools (sentences, diff, chapter splitting)
