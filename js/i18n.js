@@ -32,6 +32,7 @@
     'Tap a word': 'Chạm vào một từ', 'See its meaning, hear it, and save it to your words.': 'Xem nghĩa, nghe phát âm và lưu vào sổ từ của bạn.',
     'What do you feel like reading?': 'Hôm nay bạn muốn đọc gì?', 'Filter stories by mood': 'Lọc truyện theo tâm trạng',
     'All': 'Tất cả', '❤️ Favourites': '❤️ Yêu thích', 'Cosy': 'Ấm áp', 'Animals': 'Động vật', 'Food': 'Ẩm thực', 'Family & friends': 'Gia đình & bạn bè', 'Everyday': 'Đời thường', 'Hobbies': 'Sở thích', 'Travel': 'Du lịch',
+    'to see what it means.': 'để xem nghĩa.', 'Change the level at the top. You won’t lose your place.': 'Đổi trình độ ở phía trên. Bạn vẫn ở đúng chỗ đang đọc.', 'to hear the story read aloud.': 'để nghe đọc truyện.',
     'Useful phrases': 'Mẫu câu hữu ích', 'From this story, ready to use today. Tap the speaker to hear one.': 'Lấy từ truyện này, dùng được ngay hôm nay. Chạm vào loa để nghe.', 'Nature': 'Thiên nhiên',
     'No favourites yet. Tap the 🤍 on a story you like.': 'Chưa có truyện yêu thích. Chạm vào 🤍 trên truyện bạn thích nhé.',
     'No story with that mood yet.': 'Chưa có truyện nào hợp tâm trạng này.',

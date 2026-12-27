@@ -64,7 +64,7 @@
 
   /* Chinese can be shown as characters, characters with pinyin above, or pinyin only. */
   function scriptPick() {
-    const cur = set().zhScript || 'ruby';
+    const cur = set().zhScript || 'pinyin';
     const opts = [['hanzi', '汉字'], ['ruby', '<ruby>汉<rt>hàn</rt></ruby><ruby>字<rt>zì</rt></ruby>'], ['pinyin', 'pīnyīn']];
     return `<div class="script-pick" role="radiogroup" aria-label="How to show Chinese">${opts.map(([k, l]) =>
       `<button type="button" role="radio" data-script="${k}" aria-checked="${k === cur}" title="${{ hanzi: 'Characters only', ruby: 'Pinyin above the characters', pinyin: 'Pinyin only' }[k]}">${l}</button>`).join('')}</div>`;
@@ -81,7 +81,7 @@
   /* Draw now; if pinyin is wanted but not loaded yet, draw again once it is. */
   function withPinyin(lang, redraw) {
     if (lang !== 'zh') return;
-    T.script = set().zhScript || 'ruby';
+    T.script = set().zhScript || 'pinyin';
     if (T.script !== 'hanzi' && !window.pinyinPro) LS.ensurePinyin().then((ok) => ok && redraw());
   }
 
@@ -616,7 +616,7 @@
     renderText();
     renderPhrases();
     renderQuiz();
-    withPinyin(lang, () => { if (R.id === id && R.ch === ch) { keepPlace(renderText); renderPhrases(); } });
+    withPinyin(lang, () => { if (R.id === id && R.ch === ch) { keepPlace(renderText); renderPhrases(); renderQuiz(); } });
     bindScriptPick(view, () => { keepPlace(renderText); renderPhrases(); renderQuiz(); });
 
     $('#chsel').onchange = (e) => (location.hash = `#/read/${id}/${e.target.value}`);

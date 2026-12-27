@@ -132,16 +132,24 @@ window.LS = window.LS || {};
   };
 
   /* ───────────── Text-to-speech (Web Speech API) ───────────── */
-  /* Best-sounding voices first. Neural voices (Edge "Natural", Apple "Premium"/"Enhanced"/Siri, Google) beat
+  /* Google's voices are the default wherever the browser has them (Chrome, Android). Otherwise the
+   * best-sounding ones come first: neural voices (Edge "Natural", Apple "Premium"/"Enhanced"/Siri) beat
    * the plain system voices; the old synthetic ones (Eddy, Grandma, Rocko …) are only used if nothing else exists. */
   const ROBOTIC = /^(?:eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley|albert|fred|ralph|junior|kathy)\b|espeak/i;
   const voiceScore = (v, code) => {
     const n = `${v.name} ${v.voiceURI}`;
-    let s = /natural|neural/i.test(n) ? 60 : /premium/i.test(n) ? 55 : /enhanced|siri/i.test(n) ? 45
-      : /^(?:helena|martin|li-?mu|yu-?shu)\b/i.test(v.name) ? 40 : /google/i.test(n) ? 35 : 20;
+    let s = /google/i.test(n) ? 80 : /natural|neural/i.test(n) ? 60 : /premium/i.test(n) ? 55 : /enhanced|siri/i.test(n) ? 45
+      : /^(?:helena|martin|li-?mu|yu-?shu)\b/i.test(v.name) ? 40 : 20;
     if (ROBOTIC.test(v.name)) s = 0;
     if (v.lang.replace('_', '-').toLowerCase() === code.toLowerCase()) s += 100; // zh-CN before zh-TW and zh-HK
     return s;
+  };
+  const clauses = (text, max) => {
+    const out = [''];
+    (text.match(/[^,;:.!?，；：。！？、]+[,;:.!?，；：。！？、“”"’»)]*\s*|./gsu) || [text]).forEach((c) => {
+      if (out[out.length - 1] && (out[out.length - 1] + c).length > max) out.push(c); else out[out.length - 1] += c;
+    });
+    return out;
   };
   const speech = {
     supported: 'speechSynthesis' in window,
@@ -155,16 +163,22 @@ window.LS = window.LS || {};
     },
     speak(text, { lang = 'de', rate = 1, voiceURI, onend, onstart } = {}) {
       if (!this.supported) return null;
-      const u = new SpeechSynthesisUtterance(text);
-      u.lang = (LS.LANGUAGES[lang] || {}).bcp47 || lang;
-      u.rate = rate;
       const voices = this.voicesFor(lang);
       const v = voices.find((x) => x.voiceURI === voiceURI) || voices[0]; // sorted best first
-      if (v) u.voice = v;
-      if (onend) u.onend = onend;
-      if (onstart) u.onstart = onstart;
-      speechSynthesis.speak(u);
-      return u;
+      // Chrome cuts online voices (Google's) off after about 15 seconds, so long sentences go in clause by clause.
+      const parts = v && !v.localService ? clauses(text, /^(?:zh|ja)/.test(lang) ? 40 : 140) : [text];
+      const us = parts.map((t, i) => {
+        const u = new SpeechSynthesisUtterance(t);
+        u.lang = (LS.LANGUAGES[lang] || {}).bcp47 || lang;
+        u.rate = rate;
+        if (v) u.voice = v;
+        if (onstart && i === 0) u.onstart = onstart;
+        if (onend && i === parts.length - 1) u.onend = onend;
+        return u;
+      });
+      us.forEach((u) => speechSynthesis.speak(u));
+      this.queue = us; // keeps them alive: Chrome drops the end event of garbage-collected utterances
+      return us[0];
     },
     cancel() { if (this.supported) speechSynthesis.cancel(); },
   };
