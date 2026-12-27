@@ -676,17 +676,43 @@
     };
   }
 
+  /* Who is speaking: one name per line that opens with a quotation mark (js/data/speakers.js).
+   * Returns, paragraph by paragraph and line by line, the speaker's names or null. */
+  const NAME_AT = { de: 0, en: 1, zh: 2, vi: 3 };
+  function speakers(book, level) {
+    const cast = LS.SPEAKERS && LS.SPEAKERS[book.base || book.id];
+    const who = cast && cast[book.lang] && cast[book.lang][level];
+    if (!who) return null;
+    const codes = Object.keys(cast.names).filter((c) => who.includes(c));
+    // the same person under two labels ("Barista", then "Theo") keeps one colour
+    const tone = (c) => codes.findIndex((x) => x.toLowerCase() === c.toLowerCase()) % 5;
+    let i = 0;
+    return book.chapters[0].text[level].map((p) => p.split('\n').map((l) => {
+      if (!/^[„“]/.test(l)) return null;
+      const c = who[i++], n = cast.names[c];
+      return n ? { names: n, tone: tone(c) } : null;
+    }));
+  }
+  /* The label sits outside the sentence, so reading aloud skips it. */
+  const whoTag = (w, lang) => {
+    if (!w) return '';
+    const n = w.names[NAME_AT[lang] ?? 1];
+    return `<b class="who who-${w.tone}" translate="no">${lang === 'zh' ? T.tokenize(n, null) : esc(n)}</b> `;
+  };
+
   function renderText() {
     const cls = classifier();
     let si = 0;
     const tr = !!set().showTr;
     $('#text').classList.toggle('with-tr', tr);
     $('#text').dataset.script = T.lang === 'zh' ? T.script : '';
+    const cast = R.book.kind === 'story' ? speakers(R.book, R.level) : null;
     $('#text').innerHTML = paras()
       .map((p, pi) => {
+        const said = (cast && cast[pi]) || [];
         const gap = T.isCJK(T.lang) && T.script !== 'pinyin' ? '' : ' ';
         const line = (l) => T.sentences(l).map((s) => `<span class="s" data-s="${si++}" data-t="${esc(T.plain(s))}">${T.tokenize(s, cls)}</span>`).join(gap);
-        const para = `<p class="para" data-p="${pi}">${p.split('\n').map(line).join('<br>')}</p>`; // dialogue: one line per speaker
+        const para = `<p class="para${said[0] ? ' talk' : ''}" data-p="${pi}">${p.split('\n').map((l, li) => whoTag(said[li], T.lang) + line(l)).join('<br>')}</p>`; // dialogue: one line per speaker
         return tr ? `<div class="pair">${para}<p class="tr" data-tr="${pi}" lang="${set().explain}"><span class="muted">Translating…</span></p></div>` : para;
       })
       .join('');
@@ -755,9 +781,12 @@
       if (out) trCache.set(key, { out, info });
     } else ({ out, info } = out);
     if (R.book !== book || R.ch !== ch || !set().showTr) return; // reader moved on meanwhile
+    const cast = book.kind === 'story' ? speakers(book, R.level) : null;
     $$('.tr').forEach((el) => {
       const i = +el.dataset.tr;
-      el.innerHTML = out ? esc(out[i] || '').replace(/\n/g, '<br>') : '<span class="muted">No translation available.</span>';
+      const lines = ((out && out[i]) || '').split('\n');
+      const said = cast && cast[i] && cast[i].length === lines.length ? cast[i] : [];
+      el.innerHTML = out ? lines.map((l, k) => whoTag(said[k], to) + esc(l)).join('<br>') : '<span class="muted">No translation available.</span>';
     });
     note.innerHTML = `<p class="note">${badge(live ? 'live' : 'demo', live ? 'Works on your device' : 'Needs a translator')} ${esc(info)}</p>`;
   }
@@ -1091,6 +1120,30 @@
       const chap = book.chapters[ch];
       const A = chap.text[left], B = chap.text[right];
       $('#cmp').dataset.script = book.lang === 'zh' ? T.script : '';
+      const labelled = (parts, said, cls) => { // names go in front of each spoken line
+        if (T.isCJK(book.lang)) { // whole lines at once: pinyin needs its neighbours for spacing, capitals and readings
+          const ops = parts.filter((x) => /[\p{L}\p{N}]/u.test(x.t));
+          let k = 0;
+          const mark = (w) => {
+            const at = ops.findIndex((x, j) => j >= k && x.t === w);
+            if (at < 0) return '';
+            k = at + 1;
+            return ops[at].op === 'same' ? '' : cls;
+          };
+          return parts.map((x) => x.t).join('').split('\n').map((l, li) => whoTag(said[li], book.lang) + T.tokenize(l, mark)).join('\n');
+        }
+        let li = 0, start = true;
+        return parts.map((x) => {
+          const chunks = x.t.split('\n');
+          return chunks.map((t, k) => {
+            if (k) { li++; start = true; }
+            const tag = start && t.trim() ? whoTag(said[li], book.lang) : '';
+            if (t.trim()) start = false;
+            return (k ? '\n' : '') + tag + (t ? tok([{ ...x, t }], cls) : '');
+          }).join('');
+        }).join('');
+      };
+      const wa = speakers(book, left), wb = speakers(book, right);
       const sa = T.stats(A), sb = T.stats(B);
       const tok = (parts, cls) => parts.map((x) => (/^\s+$/.test(x.t) ? x.t : x.op === 'same' ? T.tokenize(x.t) : `<mark class="${cls}">${T.tokenize(x.t)}</mark>`)).join('');
       $('#cmp').innerHTML = `
@@ -1100,7 +1153,7 @@
           <div><select data-side="r" aria-label="Right level">${LS.LEVELS.map((l) => `<option ${l === right ? 'selected' : ''}>${l}</option>`).join('')}</select>
             <span class="stat">${sb.words} words · ${sb.avg} words/sentence · ${sb.unique} unique</span></div>
         </div>
-        ${A.map((pa, i) => { const d = T.diff(pa, B[i]); return `<div class="cmp-row"><p class="cmp-col" data-l="${left}">${tok(d.left, 'del')}</p><p class="cmp-col" data-l="${right}">${tok(d.right, 'add')}</p></div>`; }).join('')}`;
+        ${A.map((pa, i) => { const d = T.diff(pa, B[i]); return `<div class="cmp-row"><p class="cmp-col" data-l="${left}">${labelled(d.left, (wa && wa[i]) || [], 'del')}</p><p class="cmp-col" data-l="${right}">${labelled(d.right, (wb && wb[i]) || [], 'add')}</p></div>`; }).join('')}`;
       $$('[data-side]', view).forEach((s) => (s.onchange = (e) => { if (e.target.dataset.side === 'l') left = e.target.value; else right = e.target.value; draw(); }));
     };
     view.innerHTML = `

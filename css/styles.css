@@ -238,7 +238,7 @@ main { max-width: 1180px; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 2.5rem) 6r
 
 .text { font-size: clamp(1.12rem, 2.4vw, 1.27rem); line-height: 1.85; hyphens: auto; -webkit-hyphens: auto; }
 .text .para { margin: 0 0 1.3em; border-radius: 8px; }
-.text > .para:first-child::first-letter, .text > .pair:first-child > .para::first-letter { font-family: var(--display); float: left; font-size: 3.6em; line-height: 0.82; padding: 0.08em 0.1em 0 0; color: var(--rose-deep); }
+.text > .para:first-child:not(.talk)::first-letter, .text > .pair:first-child > .para:not(.talk)::first-letter { font-family: var(--display); float: left; font-size: 3.6em; line-height: 0.82; padding: 0.08em 0.1em 0 0; color: var(--rose-deep); }
 .para.flash { animation: flash 1.6s ease-out; }
 @keyframes flash { 0% { background: rgba(242, 212, 143, 0.55); box-shadow: 0 0 0 8px rgba(242, 212, 143, 0.55); } 100% { background: transparent; box-shadow: 0 0 0 8px transparent; } }
 .w { cursor: pointer; border-radius: 4px; transition: background 0.15s; padding: 0.02em 0; }
@@ -328,8 +328,8 @@ main { max-width: 1180px; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 2.5rem) 6r
 
 /* ───────── compare ───────── */
 .compare header { margin-bottom: 1.5rem; }
-.compare mark.add { background: rgba(157, 183, 155, 0.45); border-radius: 3px; padding: 0 0.1em; }
-.compare mark.del { background: rgba(227, 160, 143, 0.3); text-decoration: line-through; text-decoration-color: rgba(184, 99, 79, 0.6); border-radius: 3px; padding: 0 0.1em; color: inherit; }
+.compare mark.add, .compare .w.add { background: rgba(157, 183, 155, 0.45); border-radius: 3px; padding: 0 0.1em; }
+.compare mark.del, .compare .w.del { background: rgba(227, 160, 143, 0.3); text-decoration: line-through; text-decoration-color: rgba(184, 99, 79, 0.6); border-radius: 3px; padding: 0 0.1em; color: inherit; }
 .compare header mark { padding: 0 0.25em; }
 .compare .row select { width: auto; }
 .cmp-head { position: sticky; top: var(--top); z-index: 5; display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; padding: 0.7rem 0; background: rgba(247, 240, 227, 0.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
@@ -810,3 +810,12 @@ body.cam-open { overflow: hidden; }
 .vcard .wc-py { display: inline; margin-left: 0.5rem; }
 .ch-title:lang(zh), .bookpage h1:lang(zh) { letter-spacing: 0.06em; }
 .text.zh > .para:first-child::first-letter, .text.zh > .pair:first-child > .para::first-letter { float: none; font-size: inherit; font-family: inherit; line-height: inherit; padding: 0; color: inherit; }
+
+/* who is speaking */
+.who { font-family: var(--sans); font-size: 0.72em; font-weight: 700; font-style: normal; letter-spacing: 0; padding: 0.14em 0.55em; margin-right: 0.15em; border-radius: 999px; white-space: nowrap; color: var(--wc); background: color-mix(in srgb, var(--wc) 13%, transparent); }
+.who-0 { --wc: #a04f3c; }
+.who-1 { --wc: #3f6a88; }
+.who-2 { --wc: #4d6f4b; }
+.who-3 { --wc: #6a5a97; }
+.who-4 { --wc: #85651a; }
+.tr .who { font-size: 0.8em; }

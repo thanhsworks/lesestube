@@ -61,34 +61,34 @@ LS.STORIES.push(...[
     },
     "vi": {
      "A1": [
-      "Tiểu Vũ là người mới đến. Ở đây cô chưa có bạn. Buổi sáng, cô thấy một quán cà phê nhỏ, cửa màu vàng. Cô bước vào.\n“Chào buổi sáng! Chị uống gì ạ?”\n“Cho mình một ly cà phê, cảm ơn em.”\n“Ly lớn hay ly nhỏ ạ?”\n“Ly nhỏ. Bao nhiêu tiền vậy em?”\n“Mười lăm tệ ạ.”",
-      "Hôm sau, Tiểu Vũ lại đến.\n“Vẫn cà phê hả chị?”\nTiểu Vũ cười: “Đúng rồi!”\n“Em là A Triết. Chị tên gì ạ?”\n“Mình là Tiểu Vũ.”",
-      "Hôm nay trời mưa, quán rất đông. A Triết có một mình nên bận túi bụi.\n“Mình giúp em được không?” Tiểu Vũ hỏi.\n“Tốt quá! Cảm ơn chị!”\nLát sau, A Triết đưa Tiểu Vũ một ly cà phê: “Ly này em mời.” Tiểu Vũ vui lắm. Giờ thì cô có bạn rồi."
+      "Tiểu Vũ mới dọn đến đây, chưa quen ai cả. Một buổi sáng, cô thấy một quán cà phê nho nhỏ có cánh cửa màu vàng. Thế là cô bước vào.\n“Chào buổi sáng! Chị uống gì ạ?”\n“Cho mình một ly cà phê nhé.”\n“Ly lớn hay ly nhỏ ạ?”\n“Ly nhỏ thôi. Bao nhiêu tiền vậy em?”\n“Mười lăm tệ ạ.”",
+      "Hôm sau, Tiểu Vũ lại ghé quán.\n“Vẫn cà phê hả chị?”\nTiểu Vũ cười: “Ừ, đúng rồi!”\n“Em tên A Triết. Còn chị tên gì ạ?”\n“Mình là Tiểu Vũ.”",
+      "Hôm nay trời mưa, quán đông nghịt. Có mỗi mình A Triết nên cậu bận tối mắt tối mũi.\n“Để mình phụ một tay nhé?” Tiểu Vũ hỏi.\n“Ôi, được thế thì tốt quá! Em cảm ơn chị!”\nLát sau, A Triết đưa cho Tiểu Vũ một ly cà phê: “Ly này em mời.” Tiểu Vũ vui lắm. Vậy là cô có bạn rồi."
      ],
      "A2": [
-      "Tiểu Vũ chuyển đến thị trấn ven biển này được một tuần rồi mà vẫn chưa quen một ai. Sáng nào cô cũng đi ngang một quán cà phê cửa vàng. Hôm nay cô bước vào.\n“Chào buổi sáng! Chị uống gì ạ?”\n“Cho mình một cà phê sữa.”\n“Chị uống ở đây hay mang đi?”\n“Uống ở đây.”\n“Chị ăn thêm gì không? Bánh mì vừa ra lò, còn nóng đấy ạ.”\n“Vậy thêm một cái bánh. Hết bao nhiêu em?”\n“Hai mươi tám tệ. Chị quét mã ở đây là được.”",
-      "Sáng hôm sau, cô lại đến.\n“Vẫn như hôm qua hả chị?” cậu trai hỏi.\nTiểu Vũ cười: “Ừ, như hôm qua.”\n“Em là A Triết.”\n“Mình là Tiểu Vũ, mới chuyển đến.”\n“Có sao đâu, ai mà chẳng từng là người mới.” A Triết nói.",
-      "Một sáng nọ mưa to, quán kín chỗ, một mình A Triết làm không xuể, còn đánh vỡ ba cái cốc. Tiểu Vũ đứng dậy.\n“Cần mình phụ không?”\n“Thật hả chị? Cảm ơn chị nhiều lắm!”\nCô bưng cà phê đến từng bàn, nói với khách: “Mời anh chị dùng!” Lát sau, A Triết đưa cô một ly: “Ly này em mời.” Tiểu Vũ nhìn ra cửa sổ, thấy thị trấn này không còn xa lạ nữa."
+      "Tiểu Vũ dọn đến thị trấn ven biển này được một tuần rồi mà vẫn chưa quen ai. Sáng nào cô cũng đi ngang qua một quán cà phê có cánh cửa màu vàng. Hôm nay, cô quyết định vào thử.\n“Chào buổi sáng! Chị uống gì ạ?”\n“Cho mình một cà phê sữa nhé.”\n“Chị uống ở đây hay mang đi?”\n“Mình uống ở đây.”\n“Chị ăn thêm gì không ạ? Bánh mì vừa ra lò, còn nóng hổi đấy.”\n“Vậy cho mình thêm một cái. Hết bao nhiêu hả em?”\n“Hai mươi tám tệ ạ. Chị quét mã ở đây là được.”",
+      "Sáng hôm sau, cô lại ghé quán.\n“Vẫn như hôm qua hả chị?” cậu nhân viên hỏi.\nTiểu Vũ cười: “Ừ, như hôm qua nhé.”\n“Em tên A Triết.”\n“Còn mình là Tiểu Vũ, mới dọn đến đây.”\n“Không sao đâu chị, ai mà chẳng có lúc là người mới.” A Triết nói.",
+      "Rồi một sáng trời mưa to, quán chật kín khách. Một mình A Triết làm không xuể, lại còn đánh vỡ mất ba cái ly. Tiểu Vũ liền đứng dậy.\n“Có cần mình phụ không?”\n“Thật hả chị? Em cảm ơn chị nhiều lắm!”\nCô bưng cà phê ra từng bàn, niềm nở mời khách: “Mời anh chị dùng ạ!” Xong việc, A Triết đưa cô một ly: “Ly này em mời.” Tiểu Vũ nhìn ra cửa sổ, tự nhiên thấy thị trấn này không còn xa lạ nữa."
      ],
      "B1": [
-      "Tiểu Vũ chuyển đến thị trấn nhỏ ven biển này đã được một tuần, mà vẫn chưa quen được ai. Sáng nào sương từ biển cũng tràn vào thị trấn, và sáng nào cô cũng đi ngang một quán cà phê nhỏ có cánh cửa màu vàng. Đến sáng thứ tám, cô mới đẩy cửa bước vào.\nChuông gió trên cửa kêu leng keng, trong quán thơm mùi bánh mì nóng. Sau quầy, một chàng trai mỉm cười với cô: “Chào buổi sáng! Chị uống gì ạ?”\n“Ừm… cho mình một ly cà phê.”\n“Dạ. Chị lấy ly lớn, vừa hay nhỏ?”\n“Ly vừa, thêm sữa nhé.”\n“Chị uống ở đây hay mang đi ạ?”\nTiểu Vũ nhìn sang chỗ ngồi cạnh cửa sổ, sương đã được nắng nhuộm vàng. “Uống ở đây.”\n“Chị dùng thêm gì không ạ? Bánh quế cuộn vừa ra lò đấy.”\n“Vậy cho mình thêm một cái. Hết bao nhiêu em?”\n“Dạ, hai mươi tám tệ.”\n“Quét mã được không em?”\n“Dạ được, chị quét ở đây ạ.”",
-      "Sáng hôm sau cô lại đến. “Vẫn như cũ hả chị?” cậu hỏi.\nTiểu Vũ bật cười: “Ừ, như hôm qua.”\n“À, em tên là A Triết.”\n“Mình là Tiểu Vũ, mới chuyển đến.”\n“Em biết mà,” A Triết nói. “Nhưng ai rồi cũng từng là người mới thôi.”",
-      "Một buổi sáng mưa, quán chật kín khách mà chỉ có mình A Triết xoay xở. Bỗng “choang” một tiếng, cái khay trên tay cậu rơi xuống đất. Tiểu Vũ đứng dậy: “Để mình phụ một tay nhé?”\n“Thật hả chị? Vậy thì tốt quá!”\nCô bưng từng ly cà phê ra bàn, nói với từng vị khách: “Cà phê của mình đây ạ, mời anh chị dùng.” Lúc sau, A Triết đặt một ly cà phê trước mặt cô: “Ly này em mời.”\nTiểu Vũ nhìn ra ngoài cửa sổ, chợt thấy thị trấn không còn xa lạ nữa. Cô nghĩ: nhà là nơi có người nhớ mình uống cà phê thế nào."
+      "Tiểu Vũ dọn đến thị trấn nhỏ ven biển này đã một tuần mà vẫn chưa quen được ai. Sáng nào sương biển cũng giăng khắp phố, và sáng nào cô cũng đi ngang qua một quán cà phê nhỏ có cánh cửa màu vàng. Mãi đến sáng thứ tám, cô mới đẩy cửa bước vào.\nChuông cửa leng keng, trong quán thơm nức mùi bánh mì mới nướng. Sau quầy, một cậu thanh niên mỉm cười: “Chào buổi sáng! Chị uống gì ạ?”\n“Ừm… cho mình một ly cà phê nhé.”\n“Dạ. Chị lấy ly lớn, ly vừa hay ly nhỏ ạ?”\n“Ly vừa, thêm sữa nhé.”\n“Chị uống ở đây hay mang đi ạ?”\nTiểu Vũ nhìn sang chỗ ngồi cạnh cửa sổ. Ngoài kia, nắng đã nhuộm vàng cả màn sương. “Mình uống ở đây.”\n“Chị ăn thêm gì không ạ? Bánh cuộn quế vừa ra lò đấy.”\n“Vậy cho mình thêm một cái. Hết bao nhiêu hả em?”\n“Dạ, hai mươi tám tệ.”\n“Quét mã được không em?”\n“Dạ được, chị quét ở đây ạ.”",
+      "Sáng hôm sau, cô lại đến. “Vẫn như hôm qua hả chị?” cậu hỏi.\nTiểu Vũ bật cười: “Ừ, như hôm qua.”\n“À quên, em tên A Triết.”\n“Mình là Tiểu Vũ, mới dọn đến đây.”\n“Em biết mà,” A Triết nói. “Nhưng có ai mà chưa từng là người mới đâu chị.”",
+      "Một sáng mưa, quán chật cứng khách mà chỉ có mình A Triết xoay xở. Bỗng “choang” một tiếng, khay ly tuột khỏi tay cậu, rơi xuống đất. Tiểu Vũ đứng dậy: “Để mình phụ một tay nhé?”\n“Thật hả chị? Được thế thì tốt quá!”\nCô bưng từng ly cà phê ra bàn, gặp ai cũng tươi cười: “Cà phê của mình đây ạ, mời anh chị dùng!” Lúc vãn khách, A Triết đặt một ly trước mặt cô: “Ly này em mời.”\nTiểu Vũ nhìn ra ngoài cửa sổ, chợt thấy thị trấn này không còn xa lạ nữa. Cô nghĩ: nhà là nơi có người nhớ mình thích uống cà phê thế nào."
      ],
      "B2": [
-      "Chuyển đến thị trấn ven biển này đã một tuần, ngoài con hải âu trên ban công, Tiểu Vũ chẳng quen ai. Mỗi sáng, sương từ biển lan vào các con hẻm, cô lại đi ngang một quán cà phê cửa vàng, lần nào cũng muốn vào, lần nào cũng bước đi luôn. Đến ngày thứ tám, cô mới lấy hết can đảm.\n“Chào buổi sáng! Hôm nay chị uống gì ạ?”\n“Một latte, ly vừa, cảm ơn em.”\n“Uống ở đây hay mang đi ạ?”\nVốn định mang đi, nhưng chỗ ngồi bên cửa sổ trông dễ chịu quá. “Uống ở đây vậy.”\n“Chị tinh mắt đấy. Chị thử thêm bánh quế cuộn không? Vừa ra lò luôn.”\n“Nghe em nói mà thèm. Hết bao nhiêu?”\n“Hai mươi tám tệ, chị quét mã hay tiền mặt?”\n“Quét mã.”",
-      "Sáng sớm hôm sau, cô lại đứng trước quầy.\n“Như cũ hả chị?” Cậu hỏi tự nhiên như thể cô đã là khách quen mấy năm rồi.\n“Như cũ.” Tiểu Vũ không nhịn được cười.\n“Em là A Triết.”\n“Tiểu Vũ, mình mới chuyển đến chưa bao lâu.”\n“Em nhìn ra mà. Đừng lo, ở đây ai chẳng từng là người mới.”",
-      "Rồi một sáng trời mưa như trút, nửa con phố chạy vào quán trú, mà trong quán chỉ có mình A Triết. Cậu lỡ tay, cả khay cốc đầy ắp rơi hết xuống đất, cả quán bỗng lặng đi. Tiểu Vũ đứng dậy.\n“Để mình giúp cho.”\n“Thật hả chị? Chị cứu em một mạng rồi!”\nCô bưng cà phê đi đi lại lại giữa các bàn, trò chuyện với ai cũng được đôi câu. Lúc mưa tạnh, A Triết mang cho cô một ly latte: “Ly này em mời.” Ly vừa, sữa không nhiều không ít, vừa đúng ý. Ôm ly cà phê trong tay, Tiểu Vũ chợt hiểu: nhà không nhất thiết là nơi ta ở lâu nhất, mà là nơi có người nhớ ta thích uống gì."
+      "Dọn đến thị trấn ven biển này đã một tuần, vậy mà ngoài con hải âu hay đậu trên ban công, Tiểu Vũ chẳng quen ai. Mỗi sáng, khi sương biển len vào từng con hẻm, cô lại đi ngang qua quán cà phê có cánh cửa màu vàng. Lần nào cũng muốn vào, rồi lần nào cũng đi thẳng. Đến ngày thứ tám, cô mới lấy hết can đảm bước vào.\n“Chào buổi sáng! Hôm nay chị uống gì ạ?”\n“Cho mình một latte ly vừa nhé.”\n“Chị uống ở đây hay mang đi ạ?”\nCô định mang đi, nhưng chỗ ngồi bên cửa sổ trông thích quá. “Thôi, mình uống ở đây.”\n“Chị khéo chọn đấy. Chị thử thêm bánh cuộn quế không? Vừa ra lò luôn ạ.”\n“Nghe em nói mà thèm. Hết bao nhiêu nhỉ?”\n“Hai mươi tám tệ ạ. Chị quét mã hay trả tiền mặt?”\n“Mình quét mã.”",
+      "Sáng hôm sau, cô lại đứng trước quầy.\n“Như cũ hả chị?” Cậu hỏi tự nhiên cứ như cô là khách quen từ mấy năm nay.\n“Như cũ.” Tiểu Vũ phì cười.\n“Em tên A Triết.”\n“Mình là Tiểu Vũ, mới dọn đến thôi.”\n“Em cũng đoán vậy. Chị đừng lo, ở đây ai chẳng từng là người mới.”",
+      "Rồi một sáng trời mưa như trút, nửa con phố ùa vào quán trú mưa, mà trong quán chỉ có mỗi A Triết. Cậu lỡ tay, cả khay ly đầy ắp đổ ập xuống đất. Quán bỗng im phăng phắc. Tiểu Vũ đứng dậy.\n“Để mình giúp.”\n“Thật hả chị? Chị cứu em một bàn thua trông thấy rồi!”\nCô bưng cà phê tới lui giữa các bàn, gặp ai cũng góp được đôi ba câu chuyện. Mưa tạnh, A Triết mang cho cô một ly latte: “Ly này em mời.” Ly vừa, sữa vừa đủ, đúng y như cô thích. Ôm ly cà phê ấm trong tay, Tiểu Vũ chợt hiểu: nhà chưa chắc đã là nơi mình ở lâu nhất, mà là nơi có người nhớ mình thích uống gì."
      ],
      "C1": [
-      "Sống ở thị trấn ven biển này tròn một tuần, người Tiểu Vũ nói chuyện nhiều nhất là… con hải âu ngoài ban công. Sáng sớm nào, khi sương từ biển ùa vào những con hẻm, cô cũng chậm bước trước quán cà phê cửa vàng, rồi lại giả vờ như không có gì mà đi tiếp. Đến ngày thứ tám, mùi bánh mì nóng cuối cùng cũng thắng được tính nhút nhát của cô.\n“Chào chị! Chị uống gì ạ?”\n“Một latte ly vừa, cảm ơn em.”\n“Uống ở đây hay mang đi chị?”\nTiểu Vũ ngập ngừng. Bên cửa sổ vừa hay còn trống một chỗ, sương ngoài kia vừa ánh lên sắc vàng. “Thôi, mình cũng không vội, uống ở đây vậy.”\n“Phải thế chứ. Em không chèo kéo đâu nhé, nhưng mà bánh quế cuộn vừa ra lò.”\n“Vậy mà không gọi một cái thì có lỗi với nó quá.”\n“Hai mươi tám tệ, chị quét ở đây.”",
-      "Hôm sau, cậu chỉ nhìn cô một cái.\n“Như cũ hả chị?”\n“Như cũ.” Tiểu Vũ không ngờ hai chữ đơn giản thế mà nghe lại dễ chịu đến vậy.\n“Em là A Triết.”\n“Tiểu Vũ. Mới chuyển đến, chắc nhìn là biết ha?”\n“Cũng có một chút,” cậu thật thà đáp, “nhưng ít bữa nữa là hết thấy liền. Ai mà chẳng từng là người mới.”",
-      "Một sáng nọ, mưa quất ngang vào mặt kính, quán chật đến mức xoay người cũng khó. Một mình A Triết lo được đằng trước thì hỏng đằng sau, cuối cùng cả khay lẫn cốc rơi loảng xoảng xuống đất. Mọi người sững lại, còn Tiểu Vũ chưa kịp nghĩ gì thì đã đứng lên rồi.\n“Mình làm được gì không?”\n“Bàn số bốn đợi gần nửa tiếng rồi. Chị đúng là cứu tinh của em.”\nSuốt một tiếng đồng hồ, cô len lỏi giữa tiếng người nói cười, sau cùng còn nhớ được tên của năm sáu người. Khi quán vắng lại, A Triết chẳng nói gì, chỉ đẩy một ly cà phê đến trước mặt cô: ly vừa, thêm sữa. “Em mời.” Ngoài kia vẫn là thị trấn của một tuần trước, mà dường như đã khác hẳn. Tiểu Vũ nghĩ, có lẽ nhà bắt đầu như thế: từ khoảnh khắc có người nhớ mình uống cà phê ra sao."
+      "Dọn đến thị trấn ven biển này tròn một tuần, người Tiểu Vũ trò chuyện nhiều nhất là… con hải âu ngoài ban công. Sáng nào cũng vậy, khi sương biển tràn vào các con hẻm, cô lại đi chậm hẳn trước quán cà phê có cánh cửa màu vàng, rồi làm như không có gì mà bước tiếp. Đến ngày thứ tám, mùi bánh mì nóng cuối cùng cũng thắng được tính nhút nhát của cô.\n“Em chào chị! Chị uống gì ạ?”\n“Cho mình một latte ly vừa nhé.”\n“Chị uống ở đây hay mang đi ạ?”\nTiểu Vũ ngập ngừng. Bên cửa sổ còn đúng một chỗ trống, ngoài kia màn sương vừa ửng lên màu nắng. “Thôi, cũng chẳng vội gì, mình uống ở đây.”\n“Phải thế chứ! Em không chèo kéo đâu nhé, nhưng bánh cuộn quế vừa mới ra lò đấy.”\n“Thế mà không gọi một cái thì có lỗi với nó quá.”\n“Hai mươi tám tệ ạ, chị quét mã ở đây.”",
+      "Hôm sau, cậu chỉ liếc qua là nhận ra cô.\n“Như cũ hả chị?”\n“Như cũ.” Có hai chữ thôi mà Tiểu Vũ không ngờ nghe lại ấm lòng đến vậy.\n“Em tên A Triết.”\n“Mình là Tiểu Vũ. Mới dọn đến, chắc nhìn là biết ngay nhỉ?”\n“Cũng hơi hơi,” cậu thật thà đáp, “nhưng ít bữa nữa là chẳng ai nhận ra đâu. Có ai mà chưa từng là người mới.”",
+      "Một sáng nọ, mưa quất ràn rạt vào cửa kính, quán đông đến mức xoay người cũng khó. Một mình A Triết được đầu này thì hỏng đầu kia, cuối cùng cả khay lẫn ly rơi loảng xoảng. Ai nấy đều sững người, riêng Tiểu Vũ chưa kịp nghĩ gì đã đứng bật dậy.\n“Có gì mình giúp được không?”\n“Bàn số bốn đợi gần nửa tiếng rồi. Chị đúng là vị cứu tinh của em.”\nSuốt một tiếng đồng hồ, cô luồn lách giữa tiếng cười nói rôm rả, đến cuối còn nhớ được tên năm sáu người. Khi quán vắng dần, A Triết chẳng nói chẳng rằng, đẩy một ly cà phê đến trước mặt cô: ly vừa, thêm sữa. “Em mời.” Ngoài kia vẫn là thị trấn của tuần trước, mà sao trông khác hẳn. Tiểu Vũ nghĩ, có lẽ nhà bắt đầu như thế: từ lúc có người nhớ mình thích uống cà phê ra sao."
      ],
      "C2": [
-      "Dọn vào ở trong một thành phố, đâu có nghĩa là đã thực sự đến nơi. Tiểu Vũ hiểu điều ấy từ lúc bê chiếc thùng giấy cuối cùng vào căn nhà nhỏ bên bờ biển. Sớm sớm, sương nuốt chửng các con hẻm, chỉ chừa lại tiếng còi phà, ngày nào cô cũng đi qua một cánh cửa màu vàng, và bảy lần cô tự nhủ: hôm nay mình vội. Đến lần thứ tám thì cô hết sạch lý do.\n“Chào chị! Uống gì đây ạ?”\n“Latte, ly vừa.”\n“Ở đây hay mang đi chị?”\nMột câu hỏi bình thường không thể bình thường hơn, vậy mà Tiểu Vũ thấy hình như cậu không chỉ hỏi về một ly cà phê. “Ở đây.” Cô nói vội, trước khi kịp đổi ý.\n“Có ngay. Thêm bánh quế cuộn không ạ? Còn nóng, em tiện miệng hỏi vậy thôi.”\n“Thế mình cũng tiện miệng nói có. Bao nhiêu tiền?”\n“Hai mươi tám tệ. Quét mã hay tiền mặt, tùy chị.”",
-      "Hôm sau, cậu chỉ nhướng mày một cái.\n“Như cũ?”\nĐược ai đó nhận ra, kể ra cũng chỉ là chuyện nhỏ, nhưng đôi khi, chuyện nhỏ gần như là tất cả.\n“Như cũ.” Cô nói. “Mình là Tiểu Vũ, mới đến chưa lâu.”\n“A Triết. Chị đừng để bụng, ở đây ai cũng từ nơi khác đến cả, chẳng qua có người làm như đã quên rồi.”",
-      "Rồi một trận mưa lớn trút xuống, nửa thị trấn ướt sũng chen nhau giữa những chiếc bàn. Một mình A Triết xoay xở với bao nhiêu là bình với bao nhiêu là lời gọi, cho đến khi một chiếc khay “choang” một tiếng, kết thúc cuộc đời của nó. Giữa khoảng lặng, có người lên tiếng: “Đưa đây, để mình.” Phải một lúc sau, Tiểu Vũ mới nhận ra người vừa nói là chính mình.\n“Chị nói thật hả?”\n“Thật. Ca cao nóng của bàn nào?”\nĐến lúc trời hửng, cả quán đượm mùi len ướt và mùi quế, người ra về đã biết gọi tên cô để chào tạm biệt. A Triết đẩy sang một ly cà phê, ly vừa, thêm sữa, chẳng cần hỏi. “Em mời.” Tiểu Vũ ôm lấy nó bằng cả hai tay. Nhà, cô nghĩ, là thứ không thuê được. Nó cứ thế đến vào một ngày nào đó, lặng lẽ không báo trước, khi có người nhớ mình uống cà phê thế nào."
+      "Dọn đồ vào ở đâu có nghĩa là đã thuộc về nơi ấy. Tiểu Vũ hiểu điều đó ngay từ lúc bê chiếc thùng giấy cuối cùng vào căn nhà nhỏ bên bờ biển. Sáng sớm, sương nuốt trọn các con hẻm, chỉ chừa lại tiếng còi phà. Ngày nào cô cũng đi qua một cánh cửa màu vàng, và đã bảy lần tự nhủ hôm nay mình bận. Đến lần thứ tám thì cô hết cớ.\n“Em chào chị! Chị uống gì ạ?”\n“Latte, ly vừa.”\n“Uống ở đây hay mang đi chị ơi?”\nCâu hỏi chẳng thể nào bình thường hơn, vậy mà Tiểu Vũ cứ có cảm giác cậu đang hỏi nhiều hơn một ly cà phê. “Ở đây.” Cô đáp vội, trước khi kịp đổi ý.\n“Có ngay ạ. Chị dùng thêm bánh cuộn quế không? Còn nóng đấy, em hỏi bâng quơ thế thôi.”\n“Thế thì mình cũng gật đầu bâng quơ vậy. Bao nhiêu hả em?”\n“Hai mươi tám tệ. Quét mã hay tiền mặt tùy chị ạ.”",
+      "Hôm sau, cậu chỉ khẽ nhướng mày.\n“Như cũ ạ?”\nĐược ai đó nhận ra, nghĩ cho cùng cũng chỉ là chuyện nhỏ. Nhưng có những ngày, chuyện nhỏ ấy gần như là tất cả.\n“Như cũ.” Cô nói. “Mình là Tiểu Vũ, mới đến chưa lâu.”\n“Em là A Triết. Chị đừng ngại, ở đây ai mà chẳng từ nơi khác đến, có điều vài người vờ như đã quên thôi.”",
+      "Rồi một trận mưa lớn trút xuống, nửa thị trấn ướt như chuột lột chen chúc giữa mấy cái bàn. Một mình A Triết quay cuồng với đủ thứ bình, đủ thứ món khách gọi, cho đến khi một chiếc khay “choang” một tiếng, thế là đi tong. Cả quán lặng phắc, rồi có tiếng ai đó: “Đưa đây, để mình.” Phải một lúc sau, Tiểu Vũ mới nhận ra người vừa nói chính là mình.\n“Chị nói thật ạ?”\n“Thật mà. Ca cao nóng của bàn nào đây?”\nLúc trời hửng, cả quán vương mùi len ướt lẫn mùi quế, khách ra về đã biết gọi tên cô mà chào. A Triết đẩy sang một ly cà phê, ly vừa, thêm sữa, chẳng cần hỏi. “Em mời.” Tiểu Vũ ôm ly cà phê bằng cả hai tay. Nhà, cô nghĩ, không phải thứ có thể thuê được. Nó cứ lẳng lặng đến vào một ngày chẳng ai báo trước, khi có người nhớ mình thích uống cà phê thế nào."
      ]
     },
     "phrases": [
@@ -98,19 +98,19 @@ LS.STORIES.push(...[
      ],
      [
       "要 大 杯 、 中杯 还是 小 杯 ？",
-      "Lấy ly lớn, vừa hay nhỏ?"
+      "Anh/chị lấy ly lớn, ly vừa hay ly nhỏ?"
      ],
      [
       "在 这儿 喝 还是 带 走 ？",
-      "Uống ở đây hay mang đi?"
+      "Anh/chị uống ở đây hay mang đi?"
      ],
      [
       "一共 多少钱 ？",
-      "Tất cả bao nhiêu tiền?"
+      "Hết bao nhiêu tiền ạ?"
      ],
      [
       "可以 扫码 吗 ？",
-      "Quét mã được không?"
+      "Quét mã được không ạ?"
      ],
      [
       "还是 老 样子 。",
@@ -147,7 +147,7 @@ LS.STORIES.push(...[
      "B": [
       {
        "q": "“在这儿喝还是带走？”小雨想坐下来喝，她怎么说？",
-       "vi": "“Uống ở đây hay mang đi?” Tiểu Vũ muốn ngồi lại uống, cô nói thế nào?",
+       "vi": "Được hỏi “Uống ở đây hay mang đi?”, Tiểu Vũ muốn ngồi lại thì nói thế nào?",
        "options": [
         "在这儿喝。",
         "带走。",
@@ -249,34 +249,34 @@ LS.STORIES.push(...[
     },
     "vi": {
      "A1": [
-      "Bà Lâm già rồi, chân bà rất đau. Chợ thì xa. Lạc Lạc mười tuổi, sống ở tầng dưới.\n“Bà ơi, cháu mua đồ giúp bà được không ạ?”\n“Cháu ngoan quá! Bà cần táo, lê và mật ong.”\nBà đưa Lạc Lạc năm mươi tệ.",
-      "Ngoài chợ có rất nhiều táo.\n“Táo bao nhiêu tiền một cân ạ?”\n“Năm tệ.”\n“Cho cháu hai cân.”\nLạc Lạc mua cả lê nữa. Mật ong ba mươi tệ, nhưng em chỉ còn hai mươi chín tệ rưỡi!\n“Không sao đâu,” chú bán hàng nói, “lần sau cháu đưa chú cũng được.”",
-      "Bà vui lắm. Hai bà cháu cùng làm bánh táo, vừa nóng vừa ngọt.\nThứ Bảy, Lạc Lạc lại ra chợ. “Chú ơi, năm hào đây ạ!”\nChú cười: “Cảm ơn Lạc Lạc nhé!”"
+      "Bà Lâm già rồi, chân lại đau. Mà chợ thì xa. Lạc Lạc mười tuổi, nhà ở ngay tầng dưới.\n“Bà ơi, để cháu đi chợ giúp bà nhé?”\n“Cháu ngoan quá! Mua giúp bà ít táo, ít lê với mật ong nhé.”\nBà đưa cho Lạc Lạc năm mươi tệ.",
+      "Ngoài chợ, táo bày đầy sạp.\n“Táo bao nhiêu một cân ạ?”\n“Năm tệ.”\n“Cho cháu hai cân ạ.”\nLạc Lạc mua thêm lê. Mật ong giá ba mươi tệ, mà em chỉ còn có hai mươi chín tệ rưỡi!\n“Không sao,” chú bán hàng nói, “lần sau đưa chú cũng được.”",
+      "Bà Lâm vui lắm. Hai bà cháu cùng nhau làm bánh táo, bánh nóng hổi, ngọt lịm.\nThứ Bảy, Lạc Lạc lại ra chợ. “Chú ơi, cháu gửi chú năm hào ạ!”\nChú cười: “Cảm ơn Lạc Lạc nhé!”"
      ],
      "A2": [
-      "Thứ Bảy nào bà Lâm cũng đi chợ. Nhưng mùa đông này chân bà đau quá, không đi xa được. Lạc Lạc ở tầng dưới lên gõ cửa.\n“Bà ơi, hôm nay cháu đi chợ giúp bà nhé!”\n“Thật hả? Cháu ngoan quá! Để bà viết ra cho: táo, lê, với một chai mật ong.”\nBà đưa em năm mươi tệ.",
-      "“Cô ơi, táo bán thế nào ạ?”\n“Năm tệ một cân, ngọt lắm!”\n“Cho cháu hai cân ạ. Có lê không cô?”\n“Ngại quá, lê bán hết rồi. Cháu sang bên kia xem thử.”\nLạc Lạc mua được lê ở sạp bên cạnh. Cuối cùng em đi mua mật ong, ba mươi tệ một chai. Em đếm tiền, chỉ còn hai mươi chín tệ rưỡi, mặt đỏ bừng lên.\nÔng cụ râu trắng cười: “Cầm đi cháu, năm hào lần sau đưa cũng được.”",
-      "Bà Lâm nghe kể mà cười mãi không thôi. Rồi bà dạy Lạc Lạc làm bánh táo, cho thật nhiều mật ong. Chẳng mấy chốc, cả khu nhà thơm lừng.\nThứ Bảy tuần sau, Lạc Lạc là người đầu tiên chạy đến sạp mật ong: “Ông ơi, năm hào của ông đây, với cả một miếng bánh nữa ạ!”"
+      "Thứ Bảy nào bà Lâm cũng đi chợ. Nhưng mùa đông năm nay chân bà đau quá, không đi xa được. Lạc Lạc ở tầng dưới lên gõ cửa nhà bà.\n“Bà ơi, hôm nay để cháu đi chợ cho bà nhé!”\n“Thật à? Cháu ngoan quá! Để bà ghi ra cho: táo, lê, với một chai mật ong.”\nBà đưa em năm mươi tệ.",
+      "“Cô ơi, táo bán thế nào ạ?”\n“Năm tệ một cân, ngọt lắm cháu ạ!”\n“Cho cháu hai cân ạ. Cô có lê không cô?”\n“Ôi, lê cô bán hết mất rồi. Cháu sang bên kia xem thử nhé.”\nLạc Lạc mua được lê ở sạp bên cạnh. Cuối cùng là mật ong, ba mươi tệ một chai. Em đếm lại tiền, chỉ còn hai mươi chín tệ rưỡi. Mặt em đỏ bừng.\nÔng cụ râu trắng cười hiền: “Cứ cầm về đi cháu, năm hào lần sau đưa ông cũng được.”",
+      "Bà Lâm nghe kể mà cười mãi. Rồi bà dạy Lạc Lạc làm bánh táo, cho thật nhiều mật ong. Chẳng mấy chốc, cả khu nhà thơm lừng.\nThứ Bảy tuần sau, Lạc Lạc là người đầu tiên chạy đến sạp mật ong: “Ông ơi, cháu gửi ông năm hào, với cả một miếng bánh nữa ạ!”"
      ],
      "B1": [
-      "Thứ Bảy nào bà Lâm cũng xách túi vải đi chợ. Nhưng mùa đông này, đầu gối bà cứ đau mãi, mà đường thì xa. Lạc Lạc, cậu bé mười tuổi ở tầng dưới, lên gõ cửa.\n“Bà ơi, để cháu đi giúp bà một chuyến nhé?”\nBà đeo kính, nắn nót viết một tờ giấy: táo, lê, một chai mật ong. Rồi bà dúi tờ năm mươi tệ vào tay em.",
-      "Lạc Lạc kiễng chân nhìn lên sạp trái cây. “Cô ơi, táo bao nhiêu một cân ạ?”\n“Năm tệ một cân, cháu lấy bao nhiêu?”\n“Cho cháu hai cân. Có lê không ạ?”\n“Tiếc quá, lê vừa hết. Còn lấy gì nữa không cháu?”\n“Dạ thôi, cháu cảm ơn cô.”\nEm mua được lê ở sạp kế bên. “Hết mười tệ rưỡi, thối cháu hai mươi chín tệ rưỡi, cầm cẩn thận nhé.”\nChỉ còn thiếu mật ong. Một chai ba mươi tệ, Lạc Lạc đếm đi đếm lại hai lần, vẫn thiếu năm hào. Hai tai em đỏ ửng. Ông bán mật ong có bộ râu trắng như một đám mây, ông nháy mắt với em: “Cầm đi, lần sau trả cũng được.”",
-      "Về đến nhà, bà Lâm cười đến không thẳng nổi lưng. Bà dạy Lạc Lạc nướng bánh táo với mật ong, cả cầu thang thơm nức.\nThứ Bảy sau đó, từ sáng sớm Lạc Lạc đã chạy ra chợ, trong tay nắm chặt đồng năm hào, nắm đến ấm cả lên.\n“Ông biết ngay là cháu sẽ đến mà.” Ông cụ nói."
+      "Thứ Bảy nào bà Lâm cũng xách chiếc túi vải đi chợ. Nhưng mùa đông năm nay đầu gối bà cứ đau mãi, mà đường ra chợ thì xa. Lạc Lạc, cậu bé mười tuổi ở tầng dưới, lên gõ cửa nhà bà.\n“Bà ơi, để cháu đi thay bà một chuyến nhé?”\nBà đeo kính vào, nắn nót ghi ra giấy: táo, lê, một chai mật ong. Rồi bà dúi tờ năm mươi tệ vào tay em.",
+      "Lạc Lạc kiễng chân nhìn lên sạp trái cây. “Cô ơi, táo bao nhiêu một cân ạ?”\n“Năm tệ một cân, cháu lấy mấy cân?”\n“Cho cháu hai cân. Cô có lê không ạ?”\n“Tiếc quá, lê vừa hết xong. Cháu lấy thêm gì nữa không?”\n“Dạ thôi ạ, cháu cảm ơn cô.”\nEm mua được lê ở sạp kế bên. “Hết mười tệ rưỡi, cô trả lại cháu hai mươi chín tệ rưỡi, cầm cẩn thận nhé.”\nGiờ chỉ còn thiếu mật ong. Ba mươi tệ một chai, mà Lạc Lạc đếm đi đếm lại vẫn hụt năm hào. Hai tai em đỏ ửng. Ông bán mật ong có bộ râu trắng xốp như mây, ông nháy mắt với em: “Cứ cầm đi, lần sau trả ông cũng được.”",
+      "Nghe em kể lại, bà Lâm cười gập cả người. Bà dạy Lạc Lạc nướng bánh táo mật ong, mùi thơm bay khắp cầu thang.\nThứ Bảy tuần sau, mới sáng sớm Lạc Lạc đã chạy ra chợ, tay nắm chặt đồng năm hào đến ấm cả lên.\n“Ông biết ngay thế nào cháu cũng đến mà.” Ông cụ nói."
      ],
      "B2": [
-      "Từ khi Lạc Lạc biết nhớ, thứ Bảy nào bà Lâm cũng xách túi vải đi chợ sớm. Vậy mà mùa đông này, cái đầu gối của bà không chịu nghe lời nữa, chiếc túi cứ treo không sau cánh cửa. Một buổi sáng, Lạc Lạc đứng trước cửa nhà bà.\n“Bà ơi, cháu ra chợ đây, bà có cần mua gì không ạ?”\n“Đi thật hả? Vậy để bà viết cho tờ giấy.” Táo, lê, một chai mật ong, thêm năm mươi tệ và chiếc túi vải dài gần chấm gối em.",
-      "“Cô chủ ơi, táo này bán sao ạ?”\n“Năm tệ một cân, nếm thử một miếng đi, không ngọt không lấy tiền.”\nTáo vừa giòn vừa ngọt. “Cho cháu hai cân. Có lê thì lấy luôn ạ.”\n“Lê hết sạch rồi, cháu qua đối diện hỏi thử.”\nChỗ lê bên kia tốn của em mười tệ rưỡi. Đến trước sạp mật ong, Lạc Lạc mới sực nhớ phải tính tiền, tính xong thì cuống: mật ong ba mươi tệ, trong tay em chỉ còn hai mươi chín tệ rưỡi.\n“Ông ơi, cháu còn thiếu năm hào,” em lí nhí, “có chai nhỏ hơn không ạ?”\nÔng cụ vuốt bộ râu trắng như mây: “Không có. Nhưng ông không vội, tuần sau đưa cũng được.”\n“Nhưng ông có quen cháu đâu ạ!”\n“Thì giờ quen rồi còn gì?”",
-      "Bà Lâm nghe xong, cười chảy cả nước mắt. Bà đeo cho Lạc Lạc một chiếc tạp dề rộng thùng thình rồi truyền cho em món bánh táo mật ong tủ của mình. Mùi thơm theo cầu thang bay lên, hàng xóm lần lượt thò đầu ra.\nThứ Bảy tuần sau, Lạc Lạc là vị khách đầu tiên của chợ. Em đặt năm hào lên sạp mật ong, bên cạnh còn có một miếng bánh: “Đây là tiền lãi ạ.”"
+      "Từ hồi Lạc Lạc bắt đầu biết nhớ, thứ Bảy nào bà Lâm cũng xách túi vải đi chợ sớm. Vậy mà mùa đông năm nay cái đầu gối của bà cứ dở chứng, chiếc túi đành treo không sau cánh cửa. Một buổi sáng, Lạc Lạc sang gõ cửa nhà bà.\n“Bà ơi, cháu ra chợ đây, bà có cần mua gì không ạ?”\n“Cháu đi thật à? Thế để bà ghi cho.” Táo, lê, một chai mật ong, kèm tờ năm mươi tệ và chiếc túi vải dài gần chấm gối em.",
+      "“Cô ơi, táo này bán sao ạ?”\n“Năm tệ một cân. Nếm thử một miếng đi, không ngọt cô không lấy tiền.”\nTáo giòn tan, ngọt lịm. “Cho cháu hai cân ạ. Cô có lê thì cho cháu lấy luôn.”\n“Lê hết sạch rồi, cháu sang sạp đối diện hỏi xem.”\nMua lê bên đó hết mười tệ rưỡi. Đến trước sạp mật ong, Lạc Lạc mới sực nhớ ra phải tính tiền, mà tính xong thì tá hỏa: mật ong ba mươi tệ, trong tay em chỉ còn hai mươi chín tệ rưỡi.\n“Ông ơi, cháu thiếu mất năm hào,” em lí nhí, “ông có chai nào nhỏ hơn không ạ?”\nÔng cụ vuốt bộ râu trắng như mây: “Không có. Nhưng ông có vội gì đâu, tuần sau đưa cũng được.”\n“Nhưng ông đã quen cháu đâu ạ!”\n“Thì giờ chẳng quen rồi còn gì?”",
+      "Bà Lâm nghe xong, cười chảy cả nước mắt. Bà choàng cho Lạc Lạc chiếc tạp dề rộng thùng thình rồi truyền cho em món tủ của mình: bánh táo mật ong. Mùi thơm theo cầu thang bay lên, hàng xóm lần lượt thò đầu ra ngó.\nThứ Bảy tuần sau, Lạc Lạc là vị khách đầu tiên của chợ. Em đặt năm hào lên sạp mật ong, cạnh đó là một miếng bánh: “Còn đây là tiền lãi ạ.”"
      ],
      "C1": [
-      "Lạc Lạc nhận ra có điều không ổn là nhờ chiếc túi vải. Mọi khi, dù mưa hay gió, thứ Bảy nào bà Lâm cũng xách nó xuống lầu; vậy mà dạo này nó cứ xẹp lép treo sau cánh cửa. “Cái đầu gối nó giở chứng ấy mà.” Bà xua tay, như thể chẳng đáng nhắc đến.\n“Để cháu đi thay bà,” Lạc Lạc nói, “đằng nào cháu cũng phải ra ngoài.”\nThật ra em chẳng phải ra ngoài làm gì cả, điều này cả hai bà cháu đều biết rõ. Bà Lâm vẫn đeo kính vào, viết một tờ giấy ngay ngắn rồi đưa em năm mươi tệ.",
-      "Ra đến chợ, Lạc Lạc thấy mình bỗng lớn thêm mấy tuổi.\n“Cô chủ, táo giá sao đây ạ?”\n“Năm tệ một cân, thưa ông chủ nhỏ.”\n“Cho hai cân. Còn lê, cô có loại nào ngon giới thiệu không?”\n“Cháu đến muộn mất rồi, chẳng còn quả nào. Sang bên kia hỏi thử đi.”\nBên kia ra giá mười tệ rưỡi, Lạc Lạc không nghĩ ngợi trả luôn, để rồi lãnh đủ ở sạp mật ong: tấm bảng ghi ba mươi, trong tay chỉ có hai mươi chín tệ rưỡi. Tai em bắt đầu nóng ran.\n“Ông ơi, hình như cháu không đủ tiền.”\nÔng cụ nuôi ong nhìn em qua bộ râu trắng như mây: “Thế thì phần còn lại, tuần sau cháu mang đến là được.”\n“Nhỡ cháu không đến thì sao ạ?”\n“Những người biết hỏi câu đó,” ông nói, “đều sẽ đến cả.”",
-      "Bà Lâm cười đến phải ngồi xuống. Rồi bà lại đứng lên, mặc cho cái đầu gối có chịu hay không, cầm tay chỉ việc dạy Lạc Lạc làm bánh táo mật ong. Công thức này bà chưa từng viết ra cho ai xem. Mùi thơm kéo cả nửa tòa nhà đến.\nMột tuần sau, đồng năm hào nằm trên sạp mật ong, còn vương hơi ấm từ lòng bàn tay Lạc Lạc. Sáng hôm đó em hiểu ra một điều: lòng tin là món quà kỳ lạ, vừa nhận được đã muốn đem tặng ngay cho người kế tiếp."
+      "Nhờ chiếc túi vải mà Lạc Lạc nhận ra có chuyện không ổn. Mọi khi, dù mưa hay gió, thứ Bảy nào bà Lâm cũng xách nó xuống lầu; vậy mà dạo này nó cứ xẹp lép treo sau cánh cửa. “Ôi dào, tại cái đầu gối nó giở chứng ấy mà.” Bà xua tay, làm như chuyện chẳng đáng nhắc.\n“Để cháu đi thay bà cho,” Lạc Lạc nói, “đằng nào cháu cũng có việc ra ngoài.”\nThật ra em chẳng có việc gì, và cả hai bà cháu đều biết thừa. Nhưng bà Lâm vẫn đeo kính vào, ghi ra giấy đâu vào đấy rồi đưa em năm mươi tệ.",
+      "Ra đến chợ, Lạc Lạc thấy mình như lớn thêm mấy tuổi.\n“Cô chủ ơi, táo giá thế nào ạ?”\n“Năm tệ một cân, thưa ông chủ nhỏ.”\n“Cho cháu hai cân. Còn lê, cô có loại nào ngon không ạ?”\n“Đến muộn mất rồi, chẳng còn quả nào đâu. Cháu sang bên kia hỏi thử xem.”\nBên kia hét mười tệ rưỡi, Lạc Lạc trả luôn chẳng nghĩ ngợi, để rồi đến sạp mật ong mới biết mình dại: bảng giá ghi ba mươi, trong tay chỉ còn hai mươi chín tệ rưỡi. Hai tai em nóng ran.\n“Ông ơi, hình như cháu không đủ tiền ạ.”\nÔng cụ nuôi ong nhìn em, bộ râu trắng xốp như mây: “Thế thì phần còn thiếu, tuần sau cháu mang đến cũng được.”\n“Nhỡ cháu không quay lại thì sao ạ?”\n“Ai đã hỏi được câu ấy,” ông nói, “thì thế nào cũng quay lại.”",
+      "Bà Lâm cười đến nỗi phải ngồi xuống. Rồi bà lại đứng lên, mặc kệ cái đầu gối có ưng hay không, cầm tay chỉ việc cho Lạc Lạc làm bánh táo mật ong. Công thức này bà chưa từng viết ra cho ai xem. Mùi thơm kéo đến nửa tòa nhà.\nMột tuần sau, đồng năm hào nằm trên sạp mật ong, vẫn còn vương hơi ấm từ tay Lạc Lạc. Sáng hôm ấy em hiểu ra một điều: lòng tin là món quà thật lạ, vừa được nhận đã muốn trao ngay cho người khác."
      ],
      "C2": [
-      "Có những thứ dùng được như tờ lịch. Trong tòa nhà này, đó là chiếc túi vải của bà Lâm: nó xuống lầu tức là thứ Bảy. Đến khi nó treo im sau cánh cửa ba thứ Bảy liền, Lạc Lạc bấm chuông. Em mười tuổi, và đã quyết không để lộ ra một chút gì.\n“Bà ơi, ngoài chợ bà có cần mua gì không ạ? Đằng nào cháu cũng đi.”\n“À, đằng nào cũng đi cơ à.” Bà Lâm xoa đầu gối. “Vậy đã đằng nào cũng đi thì…” Táo, lê, một chai mật ong, bà ghi ra từng món, rồi trao cho em năm mươi tệ, trịnh trọng như đang bàn giao gia sản.",
-      "“Táo này cô định bán bao nhiêu ạ?”\n“Năm tệ một cân, ai sành ăn đều đến chỗ cô.”\n“Vậy cho cháu hai cân. Còn lê, chắc không khéo lại có luôn chứ ạ?”\n“Hết từ đời nào rồi. Muốn ăn lê thì phải dậy sớm hơn chim. Hay cháu sang bên kia hỏi xem.”\nBên kia đòi mười tệ rưỡi, Lạc Lạc đang say sưa với giọng mặc cả của chính mình nên trả tiền cái rụp. Mãi đến trước sạp mật ong, phép tính mới đuổi kịp em: ba mươi một chai, trong tay có hai mươi chín rưỡi. Đếm lại cũng chẳng nhiều thêm được, nhưng em vẫn đếm lại.\n“Nói ra cũng hơi ngại,” em bảo, “cháu thiếu năm hào.”\nÔng cụ nuôi ong, bộ râu như mắc lại một đám mây bay ngang, đặt luôn chai mật vào lòng em: “Khéo thật, thế này thì ông cũng đang thiếu năm hào. Tuần sau gặp nhé.”",
-      "Bà Lâm cười đến mờ cả mắt kính. Rồi thì nhào bột, thái táo, rưới mật ong, theo cái công thức bà giữ kín gần trọn đời. Mùi thơm leo dần lên cầu thang, như một tin tức mà ai cũng không nhịn được phải hỏi cho ra.\nThứ Bảy tuần sau, trời mới tờ mờ sáng Lạc Lạc đã có mặt ở chợ, đặt đồng xu trước mặt ông cụ, lau bóng loáng, còn nóng hơi tay. Chẳng qua chỉ là năm hào. Nhưng có người đã đánh cược rằng em nhất định sẽ quay lại, và chuyện như thế, người ta nhớ cả đời."
+      "Có những thứ nhìn vào là biết hôm nay thứ mấy. Ở tòa nhà này, đó là chiếc túi vải của bà Lâm: hễ nó xuống lầu thì đích thị là thứ Bảy. Đến khi nó nằm im sau cánh cửa ba thứ Bảy liền, Lạc Lạc sang bấm chuông. Em mười tuổi, và đã quyết sẽ tỏ ra thật tự nhiên.\n“Bà ơi, bà có cần mua gì ngoài chợ không ạ? Đằng nào cháu cũng đi.”\n“À, đằng nào cũng đi cơ đấy.” Bà Lâm xoa đầu gối. “Thôi thì đằng nào cũng đi…” Táo, lê, một chai mật ong, bà ghi ra từng món, rồi trao cho em năm mươi tệ, trịnh trọng như đang bàn giao gia sản.",
+      "“Táo này cô tính bao nhiêu ạ?”\n“Năm tệ một cân. Người sành ăn toàn mua chỗ cô đấy.”\n“Thế cho cháu hai cân. Còn lê, chẳng biết có may mắn còn không cô nhỉ?”\n“Hết từ đời nào rồi. Muốn ăn lê thì phải dậy sớm hơn chim. Hay cháu sang bên kia hỏi thử xem.”\nBên kia lấy mười tệ rưỡi. Lạc Lạc còn đang mải khoái cái giọng mặc cả của mình nên trả tiền cái rụp. Mãi đến trước sạp mật ong, em mới tính ra: ba mươi tệ một chai, mà trong tay chỉ có hai mươi chín rưỡi. Đếm lại thì tiền cũng chẳng đẻ thêm, nhưng em vẫn đếm lại.\n“Nói ra thì hơi ngại,” em bảo, “nhưng cháu thiếu năm hào ạ.”\nÔng cụ nuôi ong có bộ râu như giữ hộ ai một đám mây. Ông đặt luôn chai mật vào lòng em: “Khéo thế, ông cũng đang thiếu đúng năm hào. Vậy tuần sau gặp nhé.”",
+      "Bà Lâm cười đến mờ cả mắt kính. Rồi hai bà cháu nhào bột, thái táo, rưới mật ong, theo công thức bà giữ kín gần cả đời người. Mùi thơm cứ thế leo dần lên cầu thang, như một tin hay mà ai cũng phải mở cửa ra hỏi.\nThứ Bảy tuần sau, trời mới tờ mờ sáng Lạc Lạc đã có mặt ở chợ. Em đặt trước mặt ông cụ đồng xu được lau bóng loáng, còn nóng hơi tay. Có năm hào thôi mà. Nhưng đã có người dám cược rằng em nhất định sẽ quay lại, và chuyện như thế thì người ta nhớ cả đời."
      ]
     },
     "phrases": [
@@ -286,7 +286,7 @@ LS.STORIES.push(...[
      ],
      [
       "苹果 怎么 卖 ？",
-      "Táo bán thế nào?"
+      "Táo này bán thế nào ạ?"
      ],
      [
       "给 我 来 两 斤 。",
@@ -294,15 +294,15 @@ LS.STORIES.push(...[
      ],
      [
       "还 要 别的 吗 ？",
-      "Còn lấy gì nữa không?"
+      "Anh/chị lấy thêm gì nữa không?"
      ],
      [
       "不好意思 ， 卖完 了 。",
-      "Xin lỗi, bán hết rồi."
+      "Xin lỗi, bán hết mất rồi."
      ],
      [
       "找 你 二十 九 块 五 。",
-      "Thối lại cho bạn hai mươi chín tệ rưỡi."
+      "Trả lại anh/chị hai mươi chín tệ rưỡi."
      ],
      [
       "下次 再 给 吧 。",
@@ -345,7 +345,7 @@ LS.STORIES.push(...[
       },
       {
        "q": "买水果的时候怎么说？",
-       "vi": "Khi mua trái cây thì nói thế nào?",
+       "vi": "Đi mua trái cây, bạn hỏi giá thế nào?",
        "options": [
         "我肚子疼。",
         "给我来两斤。",
@@ -357,7 +357,7 @@ LS.STORIES.push(...[
      "C": [
       {
        "q": "爷爷为什么让乐乐先把蜂蜜拿走？",
-       "vi": "Vì sao ông cụ cho Lạc Lạc cầm mật ong về trước?",
+       "vi": "Vì sao ông cụ để Lạc Lạc cầm mật ong về dù còn thiếu tiền?",
        "options": [
         "他相信乐乐会回来",
         "他的蜂蜜太多了",
@@ -437,60 +437,60 @@ LS.STORIES.push(...[
     },
     "vi": {
      "A1": [
-      "Trời tối rồi. Tiểu Sơn muốn ra hồ xem hoa đăng, nhưng điện thoại của cậu hết pin.\n“Ông ơi cho cháu hỏi, trạm xe buýt ở đâu ạ?” cậu hỏi một ông cụ.\n“Đi thẳng, rồi rẽ trái. Năm phút là tới.”\n“Cháu cảm ơn ông!”",
-      "Chuyến xe cuối đến rồi.\n“Xe này có ra hồ không ạ?”\n“Có.” Bác tài nói.\n“Cháu xuống ở đâu ạ?”\n“Đừng lo, đến nơi tôi báo cho.”",
-      "Xe dừng lại. Trên đường có mấy chú hươu con! Mọi người cùng chờ. Một cô cho Tiểu Sơn cốc trà nóng.\nRồi bác tài gọi: “Đến hồ rồi!” Tiểu Sơn xuống xe. Trên mặt nước có rất nhiều đèn, đẹp như những vì sao."
+      "Trời đã tối. Tiểu Sơn muốn ra hồ xem hoa đăng, nhưng điện thoại của cậu hết pin mất rồi.\n“Ông ơi, cho cháu hỏi trạm xe buýt ở đâu ạ?” cậu hỏi một ông cụ.\n“Cháu cứ đi thẳng rồi rẽ trái, năm phút là tới.”\n“Cháu cảm ơn ông!”",
+      "Chuyến xe cuối cùng đến rồi.\n“Bác ơi, xe này có ra hồ không ạ?”\n“Có chứ.” Bác tài nói.\n“Cháu xuống ở đâu ạ?”\n“Đừng lo, đến nơi bác gọi.”",
+      "Đang đi thì xe dừng lại. Giữa đường có mấy chú nai con! Cả xe cùng ngồi chờ. Một cô đưa cho Tiểu Sơn tách trà nóng.\nRồi bác tài gọi: “Đến hồ rồi!” Tiểu Sơn xuống xe. Trên mặt nước là bao nhiêu hoa đăng, lung linh như sao trời."
      ],
      "A2": [
-      "Tiểu Sơn muốn ra hồ xem hoa đăng, nhưng điện thoại hết pin, trời cũng sắp tối. Thấy một ông cụ đang dắt chó đi dạo, cậu bước tới hỏi.\n“Cháu chào ông, cho cháu hỏi đường ra bến xe đi thế nào ạ?”\n“Cứ đi thẳng, đến tiệm bánh mì thì rẽ trái, đi bộ năm phút là tới.”\n“Cháu cảm ơn ông nhiều ạ!”\n“Nhanh lên, chuyến cuối sắp chạy rồi đấy!”",
-      "Tiểu Sơn chạy vội lên xe.\n“Bác tài ơi, xe này có đến hồ không ạ?”\n“Có.”\n“Bao nhiêu tiền ạ? Điện thoại cháu hết pin, trả tiền mặt được không bác?”\n“Được, hai tệ.”\n“Cháu phải xuống ở trạm nào ạ?”\n“Trạm Bờ Hồ, áp chót.”\n“Đến nơi bác báo cháu một tiếng được không ạ?”\n“Không thành vấn đề!”",
-      "Chạy được nửa đường, xe bỗng dừng. Mấy chú hươu con đang thong thả băng qua đường.\n“Bà con đừng sốt ruột, mình trễ mười phút nhé.” Bác tài nói. Chẳng ai cáu cả. Một cô còn cho Tiểu Sơn một cốc trà nóng.\n“Đến trạm Bờ Hồ rồi!” bác tài nhìn Tiểu Sơn nói. Cậu xuống xe, thấy trên mặt nước tối đen có biết bao nhiêu hoa đăng, ấm áp và yên lặng như những vì sao."
+      "Tiểu Sơn muốn ra hồ xem hoa đăng, nhưng điện thoại hết pin mà trời thì sắp tối. Thấy một ông cụ đang dắt chó đi dạo, cậu bước tới hỏi.\n“Cháu chào ông, ông cho cháu hỏi đường ra bến xe với ạ?”\n“Cứ đi thẳng, đến tiệm bánh mì thì rẽ trái, đi bộ năm phút là tới.”\n“Cháu cảm ơn ông nhiều ạ!”\n“Nhanh lên cháu, chuyến cuối sắp chạy rồi đấy!”",
+      "Tiểu Sơn chạy một mạch rồi nhảy lên xe.\n“Bác ơi, xe này có ra hồ không ạ?”\n“Có.”\n“Bao nhiêu tiền ạ? Điện thoại cháu hết pin, cháu trả tiền mặt được không bác?”\n“Được, hai tệ.”\n“Cháu phải xuống trạm nào ạ?”\n“Trạm Bờ Hồ, gần cuối tuyến ấy.”\n“Đến nơi bác gọi cháu một tiếng được không ạ?”\n“Được, cứ yên tâm!”",
+      "Đi được nửa đường, xe bỗng dừng lại. Mấy chú nai con đang thong thả băng qua đường.\n“Bà con thông cảm, xe mình trễ mười phút nhé.” Bác tài nói. Chẳng ai cằn nhằn gì. Một cô còn rót cho Tiểu Sơn tách trà nóng.\n“Đến Bờ Hồ rồi!” bác tài quay sang nhìn Tiểu Sơn. Cậu xuống xe. Trên mặt nước tối đen, bao nhiêu là hoa đăng, ấm áp và lặng lẽ như những vì sao."
      ],
      "B1": [
-      "Tiểu Sơn ngồi tàu rất lâu, chỉ để xem lễ hội hoa đăng bên hồ. Chẳng ngờ lúc trời sắp tối thì điện thoại hết pin. Không bản đồ, cũng chẳng tra được giờ xe, cậu hít một hơi thật sâu rồi bước về phía một ông cụ đang dắt chó.\n“Cháu chào ông, cho cháu hỏi bến xe đi lối nào ạ?”\n“Cứ đi thẳng, đến tiệm bánh mì rẽ trái, đi năm phút là tới. Đi nhanh lên, chuyến cuối sắp chạy rồi!”\n“Cháu cảm ơn ông!”",
-      "Tiểu Sơn lao lên xe. “Bác tài ơi, xe này có ra hồ không ạ?”\n“Có. Lên đi.”\n“Điện thoại cháu hết pin, cháu trả tiền mặt được không?”\n“Được, hai tệ.”\n“Cháu không rành chỗ này, cháu phải xuống trạm nào ạ?”\n“Trạm Bờ Hồ, áp chót.”\n“Đến nơi phiền bác gọi cháu một tiếng nhé?”\n“Yên tâm, không quên cậu đâu.”",
-      "Đi được nửa đường thì xe dừng lại. Cả một nhà hươu đang băng qua đường, thong dong như thể tất cả thời gian trên đời đều là của chúng.\n“Xin lỗi bà con, chắc trễ khoảng mười phút.” Bác tài nói. Trên xe không một ai phàn nàn. Cô ngồi bên cạnh mở bình giữ nhiệt, rót cho Tiểu Sơn một cốc trà nóng.\n“Trạm Bờ Hồ đây!” cuối cùng bác tài cũng gọi to, mắt nhìn Tiểu Sơn. Trên mặt hồ tối thẫm, hàng trăm ngọn hoa đăng trôi bồng bềnh, như những vì sao ấm áp đang chầm chậm dời chỗ. Con đường này không phải một mình cậu tìm ra. Cậu đã cất tiếng hỏi, và cả buổi tối đã trả lời cậu."
+      "Tiểu Sơn ngồi tàu cả buổi chỉ để đi xem hội hoa đăng bên hồ. Ai ngờ trời sắp tối thì điện thoại hết pin. Không có bản đồ, cũng chẳng tra được giờ xe, cậu hít một hơi thật sâu rồi đi về phía một ông cụ đang dắt chó.\n“Cháu chào ông, ông cho cháu hỏi ra bến xe đi lối nào ạ?”\n“Cứ đi thẳng, đến tiệm bánh mì thì rẽ trái, năm phút là tới. Đi nhanh lên cháu, chuyến cuối sắp chạy rồi!”\n“Cháu cảm ơn ông!”",
+      "Tiểu Sơn lao lên xe. “Bác ơi, xe này có ra hồ không ạ?”\n“Có. Lên đi cháu.”\n“Điện thoại cháu hết pin, cháu trả tiền mặt được không?”\n“Được, hai tệ.”\n“Cháu không rành khu này, cháu phải xuống trạm nào ạ?”\n“Trạm Bờ Hồ, trạm kế cuối.”\n“Đến nơi bác gọi cháu một tiếng được không ạ?”\n“Yên tâm, bác không quên đâu.”",
+      "Đi được nửa đường thì xe dừng lại. Cả một gia đình nai đang băng qua đường, thong dong như thể có cả ngày để đi.\n“Xin lỗi bà con, chắc mình trễ khoảng mười phút.” Bác tài nói. Trên xe chẳng ai phàn nàn. Cô ngồi bên cạnh mở bình giữ nhiệt, rót cho Tiểu Sơn một tách trà nóng.\n“Trạm Bờ Hồ đây!” mãi rồi bác tài cũng gọi to, mắt nhìn Tiểu Sơn. Trên mặt hồ tối thẫm, hàng trăm ngọn hoa đăng bồng bềnh trôi, như những vì sao ấm áp đang chầm chậm dạo chơi. Con đường này đâu phải một mình cậu tìm ra. Cậu chỉ mở lời hỏi, vậy mà suốt cả buổi tối, gặp ai cậu cũng được giúp."
      ],
      "B2": [
-      "Lễ hội hoa đăng bên hồ mỗi năm chỉ có một lần, Tiểu Sơn đặc biệt xin nghỉ phép để đến. Trớ trêu là đúng lúc ấy điện thoại tự tắt nguồn, bản đồ, vé xe, giờ chạy, tất cả mất theo. Đứng ở góc phố trời đang sẫm dần, cậu buộc phải làm cái việc mà bình thường tránh được là tránh: nói chuyện với người lạ.\n“Xin lỗi, cháu làm phiền một chút, cho cháu hỏi đường ra bến xe với ạ?”\n“Đi thẳng đến tiệm bánh mì, rẽ trái là thấy.” Chú chó của ông cụ vẫy đuôi rối rít với cậu. “Đi bộ chưa tới năm phút. Nhưng phải nhanh lên, lỡ chuyến này là hết xe đấy.”",
-      "Cửa xe đang sắp đóng. “Khoan đã! Xe này có ra hồ không ạ?”\n“Cậu lên thì nó ra.” Bác tài thủng thẳng đáp.\n“Điện thoại cháu hết pin, trong người chỉ có tiền mặt.”\n“Tiền mặt cũng là tiền mà. Đi đâu? Bờ hồ hả? Trạm áp chót, đến nơi tôi gọi.”\n“Cháu cảm ơn bác nhiều lắm, vùng này cháu chẳng rành chút nào.”",
-      "Khi xe vào đến rừng, bác tài nhẹ nhàng đạp phanh. Trong ánh đèn xe là mấy chú hươu, rõ ràng chưa bao giờ xem bảng giờ chạy.\n“Bà con ơi, mình phải trễ chừng mười phút rồi.” Bác tắt máy luôn. Bốn bề vừa lặng xuống, người trên xe lại rôm rả trò chuyện. Có người chia bánh quy, có người rót cho Tiểu Sơn cốc trà nóng: “Mới đến lần đầu hả? Vậy thì cái đẹp nhất còn ở phía trước.”\nCô nói không sai. “Cậu trai ra hồ ơi, đến rồi!” Tiểu Sơn xuống xe. Hàng trăm ngọn đèn trôi trên mặt nước đen thẫm, ngọn này kề ngọn kia. Cậu nghĩ, giá mà điện thoại còn pin, có lẽ cả tối nay cậu chẳng nói với ai lấy một câu."
+      "Hội hoa đăng bên hồ mỗi năm chỉ có một lần, Tiểu Sơn đã xin nghỉ hẳn một ngày để đi. Oái oăm thay, đúng lúc ấy điện thoại sập nguồn, thế là bản đồ, vé xe, giờ chạy đều đi theo nó. Đứng ở góc phố trời đang nhá nhem, cậu đành phải làm cái việc mà ngày thường cứ tránh được là tránh: bắt chuyện với người lạ.\n“Dạ xin lỗi, ông cho cháu hỏi đường ra bến xe với ạ?”\n“Đi thẳng đến tiệm bánh mì, rẽ trái là thấy.” Chú chó của ông cụ vẫy đuôi rối rít với cậu. “Đi bộ chưa tới năm phút đâu. Nhưng nhanh lên cháu, lỡ chuyến này là hết xe đấy.”",
+      "Cửa xe sắp đóng đến nơi. “Khoan đã bác ơi! Xe này có ra hồ không ạ?”\n“Cậu lên thì xe ra.” Bác tài thủng thẳng đáp.\n“Điện thoại cháu hết pin, cháu chỉ có tiền mặt thôi ạ.”\n“Tiền mặt thì cũng là tiền chứ sao. Đi đâu? Ra hồ hả? Trạm kế cuối, đến nơi tôi gọi.”\n“Cháu cảm ơn bác nhiều lắm, khu này cháu lạ hoắc luôn.”",
+      "Xe đi vào rừng được một đoạn thì bác tài nhẹ nhàng đạp phanh. Trong ánh đèn pha là mấy chú nai, rõ là chẳng bao giờ xem giờ xe chạy.\n“Bà con ơi, mình trễ chừng mười phút nhé.” Bác tắt máy luôn. Xung quanh vừa yên ắng thì trên xe lại rôm rả hẳn lên. Người chia bánh quy, người rót cho Tiểu Sơn tách trà nóng: “Lần đầu đến đây hả cháu? Thế thì cảnh đẹp nhất còn ở phía trước đấy.”\nCô ấy nói chẳng sai. “Cậu trai ra hồ ơi, đến nơi rồi!” Tiểu Sơn xuống xe. Hàng trăm ngọn đèn nối nhau trôi trên mặt nước đen thẫm. Cậu nghĩ, nếu điện thoại còn pin, chắc cả tối nay cậu chẳng nói với ai lấy một câu."
      ],
      "C1": [
-      "Tiểu Sơn thuộc kiểu người thà đi lòng vòng ba lượt chứ nhất định không chịu hỏi đường một lần. Cái tật ấy lâu nay vẫn được chiếc điện thoại che giúp. Nhưng chiều tối hôm đó, màn hình tắt ngóm, mà cách đó hai mươi cây số, hội hoa đăng sắp bắt đầu.\n“Cháu chào ông, cháu muốn ra bến xe, đi đường nào nhanh nhất ạ?”\nÔng cụ dắt chó dường như đã chờ có người hỏi câu này từ lâu: “Đi thẳng, đến tiệm bánh mì rẽ trái, ngẩng đầu lên là thấy. Đừng có lề mề nhé, chuyến tới là chuyến cuối rồi.”",
-      "“Bác có ra hồ không ạ?” Một chân Tiểu Sơn đã bước lên cửa xe, hơi thở còn chưa kịp đều.\n“Chỗ nào có trạm là tôi đến,” bác tài nói, “bờ hồ cũng có trạm. Điện thoại hết pin hả? Không sao, đưa hai tệ là được.”\n“Cháu lạ nước lạ cái, đến nơi phiền bác nhắc cháu một tiếng được không ạ?”\n“Trạm Bờ Hồ. Ngồi đi, tôi chưa bỏ sót ai bao giờ.”",
-      "Rừng cây nuốt chửng chiếc xe đã lâu thì nó từ từ dừng lại. Phía trước, mấy chú hươu đang băng qua đường, ung dung như dạo chơi trong sân nhà mình.\n“Thưa quý khách, chúng ta sẽ trễ khoảng mười phút. Ai có ý kiến xin phản ánh với khu rừng.”\nCả xe cười ồ. Hương trà bạc hà thoảng ra từ bình giữ nhiệt, Tiểu Sơn chưa kịp khách sáo thì cái cốc đã nằm trong tay. Về sau, bác tài gọi đích danh cậu, vì lúc ấy cả xe đều biết cậu rồi, và cậu bỗng thấy hơi tiếc khi phải xuống.\nRồi cậu nhìn thấy hồ. Hàng trăm ngọn đèn lướt qua mặt nước, tách riêng ra thì chẳng ngọn nào soi sáng được gì; nhưng gộp lại, chúng sáng hơn cả trăng. Tiểu Sơn thấy những người cậu gặp tối nay cũng giống như vậy."
+      "Tiểu Sơn thuộc kiểu người thà đi vòng đi vèo ba lượt chứ nhất quyết không chịu hỏi đường. Bao lâu nay, nhờ có điện thoại nên chẳng ai biết cái tật ấy. Nhưng chiều tối hôm đó màn hình tắt ngóm, mà cách đó hai mươi cây số, hội hoa đăng sắp bắt đầu.\n“Cháu chào ông, cháu muốn ra bến xe thì đi đường nào nhanh nhất ạ?”\nÔng cụ dắt chó trông như đã chờ có người hỏi câu này từ lâu: “Đi thẳng, đến tiệm bánh mì thì rẽ trái, ngẩng lên là thấy. Đừng có la cà nhé, chuyến tới là chuyến cuối rồi đấy.”",
+      "“Bác có ra hồ không ạ?” Tiểu Sơn vừa đặt một chân lên xe vừa thở hổn hển.\n“Chỗ nào có trạm là tôi đến,” bác tài nói, “mà hồ thì có trạm. Điện thoại hết pin hả? Không sao, đưa hai tệ là được.”\n“Cháu lạ nước lạ cái, đến nơi bác nhắc cháu một tiếng được không ạ?”\n“Trạm Bờ Hồ. Ngồi đi, tôi chưa bỏ quên ai bao giờ.”",
+      "Xe chạy mãi trong rừng rồi từ từ dừng lại. Phía trước, mấy chú nai đang băng qua đường, ung dung như dạo chơi trong sân nhà mình.\n“Kính thưa quý khách, xe chúng ta sẽ trễ khoảng mười phút. Ai có ý kiến gì xin mời góp ý với khu rừng ạ.”\nCả xe cười ồ. Hương trà bạc hà tỏa ra từ một chiếc bình giữ nhiệt, Tiểu Sơn chưa kịp khách sáo thì tách trà đã nằm gọn trong tay. Lúc gần đến nơi, bác tài gọi hẳn tên cậu, vì khi ấy cả xe đã quen cậu rồi, và cậu bỗng thấy tiếc vì phải xuống.\nRồi hồ hiện ra trước mắt. Hàng trăm ngọn đèn lướt trên mặt nước. Tách riêng ra thì chẳng ngọn nào soi sáng được gì, nhưng tụ lại, chúng sáng hơn cả trăng. Tiểu Sơn thấy những người cậu gặp tối nay cũng giống hệt như thế."
      ],
      "C2": [
-      "Điện thoại hết pin là tai họa nhỏ nhất trên đời, thế mà cũng đủ khiến một con người đứng ở góc phố lạ hoàn toàn mất phương hướng. Mới vừa rồi, Tiểu Sơn còn biết rành rành mình ở đâu: cậu là một chấm xanh trên bản đồ. Giờ thì cậu chỉ là một người đeo ba lô giữa hoàng hôn. Vì hội hoa đăng bên hồ, cậu đã băng qua hơn nửa tỉnh; nếu còn không chịu mở miệng, lễ hội này vắng cậu rồi cũng sẽ trôi qua như thường.\n“Xin lỗi, cháu làm phiền ông chút. Ra bến xe đi lối nào ạ?”\n“Phiền gì đâu.” Ông cụ nói, đến con chó của ông trông cũng có vẻ vui. “Cứ đi thẳng, ngửi thấy mùi bánh mì thì rẽ trái. Năm phút. Còn cậu hôm nay thì bốn phút thôi.”",
-      "Cậu mất có ba phút rưỡi.\n“Bờ hồ ạ?” cậu thở không ra hơi, chỉ rặn được bấy nhiêu.\n“Bờ hồ.” Bác tài gật đầu. “Hai tệ. Điện thoại hết pin chứ gì? Nhìn là biết.”\n“Thế cháu xuống ở…”\n“Trạm Bờ Hồ, tôi gọi cho. Trông cậu đúng kiểu phải có người gọi một tiếng.”",
-      "Trong khoảng tối giữa hai ngôi làng, xe từ từ đứng lại. Năm chú hươu đi qua trước đèn xe, như đang tổng duyệt một vở diễn.\n“Chừng mười phút,” bác tài tắt máy, “bấm còi thì bất lịch sự quá.”\nThế là chuyện chẳng bao giờ xảy ra trên xe buýt lại xảy ra: người ta ngẩng đầu lên và nhìn nhau. Trà chuyền đi một vòng, có người kể về hoa đăng thuở bé, và Tiểu Sơn, cả ngày hầu như chưa nói câu nào, cũng góp một câu chuyện của mình.\n“Trạm Bờ Hồ!” Cậu xuống xe, phía sau, ô cửa nào cũng có người vẫy tay. Trên mặt nước đen như mực, những ngọn đèn nối nhau trôi qua, chậm rãi như ý nghĩ trước lúc chìm vào giấc ngủ. Theo thói quen, cậu sờ tìm điện thoại để giữ chúng lại, được nửa chừng thì bật cười. Cậu buông tay xuống, và cứ thế mà ngắm."
+      "Hết pin điện thoại chắc là tai họa nhỏ nhất trên đời, thế mà cũng đủ khiến một người lớn đứng ngẩn ra giữa góc phố lạ. Mới vừa nãy thôi, Tiểu Sơn còn biết rõ mình ở đâu: cậu là một chấm xanh trên bản đồ. Giờ cậu chỉ còn là một người đeo ba lô lúc trời nhá nhem. Vì hội hoa đăng, cậu đã đi hơn nửa tỉnh; cứ ngậm tăm thế này thì vắng cậu, hội vẫn sẽ vui như thường.\n“Dạ xin lỗi, cháu làm phiền ông một chút. Ra bến xe đi lối nào ạ?”\n“Phiền gì đâu.” Ông cụ nói, đến con chó của ông trông cũng hớn hở. “Cứ đi thẳng, ngửi thấy mùi bánh mì thì rẽ trái. Năm phút. Riêng cậu hôm nay thì bốn phút thôi.”",
+      "Cậu chạy hết có ba phút rưỡi.\n“Ra hồ ạ?” Cậu thở không ra hơi, chỉ nói được có thế.\n“Ra hồ.” Bác tài gật đầu. “Hai tệ. Điện thoại hết pin chứ gì? Nhìn là biết ngay.”\n“Thế cháu xuống ở…”\n“Trạm Bờ Hồ, để tôi gọi. Trông cậu đúng kiểu phải có người gọi mới nhớ.”",
+      "Đến quãng tối om giữa hai ngôi làng, xe từ từ đứng lại. Năm chú nai lần lượt đi qua trước đèn xe, như đang tổng duyệt một vở diễn.\n“Chừng mười phút nhé,” bác tài tắt máy, “bấm còi thì bất lịch sự quá.”\nThế rồi điều chẳng mấy khi xảy ra trên xe buýt lại xảy ra: mọi người ngẩng lên nhìn nhau. Trà chuyền một vòng, có người kể chuyện hoa đăng hồi bé, và Tiểu Sơn, người cả ngày hầu như chưa mở miệng, cũng góp một chuyện của mình.\n“Trạm Bờ Hồ!” Cậu xuống xe, sau lưng, ô cửa nào cũng có người vẫy tay. Trên mặt nước đen như mực, những ngọn đèn nối nhau trôi, chầm chậm như ý nghĩ lúc thiu thiu ngủ. Theo thói quen, cậu thò tay tìm điện thoại để chụp lại, được nửa chừng thì bật cười. Cậu buông tay, và cứ thế đứng ngắm."
      ]
     },
     "phrases": [
      [
       "请问 ， 汽车 站 怎么 走 ？",
-      "Cho hỏi, bến xe đi thế nào?"
+      "Cho hỏi, ra bến xe đi thế nào ạ?"
      ],
      [
       "一直 往前 走 ， 再 往左 拐 。",
-      "Đi thẳng, rồi rẽ trái."
+      "Cứ đi thẳng rồi rẽ trái."
      ],
      [
       "这 车 到 湖边 吗 ？",
-      "Xe này có ra hồ không?"
+      "Xe này có ra hồ không ạ?"
      ],
      [
       "我 应该 在 哪一 站 下车 ？",
-      "Tôi phải xuống ở trạm nào?"
+      "Tôi phải xuống trạm nào ạ?"
      ],
      [
       "到 了 麻烦 您 叫 我 一声 。",
-      "Đến nơi phiền anh/chị gọi tôi một tiếng."
+      "Đến nơi anh/chị gọi tôi một tiếng nhé."
      ],
      [
       "可以 付 现金 吗 ？",
-      "Trả tiền mặt được không?"
+      "Tôi trả tiền mặt được không?"
      ],
      [
       "大概 要 晚 点 十 分钟 。",
@@ -523,7 +523,7 @@ LS.STORIES.push(...[
      "B": [
       {
        "q": "怎么问路？",
-       "vi": "Hỏi đường thế nào?",
+       "vi": "Muốn hỏi đường, bạn nói thế nào?",
        "options": [
         "这个多少钱？",
         "请问，去汽车站怎么走？",
@@ -533,7 +533,7 @@ LS.STORIES.push(...[
       },
       {
        "q": "“到了麻烦您叫我一声”，小山想要什么？",
-       "vi": "“到了麻烦您叫我一声”, Tiểu Sơn muốn gì?",
+       "vi": "Khi nói “到了麻烦您叫我一声”, Tiểu Sơn muốn nhờ gì?",
        "options": [
         "请司机开快一点",
         "到站的时候，请司机告诉他",
@@ -545,7 +545,7 @@ LS.STORIES.push(...[
      "C": [
       {
        "q": "手机没电，为什么最后变成了好事？",
-       "vi": "Vì sao điện thoại hết pin cuối cùng lại thành chuyện hay?",
+       "vi": "Vì sao điện thoại hết pin mà cuối cùng lại hóa hay?",
        "options": [
         "他省了钱",
         "他和很多人说了话",
@@ -625,56 +625,56 @@ LS.STORIES.push(...[
     },
     "vi": {
      "A1": [
-      "Ngoài trời đang có tuyết. Tô Tình bước vào một nhà trọ nhỏ.\n“Chào chị, em có đặt một phòng. Em họ Tô.”\n“Chào mừng em! Ở ba đêm phải không?”\n“Vâng. Bữa sáng mấy giờ ạ?”\n“Bảy giờ đến mười giờ. Đây là thẻ phòng của em.”",
-      "Phòng nhỏ mà xinh, nhưng lạnh quá! Tô Tình xuống lầu tìm bà chủ.\n“Chị ơi, ngại quá, phòng em lạnh lắm, điều hòa hỏng rồi ạ.”\n“Chị xin lỗi em nhé!” Bà chủ đưa cô một chiếc chăn dày và một ly sữa nóng.",
-      "Hai người ngồi uống sữa với nhau, nói bao nhiêu là chuyện. Ngoài kia tuyết vẫn rơi.\nBa ngày sau, Tô Tình phải về.\n“Tạm biệt em! Lần sau lại đến nhé!”\n“Nhất định em sẽ đến!” Tô Tình nói."
+      "Ngoài trời tuyết đang rơi. Tô Tình bước vào một nhà trọ nhỏ.\n“Chào chị, em có đặt phòng ạ. Em họ Tô.”\n“Chào em! Em ở ba đêm phải không?”\n“Dạ vâng. Mấy giờ có bữa sáng hả chị?”\n“Từ bảy giờ đến mười giờ. Thẻ phòng của em đây.”",
+      "Phòng nhỏ mà xinh, chỉ có điều lạnh quá! Tô Tình xuống lầu tìm bà chủ.\n“Chị ơi, phòng em lạnh lắm, điều hòa hỏng mất rồi ạ.”\n“Ôi, chị xin lỗi em nhé!” Bà chủ đưa cho cô chiếc chăn dày và một ly sữa nóng.",
+      "Hai chị em ngồi uống sữa, trò chuyện mãi không hết chuyện. Ngoài kia tuyết vẫn rơi.\nBa ngày sau, Tô Tình phải ra về.\n“Tạm biệt em! Lần sau lại đến chơi nhé!”\n“Nhất định rồi ạ!” Tô Tình nói."
      ],
      "A2": [
-      "Tuyết rơi, đường vừa dốc vừa trơn. Tô Tình kéo vali bước vào nhà trọ nhỏ trên núi.\n“Chào chị, em đặt phòng trên mạng, em tên Tô Tình ạ.”\n“Chào em, chào em! Ở ba đêm nhỉ? Cho chị xem chứng minh thư một chút nhé.”\n“Vâng ạ. Bữa sáng mấy giờ bắt đầu hả chị?”\n“Bảy giờ đến mười giờ, ngay tầng một.”\n“Cho em hỏi mật khẩu Wi-Fi là gì ạ?”\n“Ghi trên tấm thẻ cạnh giường đấy em.”",
-      "Căn phòng nằm dưới mái, có ô cửa sổ tròn tròn, rất đáng yêu. Nhưng bên trong lạnh ghê gớm. Tô Tình lại xuống lầu.\n“Chị ơi, em làm phiền chút, hình như lò sưởi phòng em hỏng rồi ạ.”\n“Ôi, xin lỗi em quá! Giờ muộn rồi, mai mới sửa được. Em qua đây ngồi với chị đi, ở đây có bếp lửa.”\nBà chủ mang ra một tấm chăn dày, còn nấu cả trà gừng.",
-      "Hai chị em trò chuyện đến khuya: chuyện tuyết, chuyện món ngon, chuyện nhà mình. Lúc Tô Tình về phòng, cả người cô ấm sực.\nSáng ngày cuối, cô hỏi: “Em gửi tạm hành lý ở đây được không ạ? Chiều em quay lại lấy.”\n“Được chứ. Lần sau em đến, chắc chắn lò sưởi sửa xong rồi!”\nTô Tình cười: “Em lại mong nó vẫn hỏng cơ.”"
+      "Tuyết rơi, đường vừa dốc vừa trơn. Tô Tình kéo vali bước vào một nhà trọ nhỏ trên núi.\n“Chào chị, em có đặt phòng trên mạng, em tên Tô Tình ạ.”\n“Chào em, vào đây, vào đây! Em ở ba đêm nhỉ? Cho chị xem giấy tờ một chút nhé.”\n“Dạ đây ạ. Mấy giờ có bữa sáng hả chị?”\n“Từ bảy giờ đến mười giờ, ngay tầng một thôi.”\n“Chị cho em xin mật khẩu Wi-Fi với ạ?”\n“Chị ghi trên tấm thẻ cạnh giường ấy em.”",
+      "Căn phòng nằm ngay dưới mái nhà, có ô cửa sổ tròn trông rất xinh. Nhưng trong phòng lạnh ơi là lạnh. Tô Tình đành xuống lầu.\n“Chị ơi, em làm phiền chị chút, hình như lò sưởi phòng em hỏng rồi ạ.”\n“Ôi, chị xin lỗi em nhé! Giờ muộn quá rồi, mai mới có thợ sửa. Em qua đây ngồi với chị đã, bên này có bếp lửa.”\nBà chủ mang ra một chiếc chăn dày, lại còn nấu cả trà gừng.",
+      "Hai chị em trò chuyện đến khuya: chuyện tuyết, chuyện ăn uống, chuyện nhà cửa. Lúc về phòng, Tô Tình thấy cả người ấm sực.\nSáng hôm về, cô hỏi: “Em gửi nhờ hành lý ở đây được không chị? Chiều em quay lại lấy.”\n“Được chứ em. Lần sau em đến, thế nào lò sưởi cũng sửa xong rồi!”\nTô Tình cười: “Em lại mong nó cứ hỏng cơ.”"
      ],
      "B1": [
-      "Nhà trọ nằm ở cuối một con đường tuyết vừa dốc vừa trơn. Sau quầy, một người phụ nữ dáng cao ngẩng lên, tay áo còn dính bột mì.\n“Chào chị, em có đặt phòng, tên Tô Tình ạ.”\n“Chào mừng em! Ba đêm phải không? Phiền em cho chị xem giấy tờ một chút.”\n“Đây ạ. Mấy giờ thì có bữa sáng hả chị?”\n“Bảy giờ đến mười giờ, trong căn phòng có cái lò sưởi màu xanh.”\n“Mật khẩu Wi-Fi là gì vậy chị?”\n“Ghi trên tấm thẻ đầu giường ấy. Phòng em ở dưới mái, lên cầu thang cẩn thận kẻo cụng đầu nhé!”",
-      "Căn phòng bé xíu, ngoài ô cửa tròn tuyết bay trắng xóa, đẹp vô cùng. Nhưng mà lạnh, lạnh thấu xương. Tô Tình hơi ngại ngùng đi xuống lầu lần nữa.\n“Em xin lỗi làm phiền chị, lò sưởi phòng em hỏng rồi ạ.”\n“Trời, chị xin lỗi em nhiều lắm! Mai thợ mới đến được. Em chờ chút, để chị lấy cho em mấy thứ.”\nBà chủ ôm ra một tấm chăn len, một túi chườm nóng, và bưng thêm hai ly ca cao. “Em có muốn ngồi bên lò sưởi một lát không?”",
-      "Hai người trò chuyện đến tận nửa đêm: về tuyết, về cách làm bánh mì, về những nơi mỗi người đã rời đi.\nSáng ngày cuối, Tô Tình hỏi: “Em gửi hành lý đến chiều được không chị?”\n“Được quá đi chứ. Lần sau em đến, lò sưởi nhất định sẽ chạy tốt, chị hứa đấy.”\n“Em thì lại hơi mong nó vẫn hỏng cơ.” Tô Tình nói."
+      "Nhà trọ nằm ở cuối con đường tuyết vừa dốc vừa trơn. Sau quầy, một chị dáng người cao cao ngẩng lên, tay áo còn dính bột mì.\n“Chào chị, em có đặt phòng, tên Tô Tình ạ.”\n“Chào em! Em ở ba đêm phải không? Cho chị xem giấy tờ một chút nhé.”\n“Dạ đây ạ. Mấy giờ có bữa sáng hả chị?”\n“Từ bảy giờ đến mười giờ, trong căn phòng có lò sưởi màu xanh ấy.”\n“Chị cho em xin mật khẩu Wi-Fi với?”\n“Chị ghi trên tấm thẻ đầu giường rồi. Phòng em ở sát mái, lên cầu thang cẩn thận kẻo cụng đầu nhé!”",
+      "Căn phòng bé xíu, ngoài ô cửa tròn tuyết bay trắng xóa, đẹp vô cùng. Nhưng mà lạnh, lạnh thấu xương. Tô Tình ngần ngại một lúc rồi cũng xuống lầu.\n“Chị ơi, em làm phiền chị chút, lò sưởi phòng em hỏng rồi ạ.”\n“Trời ơi, chị xin lỗi em nhiều lắm! Mai thợ mới đến được. Em chờ chút, chị lấy cho mấy thứ này.”\nBà chủ ôm ra một chiếc chăn len, một túi chườm nóng, rồi bưng thêm hai ly ca cao. “Em ngồi bên lò sưởi với chị một lát nhé?”",
+      "Hai người trò chuyện đến tận nửa đêm: chuyện tuyết, chuyện làm bánh mì, chuyện những nơi mỗi người đã rời đi.\nSáng hôm về, Tô Tình hỏi: “Em gửi hành lý đến chiều được không chị?”\n“Được chứ em. Lần sau em đến, thế nào lò sưởi cũng chạy ngon lành, chị hứa đấy.”\n“Em thì lại hơi mong nó cứ hỏng cơ.” Tô Tình nói."
      ],
      "B2": [
-      "Lúc Tô Tình khó khăn lắm mới tìm được nhà trọ ấy, tuyết đã chui cả vào cổ áo cô. Bà chủ là một người phụ nữ cao lớn, cổ tay áo dính bột mì, chưa đợi cô mở lời đã đỡ lấy chiếc vali.\n“Em Tô phải không? Ở ba đêm?”\n“Vâng. Có kèm bữa sáng không chị?”\n“Có, bảy giờ đến mười giờ, bánh bao chị tự gói đấy.”\n“Ở đây có Wi-Fi không ạ?”\n“Có, mật khẩu ở đầu giường. Lên lầu nhớ cúi đầu, căn nhà này còn già hơn tuổi hai chị em mình cộng lại.”",
-      "Căn phòng chẳng rộng hơn cái tủ quần áo là bao, ngoài ô cửa tròn, bông tuyết đang nhảy múa. Tiếc là hơi thở của Tô Tình cũng nhảy múa theo: lò sưởi lạnh ngắt. Ban đầu cô định mặc nguyên áo khoác mà ngủ tạm một đêm cho xong, nghĩ tới nghĩ lui, cuối cùng vẫn xuống lầu.\n“Có chuyện này em hơi ngại nói, hình như lò sưởi không nóng chị ạ.”\n“Ôi trời, may mà em nói! Sớm nhất cũng phải sáng mai thợ mới đến, nhưng chị đâu thể để em chịu rét cả đêm được.”\nMột tấm chăn len, một túi chườm, hai ly trà gừng bốc khói. Chẳng mấy chốc, hai người đã ngồi bên chiếc lò sưởi màu xanh.",
-      "Bảo là ngồi mười lăm phút, thế mà ngồi luôn đến nửa đêm. Bà chủ kể, hai mươi năm trước lúc mua căn nhà này, đến cái bánh bao chị còn chưa biết gói. Tô Tình thì kể về công việc mình vừa nghỉ, chuyện mà cô chưa nói với bất kỳ ai.\nHôm trả phòng, chiếc vali được ở lại thêm một buổi chiều. “Lần sau đến, chắc chắn lò sưởi sửa xong, chị nói là làm.” Bà chủ bảo.\n“Chị đừng sửa kỹ quá nhé.” Tô Tình đáp."
+      "Chật vật mãi Tô Tình mới tìm được nhà trọ, tuyết đã chui cả vào cổ áo. Bà chủ dáng người cao lớn, cổ tay áo dính bột mì, chưa đợi cô mở lời đã đỡ lấy chiếc vali.\n“Em Tô phải không? Em ở ba đêm nhỉ?”\n“Vâng ạ. Có kèm bữa sáng không chị?”\n“Có chứ, từ bảy giờ đến mười giờ, bánh bao chị tự tay làm đấy.”\n“Ở đây có Wi-Fi không chị?”\n“Có, mật khẩu ở đầu giường. Lên lầu nhớ cúi đầu nhé, nhà này còn nhiều tuổi hơn cả hai chị em mình cộng lại.”",
+      "Căn phòng chỉ nhỉnh hơn cái tủ quần áo một chút, ngoài ô cửa tròn, bông tuyết đang nhảy múa. Khổ nỗi hơi thở của Tô Tình cũng bay lượn trắng xóa: lò sưởi lạnh ngắt. Ban đầu cô định mặc nguyên áo khoác ngủ tạm một đêm, nhưng nghĩ tới nghĩ lui rồi cũng xuống lầu.\n“Chị ơi, nói ra em hơi ngại, nhưng hình như lò sưởi không ấm ạ.”\n“Trời ơi, may mà em nói! Sớm nhất cũng phải sáng mai thợ mới đến, nhưng chị nào nỡ để em chịu rét cả đêm.”\nMột chiếc chăn len, một túi chườm, hai ly trà gừng bốc khói. Chẳng mấy chốc, hai chị em đã ngồi bên chiếc lò sưởi màu xanh.",
+      "Bảo là ngồi mười lăm phút, thế mà ngồi một mạch đến nửa đêm. Bà chủ kể hai mươi năm trước, lúc mua căn nhà này, chị còn chưa biết làm cả bánh bao. Tô Tình thì kể về công việc mình vừa nghỉ, chuyện mà cô chưa nói với ai.\nHôm trả phòng, chiếc vali được nán lại thêm một buổi chiều. “Lần sau em đến, chắc chắn lò sưởi sửa xong rồi, chị nói là làm.” Bà chủ bảo.\n“Chị đừng sửa tốt quá nhé.” Tô Tình đáp."
      ],
      "C1": [
-      "Tuyết biến con hẻm nhỏ thành một cái cầu trượt, còn nhà trọ thì nằm phục ngay trên đỉnh cầu trượt ấy. Tô Tình leo lên đến cửa, thở hổn hển, tất ướt sũng, trong bụng lặng lẽ tự hỏi: đang yên đang lành, sao lại đi du lịch một mình làm gì?\n“Chào chị, chắc là có một phòng đặt dưới tên Tô Tình ạ.”\n“Có, lại còn là phòng đẹp nhất.” Bà chủ phủi bột mì trên tay áo. “Ba đêm, kèm bữa sáng. Bảy giờ là có, nhưng mùa đông ở đây, trước tám giờ chẳng người bình thường nào dậy nổi.”\n“Thế thì em yên tâm rồi. Còn Wi-Fi ạ?”\n“Hễ gió không to là dùng được. Mật khẩu trên tấm thẻ nhỏ ở đầu giường.”",
-      "Phòng đẹp nhất hóa ra là một căn gác xép, ngoài ô cửa tròn, tuyết lặng lẽ rơi. Suýt nữa Tô Tình đã phải lòng nó ngay tại chỗ, nếu như chỉ vài phút sau mấy ngón tay không tê cóng. Cô vặn công tắc lò sưởi, gõ gõ, còn ngọt nhạt dỗ dành nó mấy câu, cuối cùng đành lại trèo xuống lầu.\n“Em không muốn làm phiền chị đâu, nhưng lò sưởi mãi mà không nóng.”\n“Cái lò sưởi nó phiền, chứ em phiền gì!” Bà chủ cuống lên thật. “Thợ thì mai mới liên lạc được. Tối nay em chịu khó vậy, qua một đêm với chị và cái lò này nhé.”",
-      "Hai người quấn chăn ngồi trước chiếc lò xanh, uống trà gừng, nói chuyện tuyết, chuyện ủ bột, rồi khi ngọn lửa thấp dần, lại nói sang những điều mà người ta chỉ có thể thốt ra với người lạ. Chuông điểm mười hai giờ, chẳng ai đứng dậy.\n“Hành lý của em, không biết có gửi thêm đến chiều được không ạ?” Sáng ngày thứ ba, Tô Tình hỏi.\n“Hành lý thích ở bao lâu thì ở. Em cũng thế.”\nLên tàu rồi cô mới phát hiện, cả chuyến đi mình chẳng chụp lấy một tấm ảnh nào. Nhưng cô biết mình sẽ không quên. Lạ thay, điều cô nhớ kỹ nhất lại chính là cái thứ bị hỏng ấy."
+      "Tuyết biến con hẻm nhỏ thành cái cầu trượt, còn nhà trọ thì nằm chễm chệ trên đỉnh. Tô Tình leo được đến cửa thì thở không ra hơi, tất ướt sũng, bụng bảo dạ: đang yên đang lành, tự dưng đi du lịch một mình làm gì không biết?\n“Chào chị, chắc là có phòng đặt dưới tên Tô Tình ạ.”\n“Có, lại còn là phòng đẹp nhất nữa.” Bà chủ phủi bột mì trên tay áo. “Ba đêm, kèm bữa sáng. Bảy giờ là có rồi, nhưng mùa đông ở đây, trước tám giờ chẳng ai tỉnh táo mà dậy nổi đâu.”\n“Thế thì em yên tâm rồi. Còn Wi-Fi thì sao ạ?”\n“Trời không gió to là dùng được. Mật khẩu ghi trên tấm thẻ ở đầu giường ấy.”",
+      "Phòng đẹp nhất hóa ra là một căn gác xép, ngoài ô cửa tròn, tuyết lặng lẽ rơi. Tô Tình đã suýt phải lòng nó ngay tại chỗ, nếu chỉ vài phút sau mấy ngón tay không tê cứng. Cô vặn núm lò sưởi, gõ gõ vài cái, còn ngọt nhạt dỗ nó mấy câu, cuối cùng đành lục tục xuống lầu.\n“Em không định làm phiền chị đâu, nhưng lò sưởi mãi mà chẳng ấm lên ạ.”\n“Cái lò sưởi mới phiền, chứ em thì phiền gì!” Bà chủ cuống cả lên. “Mai chị mới gọi được thợ. Tối nay em chịu khó ngồi đây với chị và cái lò này vậy nhé.”",
+      "Hai chị em quấn chăn ngồi trước chiếc lò xanh, uống trà gừng, hết chuyện tuyết lại đến chuyện ủ bột. Rồi khi ngọn lửa lụi dần, họ nói cả những điều mà người ta chỉ dám nói với người lạ. Đồng hồ điểm mười hai giờ, vẫn chẳng ai đứng dậy.\n“Chị ơi, em gửi hành lý thêm đến chiều được không ạ?” Sáng ngày thứ ba, Tô Tình hỏi.\n“Hành lý cứ để đấy, bao lâu cũng được. Em cũng thế.”\nLên tàu rồi cô mới sực nhớ, cả chuyến đi mình chẳng chụp lấy một tấm ảnh nào. Nhưng cô biết mình sẽ không quên. Lạ thật, thứ cô nhớ nhất lại chính là cái lò sưởi hỏng ấy."
      ],
      "C2": [
-      "Người giữa mùa đông giá rét mà một mình tìm lên núi, nếu không phải muốn tìm lấy điều gì thì cũng là muốn bỏ lại điều gì. Giả như có ai hỏi Tô Tình thuộc loại nào, cô thật tình không trả lời được. May mà chẳng ai hỏi. Bà chủ hai cánh tay phủ đầy bột mì, chỉ liếc qua đôi giày ướt sũng của cô.\n“Tô Tình, ba đêm, đúng chứ? Vào mau đi, đứng nữa là mọc rễ đấy.”\n“Cảm ơn chị. Có cần làm thủ tục gì không ạ?”\n“Mai hãy hay. Bữa sáng bảy giờ đến mười giờ, mật khẩu Wi-Fi ở đầu giường. Cái xà ngang chỗ cầu thang chưa thua ai bao giờ, em nhớ mà cúi đầu.”",
-      "Căn phòng gác mái như rơi ra từ một cuốn truyện cổ tích: một chiếc giường, một cái ghế, một ô cửa tròn, trong khung cửa ngoài tuyết ra chẳng có gì. Chỉ có điều nhiệt độ cũng giống truyện cổ tích nốt, một cuốn truyện bị ai bỏ quên ngoài sân suốt mùa đông. Tròn hai mươi phút, Tô Tình tính xem có thể mặc chồng lên nhau được mấy lớp áo. Không nói ra vốn là sở trường của cô. Lần này, cô nói.\n“Chị đừng trách em nhé, cái lò sưởi chẳng có động tĩnh gì cả.”\n“Trách á? Mai mà thấy em đông thành que kem thì chị mới trách.” Nồi đã reo trên bếp. “Mai thợ mới đến. Tối nay, cái lò này sưởi cho hai người.”",
-      "Có những lời đối diện với một gương mặt thì không nói ra được, nhưng đối diện với một bếp lò thì có thể. Và nếu bên cạnh tình cờ có người đang ngồi, cúi nhìn cái ly của mình, thì coi như cũng gần là tâm sự. Họ nói cho đến khi than chỉ còn lại một đốm đỏ: có người mua cả một căn nhà mà chẳng biết để làm gì; có người bỏ một công việc mà trong lòng thì biết rất rõ.\n“Bốn giờ em quay lại lấy hành lý, được không ạ?” Hôm ra về, Tô Tình nói.\n“Em đến lúc nào cũng được. À này, lò sưởi sửa xong rồi đấy.”\n“Tiếc thật.”\nCả hai cùng cười. Xuống đến chân dốc, Tô Tình ngoảnh lại một lần nữa. Sau ô cửa tròn vẫn sáng đèn, cứ như trên đó còn có ai đang ở. Mà theo một nghĩa nào đó, quả thật là vẫn còn."
+      "Giữa mùa đông mà lên núi một mình thì nếu không phải đi tìm điều gì, ắt là muốn bỏ lại điều gì. Giá có ai hỏi Tô Tình thuộc loại nào, cô cũng chẳng biết trả lời sao. May mà không ai hỏi. Bà chủ hai tay đầy bột mì, chỉ liếc qua đôi giày ướt sũng của cô.\n“Tô Tình, ba đêm, đúng không nào? Vào nhanh đi em, đứng nữa là mọc rễ đấy.”\n“Em cảm ơn chị. Có phải làm thủ tục gì không ạ?”\n“Để mai tính. Bữa sáng bảy giờ đến mười giờ, mật khẩu Wi-Fi ở đầu giường. Cái xà ngang chỗ cầu thang chưa thua ai bao giờ đâu, em nhớ cúi đầu.”",
+      "Căn phòng gác mái như bước ra từ truyện cổ tích: một chiếc giường, một cái ghế, một ô cửa tròn, ngoài cửa chỉ toàn tuyết là tuyết. Khổ nỗi nhiệt độ cũng y như trong cuốn truyện ấy, sau khi nó bị bỏ quên ngoài sân suốt mùa đông. Suốt hai mươi phút, Tô Tình ngồi tính xem mình mặc chồng được mấy lớp áo. Xưa nay cô vốn giỏi im lặng. Lần này thì cô lên tiếng.\n“Chị đừng giận em nhé, nhưng cái lò sưởi im như thóc ạ.”\n“Giận á? Sáng mai mà em đông thành que kem thì chị mới giận.” Trên bếp, nồi nước đã reo. “Mai thợ mới đến. Tối nay, cái lò này sưởi cho cả hai chị em mình.”",
+      "Có những điều nhìn mặt nhau thì không nói được, nhưng nhìn vào bếp lửa lại nói được. Mà nếu bên cạnh có ai đó đang lặng lẽ nhìn xuống ly trà của mình, thì cũng gần như là tâm sự rồi. Họ nói mãi, đến khi than chỉ còn một đốm đỏ: một người từng mua cả căn nhà mà chẳng biết để làm gì; một người vừa bỏ việc, và biết quá rõ vì sao.\n“Bốn giờ em quay lại lấy hành lý, được không chị?” Hôm ra về, Tô Tình hỏi.\n“Em đến lúc nào mà chẳng được. À này, lò sưởi sửa xong rồi đấy.”\n“Tiếc thật.”\nCả hai cùng cười. Xuống đến chân dốc, Tô Tình ngoảnh lại nhìn lần nữa. Ô cửa tròn vẫn sáng đèn, cứ như trên đó còn có ai đang ở. Mà nghĩ theo một cách nào đó thì đúng là vẫn còn thật."
      ]
     },
     "phrases": [
      [
       "我 预订 了 房间 ， 名字 是 ……",
-      "Tôi có đặt phòng, tên là…"
+      "Tôi có đặt phòng, tên tôi là…"
      ],
      [
       "住 三 晚 。",
-      "Ở ba đêm."
+      "Tôi ở ba đêm."
      ],
      [
       "早饭 几点 开始 ？",
-      "Bữa sáng mấy giờ bắt đầu?"
+      "Mấy giờ có bữa sáng ạ?"
      ],
      [
       "Wi-Fi 密码 是 多少 ？",
-      "Mật khẩu Wi-Fi là gì?"
+      "Cho tôi xin mật khẩu Wi-Fi."
      ],
      [
       "不好意思 ， 打扰 一下 。",
-      "Xin lỗi, làm phiền một chút."
+      "Xin lỗi, tôi làm phiền một chút."
      ],
      [
       "我 房间 的 暖气 坏 了 。",
@@ -682,7 +682,7 @@ LS.STORIES.push(...[
      ],
      [
       "行李 能 先 寄存 到 下午 吗 ？",
-      "Gửi hành lý đến chiều được không?"
+      "Tôi gửi hành lý đến chiều được không?"
      ]
     ],
     "questions": {
@@ -699,7 +699,7 @@ LS.STORIES.push(...[
       },
       {
        "q": "早饭几点开始？",
-       "vi": "Bữa sáng mấy giờ bắt đầu?",
+       "vi": "Mấy giờ thì có bữa sáng?",
        "options": [
         "七点",
         "十点",
@@ -711,7 +711,7 @@ LS.STORIES.push(...[
      "B": [
       {
        "q": "怎么客气地说房间有问题？",
-       "vi": "Nói lịch sự rằng phòng có vấn đề thế nào?",
+       "vi": "Phòng bị hỏng thứ gì đó, báo với chủ nhà thế nào cho lịch sự?",
        "options": [
         "你们太差了！",
         "不好意思打扰一下，我房间的暖气坏了。",
@@ -721,7 +721,7 @@ LS.STORIES.push(...[
       },
       {
        "q": "最后一天，苏晴想做什么？",
-       "vi": "Ngày cuối, Tô Tình muốn làm gì?",
+       "vi": "Hôm ra về, Tô Tình muốn nhờ gì?",
        "options": [
         "把行李先放在旅馆",
         "买一个新行李箱",
@@ -733,7 +733,7 @@ LS.STORIES.push(...[
      "C": [
       {
        "q": "苏晴为什么希望暖气还是坏的？",
-       "vi": "Vì sao Tô Tình mong lò sưởi vẫn hỏng?",
+       "vi": "Vì sao Tô Tình lại mong lò sưởi cứ hỏng?",
        "options": [
         "她喜欢冷",
         "她想少付钱",
@@ -743,7 +743,7 @@ LS.STORIES.push(...[
       },
       {
        "q": "“添麻烦的是暖气，又不是你”，老板娘是在：",
-       "vi": "“添麻烦的是暖气，又不是你”, bà chủ đang:",
+       "vi": "Khi nói “添麻烦的是暖气，又不是你”, bà chủ đang làm gì?",
        "options": [
         "批评苏晴",
         "安慰苏晴",
@@ -814,34 +814,34 @@ LS.STORIES.push(...[
     },
     "vi": {
      "A1": [
-      "Tiểu Nặc bị ốm. Cô đến hiệu thuốc.\n“Chào em, em bị sao vậy?”\n“Em đau đầu, đau cả họng nữa.”\n“Có sốt không?”\n“Không sốt ạ.”\n“Thuốc này một ngày uống ba lần, uống sau bữa ăn. Nhớ uống nhiều nước nhé!”",
-      "Buổi chiều, có người gõ cửa. Là chú Vương hàng xóm.\n“Chú nấu canh cho cháu đây.”\n“Cháu cảm ơn chú! Chú tốt quá!”\nCanh nóng, lại ngon. Tiểu Nặc ăn xong, ngủ một giấc thật dài.",
-      "Một tuần sau, Tiểu Nặc khỏi rồi. Nhưng giờ thì chú Vương lại ốm! Tiểu Nặc nấu canh rồi sang gõ cửa nhà chú.\n“Chú Vương ơi, chú nghỉ ngơi cho khỏe nhé!”\nChú Vương cười."
+      "Tiểu Nặc bị ốm. Cô ra hiệu thuốc.\n“Chào em, em bị làm sao?”\n“Em đau đầu, đau cả họng nữa ạ.”\n“Em có sốt không?”\n“Dạ không ạ.”\n“Thuốc này ngày uống ba lần, sau bữa ăn. Nhớ uống nhiều nước nhé!”",
+      "Buổi chiều, có người gõ cửa. Là chú Vương hàng xóm.\n“Chú nấu cho cháu ít canh này.”\n“Cháu cảm ơn chú! Chú tốt với cháu quá!”\nBát canh nóng hổi, ngon lành. Ăn xong, Tiểu Nặc ngủ một giấc thật ngon.",
+      "Một tuần sau, Tiểu Nặc khỏi ốm. Ai ngờ đến lượt chú Vương lăn ra ốm! Tiểu Nặc bèn nấu canh rồi sang gõ cửa nhà chú.\n“Chú Vương ơi, chú nhớ nghỉ ngơi cho khỏe nhé!”\nChú Vương cười."
      ],
      "A2": [
-      "Sáng ngủ dậy, Tiểu Nặc thấy họng rất đau. Cô quàng khăn, ra hiệu thuốc đầu đường.\n“Chào em, em khó chịu chỗ nào?”\n“Em đau họng, đau cả đầu nữa.”\n“Bị từ lúc nào?”\n“Từ tối qua ạ.”\n“Có sốt không?”\n“Hình như không ạ.”\n“Vậy em uống thuốc này, ngày ba lần, mỗi lần một viên, uống sau bữa ăn. Uống nhiều nước ấm, nghỉ sớm nhé.”",
-      "Chiều có người gõ cửa. Chú Vương nhà đối diện đứng ở cửa, tay bưng một cái nồi to.\n“Chú nghe cháu ho suốt. Đây là canh gà bà nội chú dạy nấu, ăn vào là khỏi.”\n“Chú Vương, chú tốt với cháu quá!”\n“Nghỉ ngơi cho khỏe, nồi không cần trả vội đâu.”",
-      "Một tuần trôi qua, Tiểu Nặc khỏi bệnh. Đúng lúc ấy, cô nghe thấy tiếng ho bên kia tường, là chú Vương! Cô biết ngay mình phải làm gì. Bên trong nắp nồi có dán một tờ giấy, ghi cách nấu canh gà. Tiểu Nặc bắt đầu thái gừng."
+      "Sáng ngủ dậy, Tiểu Nặc thấy đau họng quá. Cô quàng khăn rồi ra hiệu thuốc đầu đường.\n“Chào em, em thấy khó chịu ở đâu?”\n“Em đau họng, đau cả đầu nữa ạ.”\n“Em bị từ bao giờ?”\n“Từ tối qua ạ.”\n“Em có sốt không?”\n“Hình như không ạ.”\n“Vậy em uống thuốc này nhé, ngày ba lần, mỗi lần một viên, sau bữa ăn. Nhớ uống nhiều nước ấm rồi đi ngủ sớm.”",
+      "Buổi chiều, có tiếng gõ cửa. Chú Vương nhà đối diện đứng ngoài cửa, tay bưng một cái nồi to.\n“Chú nghe cháu ho suốt. Đây là món canh gà bà nội dạy chú nấu, ăn vào là khỏi ngay.”\n“Chú Vương ơi, chú tốt với cháu quá!”\n“Cứ nghỉ cho khỏe đi, nồi trả chú lúc nào cũng được.”",
+      "Một tuần sau, Tiểu Nặc khỏi hẳn. Đúng lúc ấy, cô nghe bên kia tường có tiếng ho. Là chú Vương! Cô biết ngay mình phải làm gì. Bên trong nắp nồi có dán một mẩu giấy ghi cách nấu canh gà. Thế là Tiểu Nặc bắt tay vào thái gừng."
      ],
      "B1": [
-      "Khi Tiểu Nặc tỉnh dậy, cổ họng cô như có lửa đốt, trong đầu thì như nhồi đầy bông. Cô quấn khăn hai vòng rồi ra hiệu thuốc ở góc phố.\n“Chào em, em thấy khó chịu ở đâu?”\n“Em đau họng, đau cả đầu.”\n“Bắt đầu từ khi nào?”\n“Từ tối qua ạ. Chắc là không sốt đâu.”\n“Thuốc này ngày ba lần, mỗi lần một viên, uống sau ăn.”\n“Có cần đơn thuốc không ạ?”\n“Loại này thì không. Nếu ba ngày nữa mà chưa đỡ thì phải đi bệnh viện khám nhé. Uống nhiều nước ấm, nghỉ ngơi cho tốt!”",
-      "Buổi chiều, có người gõ cửa. Là chú Vương nhà đối diện, tay bưng một cái nồi đậy nắp.\n“Cách một bức tường mà chú còn nghe cháu ho,” chú nói, “canh gà bà nội chú dạy đấy, bệnh gì cũng chữa được.”\n“Chú Vương, chú chu đáo quá, cháu cảm ơn chú thật nhiều!”\n“Đi nằm mau, đây là mệnh lệnh.” Chú cười nói.",
-      "Một tuần sau, Tiểu Nặc khỏe hẳn. Vì thế, khi bên kia tường vọng sang tiếng ho của chú Vương, cô biết rất rõ mình nên làm gì. Bên trong nắp nồi có dán một mẩu giấy nhỏ bằng băng dính, chính là công thức của bà nội. Tiểu Nặc buộc tạp dề, bắt đầu thái gừng."
+      "Tiểu Nặc tỉnh dậy, cổ họng rát như lửa đốt, đầu óc thì ong ong. Cô quấn khăn hai vòng rồi ra hiệu thuốc ở góc phố.\n“Chào em, em thấy khó chịu ở đâu?”\n“Em đau họng, đau cả đầu nữa ạ.”\n“Em bị từ bao giờ?”\n“Từ tối qua ạ. Chắc là không sốt đâu.”\n“Thuốc này em uống ngày ba lần, mỗi lần một viên, sau bữa ăn.”\n“Có cần đơn bác sĩ không ạ?”\n“Loại này thì không. Nhưng ba ngày nữa mà chưa đỡ thì em phải đi khám nhé. Nhớ uống nhiều nước ấm, nghỉ ngơi cho khỏe!”",
+      "Buổi chiều, có người gõ cửa. Là chú Vương nhà đối diện, tay bưng một chiếc nồi đậy nắp.\n“Cách cả bức tường mà chú còn nghe cháu ho,” chú nói, “canh gà bà nội chú dạy đấy, bệnh gì cũng khỏi.”\n“Chú Vương ơi, chú chu đáo quá, cháu cảm ơn chú nhiều lắm!”\n“Thôi vào nằm nghỉ đi, đây là mệnh lệnh.” Chú cười bảo.",
+      "Một tuần sau, Tiểu Nặc khỏe hẳn. Thế nên khi nghe chú Vương ho ở bên kia tường, cô biết ngay mình phải làm gì. Bên trong nắp nồi có dán một mẩu giấy nhỏ, chính là công thức của bà nội chú. Tiểu Nặc đeo tạp dề vào, bắt đầu thái gừng."
      ],
      "B2": [
-      "Vừa mở mắt, Tiểu Nặc đã biết hôm nay phải nằm cả ngày trên giường. Cổ họng vừa khô vừa rát, đầu nặng đến không nhấc lên nổi. Cô vẫn cắn răng ra hiệu thuốc góc phố một chuyến.\n“Chà, cảm không nhẹ đâu nhé,” dược sĩ nói, “em có những triệu chứng gì?”\n“Đau họng, đau đầu, nước mũi chảy không ngừng ạ.”\n“Có sốt không? Có dị ứng thuốc gì không? Dạo này có đang uống thuốc nào khác không?”\n“Dạ không có gì cả.”\n“Thế thì được. Cái này sáng, trưa, tối mỗi lần một viên, uống sau ăn, nhiều nhất năm ngày. Nếu càng ngày càng nặng thì nhất định phải đi bệnh viện.”",
-      "Buổi chiều có tiếng gõ cửa, ban đầu khe khẽ, rồi mạnh dần. Đứng ở cửa là chú Vương nhà đối diện, người mà trước giờ cùng lắm cô chỉ gật đầu chào trong thang máy.\n“Ngại quá, tường này mỏng quá cháu ạ. Ho đến thế này thì phải ăn chút canh. Bài của bà nội chú đấy.”\nTiểu Nặc nhất thời chẳng biết nói gì: “Chú khách sáo quá, thế này cháu ngại lắm!”\n“Có gì mà ngại. Ăn lúc còn nóng, ăn xong thì ngủ.”\nTrong bát canh có vị cay của gừng, vị ngọt của táo đỏ, và một hương vị của tuổi thơ, dù đó đâu phải tuổi thơ của cô.",
-      "Một tuần sau, lúc rửa nồi, Tiểu Nặc phát hiện bên trong nắp có dán một dải băng dính, trên đó ghi công thức nấu bằng những dòng chữ bé tí. Đúng lúc ấy, từ phòng bên vọng sang một tràng ho. Cô bật cười, mở tủ lạnh tìm gừng. Tường của tòa nhà này, cô nghĩ, mỏng thế là vừa đẹp."
+      "Vừa mở mắt, Tiểu Nặc đã biết hôm nay phải nằm bẹp cả ngày. Cổ họng khô rát, đầu nặng trĩu không nhấc lên nổi. Dù vậy, cô vẫn cố lê ra hiệu thuốc ở góc phố.\n“Chà, em cảm nặng đấy nhé,” dược sĩ nói, “em thấy trong người thế nào?”\n“Em đau họng, đau đầu, sổ mũi suốt ạ.”\n“Em có sốt không? Có dị ứng thuốc gì không? Dạo này có đang uống thuốc nào khác không?”\n“Dạ không ạ.”\n“Vậy được rồi. Thuốc này em uống sáng, trưa, tối, mỗi lần một viên sau bữa ăn, tối đa năm ngày thôi nhé. Nếu thấy nặng hơn thì nhất định phải đi bệnh viện.”",
+      "Buổi chiều có tiếng gõ cửa, ban đầu khe khẽ, rồi mạnh dần. Đứng ngoài cửa là chú Vương nhà đối diện, người mà trước giờ cùng lắm cô chỉ gật đầu chào trong thang máy.\n“Chú xin lỗi nhé, tại cái tường mỏng quá. Ho đến thế này thì phải ăn canh thôi cháu ạ. Công thức của bà nội chú đấy.”\nTiểu Nặc lúng túng chẳng biết nói gì: “Chú chu đáo quá, cháu ngại lắm ạ!”\n“Ngại ngùng gì. Ăn luôn cho nóng, xong rồi ngủ một giấc.”\nBát canh có vị cay của gừng, vị ngọt của táo đỏ, và cả hương vị của tuổi thơ, dù đó chẳng phải tuổi thơ của cô.",
+      "Một tuần sau, lúc rửa nồi, Tiểu Nặc thấy bên trong nắp có dán một miếng băng dính, trên đó là công thức nấu canh viết bằng nét chữ bé tí. Đúng lúc ấy, bên kia tường vọng sang một tràng ho. Cô bật cười, mở tủ lạnh tìm gừng. Tường ở tòa nhà này, cô nghĩ, mỏng thế mà hay."
      ],
      "C1": [
-      "Cảm cúm chẳng phải bệnh gì to tát, nhưng điều đó không ngăn nó khiến người ta thấy như bệnh nặng. Tiểu Nặc nghẹt mũi, khăn quấn hai lớp, đứng trong hiệu thuốc, vừa mở miệng, giọng đã như cánh cửa gỉ.\n“Khó chịu chỗ nào?” dược sĩ hỏi.\n“Chỗ nào cũng khó chịu ạ. Họng, đầu, mũi, từ tối qua đến giờ.”\n“Không sốt à? Vậy uống thử cái này, ngày ba lần, sau ăn một viên. Đến thứ Năm mà chưa đỡ thì đi khám nhé.”\n“Thế từ giờ đến thứ Năm thì sao ạ?”\n“Uống nhiều nước, ngủ nhiều vào, bớt gồng lại.”",
-      "Buổi chiều, tiếng gõ cửa lôi cô ra khỏi cơn nửa tỉnh nửa mê. Chú Vương nhà đối diện đứng ngoài hành lang, hai tay bưng một cái nồi.\n“Chú không phải người thích lo chuyện bao đồng đâu nhé,” chú nói, “nhưng chú nghe cháu ho từ hôm qua. Chú mà giả vờ không nghe thấy thì bà nội chú trên trời cũng chẳng tha cho chú.”\n“Cháu thật không biết cảm ơn chú thế nào cho phải.”\n“Ăn hết sạch canh, coi như cảm ơn rồi.”\nHai năm trời, họ sống cửa đối cửa mà ngoài chuyện thời tiết ra chưa từng nói gì khác. Giờ thì khắp phòng Tiểu Nặc đều là mùi vị tuổi thơ của chú.",
-      "Qua một tuần, đang định mang nồi sang trả, cô bỗng thấy bên trong nắp dán một mảnh giấy ố vàng, là cách nấu món canh, trông như đã dán ở đó mấy chục năm. Đúng lúc ấy, nhà đối diện vọng sang tiếng ho, không phải kiểu hắng giọng lịch sự, mà là ho ra ho.\nTiểu Nặc lại đặt nồi lên bếp. Xem ra trong tòa nhà này, có những thứ không cần phải trả, chỉ cần đổ đầy rồi chuyền tiếp đi là được."
+      "Cảm cúm thì chẳng phải bệnh nặng, nhưng nó vẫn thừa sức khiến người ta tưởng mình sắp chết đến nơi. Tiểu Nặc nghẹt mũi, khăn quấn hai lớp, đứng trong hiệu thuốc, vừa mở miệng thì giọng đã ken két như cánh cửa gỉ.\n“Em khó chịu ở đâu?” dược sĩ hỏi.\n“Chỗ nào cũng khó chịu ạ. Họng, đầu, mũi, từ tối qua đến giờ.”\n“Không sốt hả? Vậy em cứ uống thử loại này, ngày ba lần, sau bữa ăn một viên. Đến thứ Năm mà chưa đỡ thì đi khám nhé.”\n“Thế từ giờ đến thứ Năm thì em phải làm sao ạ?”\n“Uống nhiều nước, ngủ nhiều vào, và bớt cố quá đi.”",
+      "Buổi chiều, tiếng gõ cửa lôi cô ra khỏi cơn mơ màng. Chú Vương nhà đối diện đứng ngoài hành lang, hai tay bưng một cái nồi.\n“Chú không phải người hay lo chuyện bao đồng đâu nhé,” chú nói, “nhưng chú nghe cháu ho từ hôm qua. Chú mà giả vờ không nghe thấy thì bà nội chú trên trời cũng chẳng tha cho.”\n“Cháu chẳng biết phải cảm ơn chú thế nào nữa.”\n“Ăn hết nồi canh là coi như cảm ơn rồi.”\nHai năm sống đối cửa mà ngoài chuyện mưa nắng ra, hai chú cháu chưa từng nói gì khác. Vậy mà giờ đây, căn phòng của Tiểu Nặc thơm nức mùi tuổi thơ của chú.",
+      "Một tuần sau, đang định mang nồi sang trả, cô bỗng thấy bên trong nắp có dán một mảnh giấy ố vàng ghi cách nấu canh, chắc đã nằm đó mấy chục năm. Đúng lúc ấy, nhà đối diện vọng sang tiếng ho, không phải kiểu hắng giọng lịch sự đâu, mà là ho sù sụ.\nTiểu Nặc lại bắc nồi lên bếp. Xem ra ở tòa nhà này có những thứ không cần phải trả, chỉ cần đổ đầy rồi chuyền tiếp là được."
      ],
      "C2": [
-      "Cơn cảm đến lúc nửa đêm, và như mọi vị khách không mời, vừa vào cửa đã coi mình là chủ nhà. Sáng ra, Tiểu Nặc mất tiếng, bù lại có thêm một cái đầu nặng ngang cái máy giặt.\n“Đừng nói gì cả,” cô vừa há miệng, dược sĩ đã bảo, “đau họng hả?” Cô gật. “Đau đầu?” Cô gật cẩn thận hơn. “Từ hôm qua?” Anh đẩy sang một hộp thuốc. “Sáng, trưa, tối, sau ăn một viên, không cần đơn. Đến cuối tuần mà nói vẫn lí nhí như muỗi kêu thì đi tìm bác sĩ, đừng tìm tôi. Về nghỉ cho khỏe nhé.”",
-      "Hơn bốn giờ, có tiếng gõ cửa. Về chú Vương nhà đối diện, thật ra Tiểu Nặc chỉ biết mỗi một điều: Chủ nhật chú tập đàn nhị, đến thứ Tư thì hối hận. Lúc này chú đang bưng một cái nồi, đứng trên tấm thảm chùi chân trước cửa.\n“Tòa nhà này cái gì cũng nghe thấy hết,” chú nói vẻ áy náy, “chú nghĩ bụng, đã nghe thấy rồi thì cũng phải dùng vào việc gì chứ.”\n“Cháu nào dám nhận ạ…” Tiểu Nặc nói bằng cái giọng khản đặc.\n“Món canh này đã giúp bốn đời người qua mùa đông rồi. Chẳng lẽ đến lượt cháu thì lại hết thiêng.”\nCô quấn chăn, ngồi trên giường mà ăn. Có gừng, có táo đỏ, và một thứ gì đó cô không gọi tên được. Có lẽ chẳng qua chỉ là vì, có người đang nhớ tới cô.",
-      "Phải mấy ngày sau cô mới rửa cái nồi, và lúc ấy mới thấy bên trong nắp, dưới lớp băng dính ố vàng, có ghi cách nấu canh, nét chữ lại không phải của chú Vương. Cô còn đang ngẫm nghĩ xem chú quên gỡ ra hay cố ý để lại đó, thì bên kia tường vọng sang một tiếng ho, trầm đục, không lẫn vào đâu được.\nTiểu Nặc với tay lấy gừng. Rồi cô thái thêm hành. Thái một lúc thì nước mắt chảy xuống, và lẽ đương nhiên, cô đổ hết món nợ ấy lên đầu mấy cọng hành."
+      "Cơn cảm ập đến lúc nửa đêm, và như mọi vị khách không mời, vừa vào cửa đã tự coi mình là chủ nhà. Sáng ra, Tiểu Nặc mất tiếng, bù lại được thêm cái đầu nặng như cái máy giặt.\n“Thôi khỏi nói,” cô vừa há miệng, dược sĩ đã bảo, “em đau họng hả?” Cô gật. “Đau đầu?” Cô gật dè dặt hơn. “Từ hôm qua?” Anh đẩy sang một hộp thuốc. “Sáng, trưa, tối, mỗi lần một viên sau bữa ăn, không cần đơn. Đến cuối tuần mà giọng vẫn lí nhí như muỗi thì đi tìm bác sĩ, đừng tìm anh. Về nghỉ cho khỏe nhé.”",
+      "Hơn bốn giờ, có tiếng gõ cửa. Về chú Vương nhà đối diện, thật ra Tiểu Nặc chỉ biết mỗi một điều: Chủ nhật chú kéo đàn nhị, đến thứ Tư thì hối hận. Còn lúc này, chú đang bưng một cái nồi, đứng trên tấm thảm chùi chân trước cửa nhà cô.\n“Tòa nhà này cái gì cũng nghe thấy hết,” chú áy náy nói, “chú nghĩ bụng, đã trót nghe rồi thì cũng phải làm được việc gì cho phải.”\n“Cháu sao dám nhận ạ…” Tiểu Nặc thều thào bằng cái giọng khản đặc.\n“Món canh này đã giúp bốn đời nhà chú qua mùa đông rồi. Chẳng lẽ đến lượt cháu lại hết linh.”\nCô quấn chăn, ngồi trên giường mà ăn. Có gừng, có táo đỏ, và một thứ gì đó cô không gọi tên được. Có lẽ chỉ đơn giản là có người đang nghĩ đến cô.",
+      "Mấy ngày sau cô mới rửa cái nồi, và lúc ấy mới thấy bên trong nắp, dưới lớp băng dính ố vàng, có ghi cách nấu canh. Nét chữ lại không phải của chú Vương. Cô còn đang băn khoăn chẳng biết chú quên gỡ hay cố ý để lại, thì bên kia tường vọng sang tiếng ho, trầm đục, không lẫn vào đâu được.\nTiểu Nặc với tay lấy gừng. Rồi cô thái thêm hành. Thái một lúc thì nước mắt trào ra, và lẽ dĩ nhiên, cô đổ hết tội cho mấy cọng hành."
      ]
     },
     "phrases": [
@@ -851,27 +851,27 @@ LS.STORIES.push(...[
      ],
      [
       "什么时候 开始 的 ？",
-      "Bị từ khi nào?"
+      "Anh/chị bị từ bao giờ?"
      ],
      [
       "发烧 吗 ？",
-      "Có sốt không?"
+      "Anh/chị có sốt không?"
      ],
      [
       "一 天 三 次 ， 一 次 一片 ， 饭后 吃 。",
-      "Ngày ba lần, mỗi lần một viên, uống sau ăn."
+      "Ngày uống ba lần, mỗi lần một viên, sau bữa ăn."
      ],
      [
       "需要 处方 吗 ？",
-      "Có cần đơn thuốc không?"
+      "Có cần đơn bác sĩ không ạ?"
      ],
      [
       "您 太 客气 了 ！",
-      "Anh/chị khách sáo quá!"
+      "Anh/chị chu đáo quá!"
      ],
      [
       "好好 休息 ， 多 喝 热水 。",
-      "Nghỉ ngơi cho khỏe, uống nhiều nước ấm nhé."
+      "Nhớ nghỉ ngơi cho khỏe, uống nhiều nước ấm nhé."
      ]
     ],
     "questions": {
@@ -910,7 +910,7 @@ LS.STORIES.push(...[
       },
       {
        "q": "朋友生病了，你怎么说？",
-       "vi": "Bạn bị ốm, bạn nói gì?",
+       "vi": "Bị ốm, bạn nói với dược sĩ thế nào?",
        "options": [
         "好好休息！",
         "生日快乐！",
@@ -1001,34 +1001,34 @@ LS.STORIES.push(...[
     },
     "vi": {
      "A1": [
-      "Linh làm việc ở Trung Quốc. Bà ngoại cô sống ở Việt Nam, xa lắm. Linh ra bưu điện gửi đồ cho bà.\n“Chào anh, em muốn gửi cái này về Việt Nam.”\n“Được em, bên trong là gì vậy?”\n“Tất, hoa với một lá thư ạ.”",
-      "“Mất bao lâu ạ?” Linh hỏi.\n“Chậm thì hai tuần, nhanh thì năm ngày.”\n“Em lấy loại nhanh. Bao nhiêu tiền ạ?”\n“Hai trăm tệ. Em viết tên với số điện thoại vào đây nhé.”",
-      "Năm ngày sau, bà ngoại gọi đến. Bà đi đôi tất mới, cười tươi.\n“Linh ơi, bà nhận được hết rồi, cảm ơn cháu nhé!”\nLinh vui lắm. Bà ở xa, nhưng hôm nay cô thấy bà thật gần."
+      "Linh làm việc ở Trung Quốc. Bà ngoại cô thì ở Việt Nam, xa lắm. Hôm nay, Linh ra bưu điện gửi quà cho bà.\n“Chào anh, em muốn gửi cái này về Việt Nam.”\n“Được em. Bên trong có gì vậy?”\n“Dạ, tất, hoa với một lá thư ạ.”",
+      "“Gửi mất bao lâu ạ?” Linh hỏi.\n“Gửi thường thì hai tuần, gửi nhanh thì năm ngày.”\n“Em gửi nhanh ạ. Bao nhiêu tiền hả anh?”\n“Hai trăm tệ. Em ghi tên với số điện thoại vào đây nhé.”",
+      "Năm ngày sau, bà ngoại gọi điện. Bà mang đôi tất mới, cười tươi rói.\n“Linh ơi, bà nhận được hết rồi, bà cảm ơn cháu nhé!”\nLinh vui lắm. Bà ở xa thật đấy, nhưng hôm nay cô thấy bà gần thật gần."
      ],
      "A2": [
-      "Bà ngoại Linh sống ở Việt Nam, trong nhà có một cây xoài rất to. Linh ép khô những bông hoa ngoài ban công, lại tự tay đan một đôi tất, hơi méo một tí. Cô ôm chiếc hộp ra bưu điện.\n“Mời người tiếp theo!”\n“Chào anh, em muốn gửi một bưu kiện về Việt Nam.”\n“Em đặt lên đây cân nhé. Gửi thường hay gửi nhanh?”",
-      "“Khoảng bao lâu thì đến ạ?”\n“Gửi thường hai tuần, gửi nhanh bốn năm ngày.”\nLinh nhớ đến bà, ngày nào cũng ngồi dưới gốc cây chờ điện thoại. “Vậy gửi nhanh đi ạ.”\n“Phiền em điền tờ này, chỗ này ghi địa chỉ, chỗ này ghi bên trong có gì.”\nLinh viết: tất, hoa, thư. Nghĩ một lát, cô viết thêm: một cái ôm.\nAnh nhân viên đọc xong, cười: “Yên tâm, bên anh sẽ đặc biệt nhẹ tay.”",
-      "Năm ngày sau, điện thoại Linh reo. Bà ngoại đi đôi tất méo méo, tay cầm một bông hoa khô.\n“Nhận được rồi! Nhận được hết rồi,” bà nói, “cái ôm cũng nhận được rồi.”"
+      "Bà ngoại Linh ở Việt Nam, nhà có một cây xoài rất to. Linh ép khô mấy bông hoa ngoài ban công, lại tự tay đan cho bà một đôi tất, hơi méo một tí. Rồi cô ôm chiếc hộp ra bưu điện.\n“Mời bạn tiếp theo!”\n“Chào anh, em muốn gửi một bưu kiện về Việt Nam.”\n“Em đặt lên đây cân nhé. Em gửi thường hay gửi nhanh?”",
+      "“Khoảng bao lâu thì tới ạ?”\n“Gửi thường thì hai tuần, gửi nhanh thì bốn, năm ngày.”\nLinh nhớ đến bà, ngày nào cũng ngồi dưới gốc cây chờ điện thoại của cô. “Vậy em gửi nhanh ạ.”\n“Em điền giúp anh tờ này nhé, chỗ này ghi địa chỉ, chỗ này ghi bên trong có những gì.”\nLinh ghi: tất, hoa, thư. Nghĩ một lát, cô ghi thêm: một cái ôm.\nAnh nhân viên đọc xong thì cười: “Em yên tâm, bên anh sẽ thật nhẹ tay.”",
+      "Năm ngày sau, điện thoại Linh đổ chuông. Bà ngoại mang đôi tất méo méo, tay cầm một bông hoa khô.\n“Bà nhận được rồi! Nhận được hết rồi,” bà nói, “cả cái ôm cũng nhận được rồi.”"
      ],
      "B1": [
-      "Bà ngoại Linh sống ở bên kia biển, trong sân có một cây xoài. Mỗi độ xuân về, Linh lại ép những bông hoa nở đầu tiên ngoài ban công vào một cuốn sách thật dày. Năm nay, cô còn đan thêm một đôi tất, hơi xiêu vẹo. Ở bưu điện, cô ôm chiếc hộp bằng cả hai tay, đứng xếp hàng.\n“Mời người tiếp theo!”\n“Chào anh, em muốn gửi một bưu kiện về Việt Nam.”\n“Đặt lên cân đi em… Một ký hai. Gửi thường hay chuyển phát nhanh?”",
-      "“Mỗi loại mất bao lâu ạ?”\n“Gửi thường khoảng hai tuần, gửi nhanh bốn năm ngày, tất nhiên là đắt hơn.”\nLinh nghĩ đến dáng bà ngồi đợi dưới gốc xoài. “Em gửi nhanh ạ. Có tra được bưu kiện đang đến đâu không anh?”\n“Được, tra bằng mã này. Phiền em điền tờ khai, chỗ này ghi địa chỉ, chỗ này ghi vật phẩm.”\nỞ cột “vật phẩm”, Linh viết: tất, hoa, thư. Ngập ngừng một chút, cô thêm: một cái ôm.\nNgười sau quầy đọc rồi mỉm cười: “Cái này bên anh sẽ nhẹ tay.”",
-      "Năm ngày sau, điện thoại cô reo. Trên màn hình, bà ngoại đi hai chiếc tất xiêu vẹo, giơ một bông hoa khô lên trước ống kính.\n“Bà nhận được rồi,” bà nói, “nhận được hết rồi. Cả cái ôm cũng nhận được rồi.”"
+      "Bà ngoại Linh ở bên kia biển, trong sân nhà có một cây xoài. Mỗi độ xuân về, Linh lại lấy những bông hoa nở sớm nhất ngoài ban công, ép vào một cuốn sách thật dày. Năm nay, cô còn đan thêm cho bà một đôi tất, hơi xiêu vẹo một chút. Ở bưu điện, cô ôm chiếc hộp bằng cả hai tay, đứng xếp hàng.\n“Mời bạn tiếp theo!”\n“Chào anh, em muốn gửi một bưu kiện về Việt Nam.”\n“Em đặt lên cân đi… Một ký hai. Em gửi thường hay gửi nhanh?”",
+      "“Mỗi loại mất bao lâu hả anh?”\n“Gửi thường khoảng hai tuần, gửi nhanh thì bốn, năm ngày, tất nhiên là đắt hơn.”\nLinh nghĩ đến bà đang ngồi đợi dưới gốc xoài. “Em gửi nhanh ạ. Có tra được bưu kiện đang tới đâu không anh?”\n“Được em, tra bằng mã này. Em điền giúp anh tờ khai nhé, chỗ này ghi địa chỉ, chỗ này ghi bên trong có những gì.”\nỞ phần ghi đồ gửi, Linh viết: tất, hoa, thư. Ngần ngừ một chút, cô viết thêm: một cái ôm.\nAnh nhân viên sau quầy đọc rồi mỉm cười: “Món này thì bên anh phải nhẹ tay mới được.”",
+      "Năm ngày sau, điện thoại cô đổ chuông. Trên màn hình, bà ngoại mang đôi tất xiêu vẹo, giơ một bông hoa khô ra trước ống kính.\n“Bà nhận được rồi,” bà nói, “nhận được hết rồi. Cả cái ôm cũng nhận được rồi.”"
      ],
      "B2": [
-      "Giữa Linh và bà ngoại là cả một vùng biển, một tiếng chênh lệch múi giờ, và một cây xoài mà chiều nào bà cũng ngồi dưới gốc. Gọi điện thì dĩ nhiên được, nhưng điện thoại đâu có nâng trên tay được, cũng chẳng ngửi được mùi hương. Vì thế mỗi mùa xuân, Linh lại gửi một gói quà. Trong chiếc hộp năm nay có hoa ép khô, một lá thư thật dài, và đôi tất đầu tiên cô đan trong đời, chiếc này dài hơn chiếc kia thấy rõ.\n“Chào anh, em muốn gửi cái này về Việt Nam.”\n“Đặt lên cân đi em. Bên trong có gì dễ vỡ không?”\n“Chỉ có hoa thôi ạ.”",
-      "“Gửi thường thì gần hai tuần, gửi nhanh nhiều nhất năm ngày, nhưng giá gần gấp đôi.”\nVới một người tám mươi mốt tuổi, hai tuần là quá dài. “Gửi nhanh ạ. À, có mua bảo hiểm được không anh?”\n“Được. Hải quan còn cần tờ này nữa: người gửi, người nhận, tên vật phẩm.”\nTất, hoa khô, thư. Viết xong, Linh thấy cuối tờ còn trống một dòng, bèn điền thêm: một cái ôm.\nAnh nhân viên đọc, hơi sững lại, rồi cầm con dấu lên: “Giá trị bao nhiêu?”\n“Vô giá ạ.”\n“Vậy anh ghi là: quà tặng.”",
-      "Năm ngày sau, đang ăn tối thì có cuộc gọi video. Trên màn hình, đầu tiên hiện ra hai bàn chân đi đôi tất chiếc dài chiếc ngắn, rung lắc một hồi lâu mới đến gương mặt bà ngoại.\n“Bà nhận được hết rồi,” bà áp một bông hoa khô lên má, “cả cái ghi ở dòng cuối cùng cũng nhận được rồi.”"
+      "Giữa Linh và bà ngoại là cả một vùng biển, một tiếng chênh giờ, và một cây xoài mà chiều nào bà cũng ra ngồi dưới gốc. Gọi điện thì lúc nào chẳng được, nhưng cuộc gọi đâu cầm được trên tay, cũng chẳng có mùi hương. Thế nên mỗi mùa xuân, Linh lại gửi cho bà một gói quà. Trong chiếc hộp năm nay có hoa ép khô, một lá thư thật dài, và đôi tất đầu tiên cô đan trong đời, chiếc thấp chiếc cao thấy rõ.\n“Chào anh, em muốn gửi cái này về Việt Nam.”\n“Em đặt lên cân đi. Bên trong có gì dễ vỡ không?”\n“Dạ chỉ có hoa thôi ạ.”",
+      "“Gửi thường thì gần hai tuần, gửi nhanh thì tối đa năm ngày, nhưng giá gần gấp đôi đấy.”\nVới một người đã tám mươi mốt tuổi, hai tuần là quá lâu. “Em gửi nhanh ạ. À, có mua bảo hiểm được không anh?”\n“Được em. Hải quan còn cần tờ này nữa: người gửi, người nhận, tên đồ gửi.”\nTất, hoa khô, thư. Viết xong, Linh thấy cuối tờ khai còn trống một dòng, bèn ghi thêm: một cái ôm.\nAnh nhân viên đọc tới đó thì khựng lại, rồi cầm con dấu lên: “Trị giá bao nhiêu em?”\n“Vô giá ạ.”\n“Vậy anh ghi là quà tặng nhé.”",
+      "Năm ngày sau, Linh đang ăn tối thì có cuộc gọi video. Trên màn hình, trước tiên là hai bàn chân mang đôi tất chiếc thấp chiếc cao, rung rung lắc lắc một hồi mới tới gương mặt bà ngoại.\n“Bà nhận được hết rồi,” bà áp một bông hoa khô lên má, “cả thứ cháu ghi ở dòng cuối, bà cũng nhận được rồi.”"
      ],
      "C1": [
-      "Tình thương mà phải vượt biển thì luôn cần thứ gì đó giúp một tay: nhờ màn hình, nhờ phép đổi múi giờ, còn với Linh thì nhờ thêm một cái hộp giày. Mỗi năm một lần, cô xếp đầy hoa ngoài ban công vào đó, gửi về cho bà ngoại. Xuân này, trong hộp có thêm một đôi tất, đổi bằng ba tháng trời và vô số tiếng thở dài, hai chiếc đặt cạnh nhau trông như hai người họ hàng ít qua lại.\n“Gửi Việt Nam ạ, cảm ơn anh.” Mãi mới đến lượt cô.\n“Đặt lên cân nhé. Một ký hai. Có gấp không em?”",
-      "“Còn tùy anh nói gấp là gấp cỡ nào ạ.”\n“Gửi thường hai tuần, gửi nhanh bốn năm ngày. Nhưng giá thì khác nhau đấy.”\nTrước mắt Linh hiện lên dáng bà: ngồi dưới gốc xoài, làm như không phải đang chờ. “Gấp ạ.” Cô nói.\n“Thế thì phải điền thêm tờ khai hải quan, em ghi chi tiết một chút nhé.”\nĐược, chi tiết một chút. Tất, một đôi. Hoa khô, một ít. Thư, bảy trang. Đã bảo chi tiết thì thêm nữa: cái ôm, một cái.\nNgười sau quầy đọc tờ khai hai lần. Rồi không nói một lời, anh lấy ra miếng dán đỏ ghi “Xin nhẹ tay”, dán lên thật ngay ngắn, còn dùng lòng bàn tay vuốt cho phẳng.",
-      "Năm ngày sau, khi điện thoại reo thì đã quá giờ đi ngủ của bà từ lâu. Vậy mà bà vẫn ngồi thẳng tắp, chìa hai chiếc tất chẳng giống nhau ra trước ống kính.\n“Xứ mình làm gì cần đến đồ dày thế này.” Bà nghiêm mặt nói, rồi giọng bỗng nhỏ lại: “Đi vào rồi, là không muốn cởi ra nữa.”\nTrên bức tường sau lưng bà treo một hàng hoa khô, mỗi mùa xuân một bông. Linh đếm thử, không thiếu bông nào."
+      "Thương nhau mà cách cả một vùng biển thì lúc nào cũng phải nhờ đến thứ gì đó: nhờ màn hình, nhờ phép tính lệch giờ, còn Linh thì nhờ thêm một chiếc hộp giày. Mỗi năm một lần, cô xếp đầy hoa ngoài ban công vào đó, gửi về cho bà ngoại. Xuân này, trong hộp có thêm một đôi tất, thành quả của ba tháng trời và không biết bao nhiêu tiếng thở dài. Đặt cạnh nhau, hai chiếc trông như hai người bà con lâu ngày không qua lại.\n“Em gửi về Việt Nam ạ.” Mãi mới tới lượt cô.\n“Em đặt lên cân nhé. Một ký hai. Có gấp không em?”",
+      "“Còn tùy anh bảo thế nào là gấp ạ.”\n“Gửi thường hai tuần, gửi nhanh bốn, năm ngày. Nhưng giá thì khác nhau nhiều đấy.”\nTrước mắt Linh hiện lên dáng bà ngồi dưới gốc xoài, làm như mình chẳng chờ ai. “Gấp ạ.” Cô nói.\n“Thế thì phải điền thêm tờ khai hải quan, em ghi cụ thể một chút nhé.”\nCụ thể thì cụ thể. Tất, một đôi. Hoa khô, một ít. Thư, bảy trang. Đã cụ thể thì cho trót: ôm, một cái.\nAnh nhân viên đọc tờ khai hai lần. Rồi chẳng nói chẳng rằng, anh lấy miếng dán đỏ có chữ “Xin nhẹ tay”, dán lên thật ngay ngắn, còn lấy lòng bàn tay vuốt cho phẳng.",
+      "Năm ngày sau, lúc điện thoại đổ chuông thì đã quá giờ đi ngủ của bà từ lâu. Vậy mà bà vẫn ngồi ngay ngắn, giơ hai chiếc tất chẳng giống nhau ra trước ống kính.\n“Xứ mình nóng thế này, ai lại đi tất dày vậy hả cháu.” Bà nghiêm mặt, rồi bỗng nhỏ giọng: “Mà mang vào rồi thì bà chẳng muốn cởi ra nữa.”\nTrên bức tường sau lưng bà treo một hàng hoa khô, mỗi mùa xuân một bông. Linh đếm thử, chẳng thiếu bông nào."
      ],
      "C2": [
-      "Khoảng cách xa bao nhiêu, còn tùy đo bằng gì. Đo bằng cây số thì hai ba nghìn; đo bằng múi giờ thì một tiếng; đo bằng cây xoài thì không hơn không kém, vừa đúng một cây. Chiều nào bà ngoại cũng ngồi dưới gốc cây ấy, vậy mà trong điện thoại lúc nào cũng bảo mình bận lắm. Linh có đơn vị riêng để đo quãng đường này: gói quà. Mỗi mùa xuân một gói, trong đó là tất cả những gì ban công có thể nở ra, được ép phẳng phiu trong một cuốn từ điển mà ngoài cô ra chẳng còn ai lật đến.\n“Gửi Việt Nam ạ. Nếu được thì càng nhanh càng tốt.”\n“Nhanh thì lúc nào cũng được,” người sau quầy nói, “chỉ có điều phải tốn tiền. Gửi nhanh năm ngày, không thì hai tuần.”",
-      "“Gửi nhanh ạ.” Cô chẳng cần nghĩ.\n“Bên trong là gì?” Anh đẩy tờ khai sang. “Ông hải quan ấy mà, tính tò mò lắm.”\nTất, Linh viết. Gọi thế đã là nể lắm rồi, hai cái thứ ấy ngoài chung một cuộn len, chung một tấm lòng, còn lại chẳng có gì giống nhau. Hoa khô. Thư. Ngòi bút dừng một thoáng trên dòng thứ tư, lý trí chưa kịp ngăn thì chữ đã nằm trên giấy: một cái ôm.\nTiếp đó là một hồi im lặng. Một con dấu đang cân nhắc xem có nên tiếp tục làm con dấu hay không.\n“Miễn thuế.” Cuối cùng anh nói, rồi đóng xuống.",
-      "Đêm thứ năm, cuộc gọi video đổ chuông. Ban đầu Linh thấy một mảng trần nhà, rồi một cái tai, rồi hai bàn chân đắc ý xông vào khung hình, hai chiếc tất trên chân chẳng chiếc nào quen chiếc nào.\n“Ở đây ba mươi độ đấy!” Bà trách, mà chẳng có vẻ gì là định cởi ra. Một lúc lâu, hai bà cháu không ai nói gì. Ngày xưa, thời điện thoại đường dài còn tính tiền theo phút, im lặng thế này là đắt lắm.\n“Cái thứ tư ấy,” rồi bà nói, “cũng có ở trong. Bị đè dưới đôi tất, hơi bẹp một chút. Nhưng không hỏng, vẫn còn nguyên.”"
+      "Xa bao nhiêu còn tùy mình đo bằng gì. Đo bằng cây số thì hai, ba nghìn; đo bằng múi giờ thì một tiếng; còn đo bằng cây xoài thì vừa đúng một cây, cái cây mà chiều nào bà ngoại cũng ra ngồi dưới gốc, dù trong điện thoại lúc nào bà cũng bảo mình bận lắm. Linh có cách đo của riêng mình: gói quà. Mỗi mùa xuân một gói, trong đó là tất cả những gì nở được ngoài ban công, ép phẳng phiu trong cuốn từ điển mà ngoài cô ra chẳng còn ai giở tới.\n“Em gửi về Việt Nam ạ. Càng nhanh càng tốt anh nhé.”\n“Nhanh thì lúc nào chẳng được,” anh nhân viên nói, “có điều tốn tiền thôi. Gửi nhanh năm ngày, không thì hai tuần.”",
+      "“Gửi nhanh ạ.” Cô đáp ngay, chẳng cần nghĩ.\n“Bên trong có gì em?” Anh đẩy tờ khai sang. “Mấy ông hải quan tò mò lắm.”\nTất, Linh viết. Gọi thế là nể lắm rồi, vì hai cái thứ ấy ngoài chung cuộn len và chung một tấm lòng ra thì chẳng có gì giống nhau. Hoa khô. Thư. Đến dòng thứ tư, ngòi bút khựng lại một thoáng, lý trí chưa kịp can thì chữ đã nằm trên giấy: một cái ôm.\nRồi im lặng. Con dấu lơ lửng giữa chừng, như đang nghĩ xem có nên làm con dấu nữa hay thôi.\n“Miễn thuế.” Cuối cùng anh nói, rồi đóng cộp một cái.",
+      "Đêm thứ năm, có cuộc gọi video. Đầu tiên Linh thấy một mảng trần nhà, rồi một cái tai, rồi hai bàn chân hớn hở xông vào khung hình, hai chiếc tất trông như chưa từng quen biết nhau.\n“Ở đây ba mươi độ đấy cháu ạ!” Bà càm ràm, mà chẳng có vẻ gì là định cởi ra. Một lúc lâu, hai bà cháu không ai nói gì. Ngày xưa, hồi gọi đường dài còn tính tiền từng phút, im lặng thế này là xót tiền lắm.\n“Còn thứ thứ tư ấy,” mãi sau bà mới nói, “cũng có ở trong. Nó nằm dưới đôi tất, hơi bẹp một tí. Nhưng không hỏng đâu, vẫn còn nguyên.”"
      ]
     },
     "phrases": [
@@ -1038,11 +1038,11 @@ LS.STORIES.push(...[
      ],
      [
       "放 到 秤 上 吧 。",
-      "Đặt lên cân nhé."
+      "Anh/chị đặt lên cân nhé."
      ],
      [
       "大概 要 多久 ？",
-      "Khoảng bao lâu?"
+      "Mất khoảng bao lâu ạ?"
      ],
      [
       "寄 普通 的 还是 加急 的 ？",
@@ -1050,11 +1050,11 @@ LS.STORIES.push(...[
      ],
      [
       "麻烦 填 一下 这 张 单子 。",
-      "Phiền bạn điền tờ này."
+      "Anh/chị điền giúp tờ này nhé."
      ],
      [
       "能 查 到 包裹 到 哪儿 了 吗 ？",
-      "Có tra được bưu kiện đang đến đâu không?"
+      "Có tra được bưu kiện đang tới đâu không?"
      ],
      [
       "收到 了 ！",
@@ -1097,7 +1097,7 @@ LS.STORIES.push(...[
       },
       {
        "q": "在邮局，怎么问时间？",
-       "vi": "Ở bưu điện, hỏi thời gian thế nào?",
+       "vi": "Ở bưu điện, hỏi gửi mất bao lâu thế nào?",
        "options": [
         "大概要多久？",
         "现在几点？",
@@ -1119,7 +1119,7 @@ LS.STORIES.push(...[
       },
       {
        "q": "外婆为什么不想脱袜子？",
-       "vi": "Vì sao bà ngoại không muốn cởi tất?",
+       "vi": "Vì sao bà ngoại chẳng muốn cởi đôi tất ra?",
        "options": [
         "天气太冷",
         "那是阿玲亲手织的",
@@ -1189,34 +1189,34 @@ LS.STORIES.push(...[
     },
     "vi": {
      "A1": [
-      "Trước cửa nhà Tiểu Kiệt có một tấm thiệp: “Thứ Bảy là sinh nhật bà, cháu đến nhé? Bốn giờ chiều, tầng ba. Bà Phương.”\nTiểu Kiệt lên gặp bà Phương: “Cháu cảm ơn bà! Nhất định cháu sẽ đến ạ!”\n“Hay quá!” bà nói.",
-      "Thứ Bảy, Tiểu Kiệt đến muộn. Trên tay cậu có hoa.\n“Chúc bà sinh nhật vui vẻ! Cháu xin lỗi, cháu đến muộn.”\n“Không sao, vào đây mau! Có bánh kem đấy.”",
-      "Một chú ngồi cạnh Tiểu Kiệt.\n“Cháu người ở đâu?”\n“Cháu người miền Bắc ạ. Còn chú?”\n“Chú là dân ở đây. Cháu làm nghề gì?”\n“Cháu sửa xe đạp ạ.”\n“Hay quá! Xe đạp của chú đang hỏng!”\nBuổi tối, Tiểu Kiệt nói: “Cảm ơn bà, hôm nay cháu rất vui.” Bây giờ thì cậu quen hết hàng xóm rồi."
+      "Trước cửa nhà Tiểu Kiệt có một tấm thiệp: “Thứ Bảy này là sinh nhật bà, cháu đến chơi nhé? Bốn giờ chiều, tầng ba. Bà Phương.”\nTiểu Kiệt lên gặp bà Phương: “Cháu cảm ơn bà! Nhất định cháu sẽ đến ạ!”\n“Thế thì vui quá!” bà nói.",
+      "Thứ Bảy, Tiểu Kiệt đến muộn. Cậu ôm theo một bó hoa.\n“Cháu chúc bà sinh nhật vui vẻ! Cháu xin lỗi, cháu đến muộn ạ.”\n“Không sao, vào nhanh đi cháu! Có bánh kem đấy.”",
+      "Có một chú ngồi xuống cạnh Tiểu Kiệt.\n“Quê cháu ở đâu?”\n“Quê cháu ở miền Bắc ạ. Còn chú?”\n“Chú là người ở đây. Cháu làm nghề gì?”\n“Dạ, cháu sửa xe đạp ạ.”\n“Hay quá! Xe đạp của chú đang hỏng đây!”\nTối đến, Tiểu Kiệt nói: “Cháu cảm ơn bà, hôm nay cháu vui lắm ạ.” Giờ thì cậu quen hết hàng xóm rồi."
      ],
      "A2": [
-      "Dưới cửa nhà Tiểu Kiệt có một mẩu giấy viết bằng bút xanh lá: “Thứ Bảy này bà bảy mươi tuổi rồi! Bốn giờ chiều qua nhà bà chơi nhé? Tầng ba, bà Phương.”\nTiểu Kiệt nhút nhát lắm. Nhưng sáng hôm sau, cậu vẫn lên gõ cửa nhà bà Phương.\n“Cháu cảm ơn bà đã mời, nhất định cháu sẽ đến ạ. Cháu có cần mang gì không bà?”\n“Chẳng cần mang gì cả, người đến là được rồi!”",
-      "Thứ Bảy, tàu của Tiểu Kiệt bị trễ. Bốn rưỡi cậu mới chạy đến cửa, tay cầm một bó hoa.\n“Bà ơi, chúc mừng sinh nhật bà! Cháu xin lỗi, cháu đến muộn, chuyến tàu…”\n“Có sao đâu, bánh kem vẫn đang đợi cháu đấy!”",
-      "Mấy người trong phòng khách, Tiểu Kiệt mới chỉ gặp ở cầu thang. Một chú tay dính màu vẽ ngồi xuống cạnh cậu.\n“Cháu ở đây bao lâu rồi?”\n“Gần hai năm rồi ạ.”\n“Hai năm! Thế mà mình chưa nói chuyện bao giờ. Cháu làm nghề gì?”\n“Cháu sửa xe đạp ạ.”\n“Thật à? Xe chú hỏng từ hồi hè đến giờ!”\nTối lúc ra về, Tiểu Kiệt nói: “Cảm ơn bà, hôm nay cháu vui lắm ạ.” Người trong tòa nhà, giờ cậu đều quen cả rồi."
+      "Dưới khe cửa nhà Tiểu Kiệt có một mẩu giấy viết bằng mực xanh lá: “Thứ Bảy này bà tròn bảy mươi rồi! Bốn giờ chiều cháu qua nhà bà chơi nhé? Tầng ba, bà Phương.”\nTiểu Kiệt vốn nhút nhát. Nhưng sáng hôm sau, cậu vẫn lên gõ cửa nhà bà Phương.\n“Cháu cảm ơn bà đã mời, nhất định cháu sẽ đến ạ. Cháu có cần mang gì không bà?”\n“Chẳng cần mang gì đâu, cháu đến là bà vui rồi!”",
+      "Thứ Bảy, chuyến tàu của Tiểu Kiệt bị trễ. Mãi bốn rưỡi cậu mới chạy đến nơi, tay cầm một bó hoa.\n“Cháu chúc bà sinh nhật vui vẻ! Cháu xin lỗi, cháu đến muộn, tại chuyến tàu…”\n“Có sao đâu, bánh kem vẫn chờ cháu đây này!”",
+      "Những người trong phòng khách, trước giờ Tiểu Kiệt chỉ gặp ở cầu thang. Một chú tay dính đầy màu vẽ ngồi xuống cạnh cậu.\n“Cháu ở đây lâu chưa?”\n“Dạ, gần hai năm rồi ạ.”\n“Hai năm cơ à! Thế mà chú cháu mình chưa nói chuyện bao giờ. Cháu làm nghề gì?”\n“Dạ, cháu sửa xe đạp ạ.”\n“Thật hả? Xe chú hỏng từ hồi hè đến giờ đây!”\nTối lúc ra về, Tiểu Kiệt nói: “Cháu cảm ơn bà, hôm nay cháu vui lắm ạ.” Giờ thì cả tòa nhà, ai cậu cũng quen."
      ],
      "B1": [
-      "Một buổi tối, Tiểu Kiệt thấy dưới khe cửa có mẩu giấy viết bằng mực xanh lá: “Thứ Bảy này bà tròn bảy mươi rồi! Bốn giờ chiều, qua nhà bà ngồi chơi nhé? Tầng ba, bà Phương.”\nTiểu Kiệt là người nhút nhát, suýt nữa thì không đi. Nhưng sáng hôm sau, cậu vẫn gõ cửa nhà bà Phương.\n“Cháu cảm ơn bà đã mời, nhất định cháu sẽ đến ạ. Có cần cháu mang gì không bà?”\n“Người đến là được rồi,” bà nói, “tốt nhất thì mang thêm chút tâm trạng vui vẻ.”",
-      "Thứ Bảy, tàu trễ. Đến bốn rưỡi, Tiểu Kiệt mới thở hổn hển chạy đến cửa, ôm trong lòng một chậu tulip.\n“Chúc bà sinh nhật vui vẻ! Cháu xin lỗi, cháu đến muộn, chuyến tàu nó…”\n“Không sao, không sao, bánh kem đang đợi cháu đấy.” Bà cười nói.",
-      "Phòng khách chật kín người, toàn những người cậu mới chỉ gặp ở cầu thang. Một chú tay lấm màu vẽ ngồi xuống bên cạnh.\n“Cậu trai, quê cậu ở đâu?”\n“Quê cháu ở miền Bắc, một thành phố nhỏ thôi ạ. Còn chú?”\n“Chú là dân gốc ở đây. Cháu ở đây bao lâu rồi?”\n“Gần hai năm rồi ạ.”\n“Hai năm mà chú cháu mình chưa nói với nhau câu nào! Cháu làm nghề gì?”\n“Cháu sửa xe đạp ạ.”\n“Không phải chứ! Xe của chú hỏng từ hè đến giờ đấy.”\nKhi nến đã thổi tắt, ngoài cửa sổ trời cũng chuyển sang xanh thẫm, Tiểu Kiệt mặc áo khoác. “Cảm ơn bà đã mời, hôm nay cháu vui lắm ạ.”\n“Rảnh thì qua uống trà,” bà nói, “cửa nhà bà lúc nào cũng mở.”\nLúc xuống cầu thang, lần đầu tiên Tiểu Kiệt gọi được tên của từng người."
+      "Một buổi tối, Tiểu Kiệt thấy dưới khe cửa có mẩu giấy viết bằng mực xanh lá: “Thứ Bảy này bà tròn bảy mươi rồi! Bốn giờ chiều, cháu qua nhà bà chơi nhé? Tầng ba, bà Phương.”\nTiểu Kiệt vốn nhút nhát, suýt nữa thì không đi. Nhưng sáng hôm sau, cậu vẫn lên gõ cửa nhà bà Phương.\n“Cháu cảm ơn bà đã mời, nhất định cháu sẽ đến ạ. Cháu có cần mang gì không bà?”\n“Cháu đến là bà vui rồi,” bà nói, “có mang thì mang thêm chút niềm vui là được.”",
+      "Thứ Bảy, tàu bị trễ. Mãi bốn rưỡi Tiểu Kiệt mới hớt hải chạy đến nơi, tay ôm một chậu tulip.\n“Cháu chúc bà sinh nhật vui vẻ! Cháu xin lỗi, cháu đến muộn, tại chuyến tàu nó…”\n“Không sao, không sao, bánh kem vẫn chờ cháu đây này.” Bà cười hiền.",
+      "Phòng khách chật kín người, toàn những người cậu mới chỉ gặp ở cầu thang. Một chú tay lấm màu vẽ ngồi xuống cạnh cậu.\n“Này cháu, quê cháu ở đâu?”\n“Dạ, quê cháu ở miền Bắc, một thành phố nhỏ thôi ạ. Còn chú?”\n“Chú là dân gốc ở đây. Cháu dọn đến lâu chưa?”\n“Dạ, gần hai năm rồi ạ.”\n“Hai năm mà chú cháu mình chưa nói với nhau câu nào! Cháu làm nghề gì?”\n“Dạ, cháu sửa xe đạp ạ.”\n“Trời, thật hả? Xe chú hỏng từ hè đến giờ đây.”\nNến đã tắt, trời ngoài cửa sổ cũng ngả màu xanh thẫm, Tiểu Kiệt khoác áo đứng dậy. “Cháu cảm ơn bà đã mời, hôm nay cháu vui lắm ạ.”\n“Rảnh thì cứ qua uống trà nhé,” bà nói, “cửa nhà bà lúc nào cũng mở.”\nLúc xuống cầu thang, lần đầu tiên Tiểu Kiệt gọi được tên từng người."
      ],
      "B2": [
-      "Sống trong tòa nhà này hai năm, Tiểu Kiệt nhận ra hàng xóm chủ yếu là nhờ… mấy đôi giày họ xếp ngay ngắn trước cửa. Thế nên tối hôm ấy, thấy mẩu giấy dưới khe cửa, cậu giật cả mình. Trên giấy là dòng chữ mực xanh lá: “Thứ Bảy bà tròn bảy mươi, lỡ mua nhiều bánh quá, bốn giờ qua ăn giúp bà một ít nhé? Tầng ba, bà Phương.”\nCậu nghĩ ra ngay ba cái cớ. Nhưng cuối cùng, cậu vẫn bấm chuông.\n“Cháu đến để cảm ơn bà đã mời, cháu thật sự rất muốn đến ạ. Cháu có cần mang gì không bà?”\n“Mang cái bụng đến là được.” Bà Phương bảo.",
-      "Trớ trêu là đúng thứ Bảy ấy, tàu lại đứng khựng giữa đường. Bốn rưỡi, Tiểu Kiệt bước hai bậc thang một, nách kẹp một chậu tulip.\n“Chúc bà sinh nhật vui vẻ! Cháu ngại quá, đến muộn thế này.”\n“Muộn gì đâu, món ngon đã dọn ra đâu.” Bà Phương đỡ lấy áo khoác của cậu.",
-      "Thế là những đôi giày đều có gương mặt. Đôi ủng vàng là của một cô giáo tiểu học, đôi giày thể thao sắp mòn rách là của một họa sĩ, người vừa ngồi phịch xuống cạnh Tiểu Kiệt.\n“Cậu ở tầng một phải không? Ở đây bao lâu rồi?”\n“Gần hai năm rồi ạ.”\n“Thật hay đùa vậy! Thế thường ngày cậu bận gì?”\n“Cháu mở một tiệm sửa xe đạp ạ.”\nCả phòng bỗng im bặt, rồi ngay sau đó ai cũng tranh nhau nói: thì ra dưới tầng hầm đang có bảy chiếc xe đạp hỏng.\n“Hôm nay cháu thật sự rất vui, cảm ơn bà.” Khuya lắm rồi, Tiểu Kiệt mới nói.\n“Bà phải cảm ơn cháu mới đúng. Từ nay cứ đến thường xuyên, không cần đợi sinh nhật.”\nSáng Chủ nhật, trước cửa nhà Tiểu Kiệt dựng một chiếc xe đạp, ghi đông treo mẩu giấy viết bằng mực xanh lá. Cậu vừa đi vừa cười, dắt nó xuống tầng hầm."
+      "Ở tòa nhà này hai năm, Tiểu Kiệt nhận ra hàng xóm chủ yếu là nhờ… mấy đôi giày họ xếp trước cửa. Thế nên tối hôm ấy, thấy mẩu giấy dưới khe cửa, cậu giật cả mình. Trên giấy là dòng chữ mực xanh lá: “Thứ Bảy này bà tròn bảy mươi, lỡ mua nhiều bánh quá, bốn giờ cháu qua ăn giúp bà một ít nhé? Tầng ba, bà Phương.”\nTrong đầu cậu hiện ra ngay ba cái cớ. Nhưng rồi cậu vẫn lên bấm chuông.\n“Cháu lên cảm ơn bà đã mời, cháu muốn đến lắm ạ. Cháu có cần mang gì không bà?”\n“Mang cái bụng đói đến là được.” Bà Phương bảo.",
+      "Trớ trêu thay, đúng thứ Bảy ấy tàu lại nằm ì giữa đường. Bốn rưỡi, Tiểu Kiệt mới nhảy hai bậc một lên cầu thang, nách kẹp một chậu tulip.\n“Cháu chúc bà sinh nhật vui vẻ! Cháu ngại quá, giờ này mới đến.”\n“Muộn gì mà muộn, món ngon còn chưa dọn ra đây này.” Bà Phương đỡ lấy áo khoác của cậu.",
+      "Thế là đôi giày nào giờ cũng có một gương mặt. Đôi ủng vàng là của một cô giáo tiểu học, còn đôi giày thể thao mòn vẹt là của một họa sĩ, người vừa ngồi phịch xuống cạnh Tiểu Kiệt.\n“Cháu ở tầng một phải không? Dọn đến lâu chưa?”\n“Dạ, gần hai năm rồi ạ.”\n“Thật á! Thế hằng ngày cháu làm gì?”\n“Dạ, cháu mở tiệm sửa xe đạp ạ.”\nCả phòng bỗng im bặt, rồi ai cũng tranh nhau nói: hóa ra dưới tầng hầm đang có tới bảy chiếc xe đạp hỏng.\n“Hôm nay cháu vui lắm, cháu cảm ơn bà ạ.” Khuya lắm rồi, Tiểu Kiệt mới nói.\n“Bà phải cảm ơn cháu mới đúng. Từ nay cứ qua chơi thường xuyên nhé, khỏi cần đợi sinh nhật.”\nSáng Chủ nhật, trước cửa nhà Tiểu Kiệt dựng sẵn một chiếc xe đạp, ghi đông treo mẩu giấy viết bằng mực xanh lá. Cậu vừa cười vừa dắt nó xuống tầng hầm."
      ],
      "C1": [
-      "Nhút nhát là một phép tàng hình lịch sự, và Tiểu Kiệt đã luyện đến trình độ khá cao. Hai năm nay, ở cầu thang cậu gật đầu chào từng người, nhưng chưa một lần dừng bước. Cho đến khi có ai đó nhét qua khe cửa một mẩu giấy, mực xanh lá, nét chữ rất có lực: “Bốn giờ chiều thứ Bảy, bà mừng thọ bảy mươi. Không được không đến. Tầng ba, bà Phương.”\n“Cháu chỉ muốn thưa với bà là, nhận được lời mời, cháu vui lắm ạ.” Sáng hôm sau, đứng trước cửa nhà bà Phương, cậu nói lắp ba lắp bắp. “Cháu mang gì đến được ạ?”\n“Bánh có rồi. Cháu mang chuyện đến mà kể là được.”",
-      "Chuyện để kể thì khỏi lo, vì chuyến tàu của cậu chết máy giữa đường.\n“Cháu xin lỗi, xin lỗi, xin lỗi bà.” Bốn rưỡi, đầu tóc rối bù, cậu ló mặt ra từ sau một chậu tulip. “Với cả, chúc bà sinh nhật vui vẻ!”\n“Xin lỗi một tiếng là đủ rồi. Ngồi đi, ở đây không ai cắn cháu đâu.”",
-      "Một người đàn ông ngồi xuống cạnh cậu, hai bàn tay ít ra cũng dính bốn màu.\n“Ơ, cậu chẳng phải cái cậu ít nói ở tầng một sao? Tôi cứ tưởng cậu không ưa bọn tôi.”\n“Cháu lại tưởng mọi người thân nhau từ lâu rồi, cháu mà đến thì chỉ vướng chân thôi.”\nHai người nhìn nhau rồi cùng phá lên cười. Sau đó thì mọi chuyện dễ dàng hẳn. Quê ở đâu, làm nghề gì, xích xe đạp rốt cuộc có cần tra dầu không… Chỉ một buổi chiều, Tiểu Kiệt đã trả lời nhiều câu hỏi hơn nửa năm bình thường cộng lại.\nLúc cáo từ, ngoài cửa sổ trời đã tối từ bao giờ. “Cháu không làm phiền bà lâu quá chứ ạ?”\n“Còn lâu mới đủ,” bà Phương nói, “cháu còn thiếu bà hai năm làm phiền đấy.”\nXuống cầu thang, có người chào cậu. Lần này, Tiểu Kiệt dừng lại."
+      "Nhút nhát là một phép tàng hình lịch sự, và Tiểu Kiệt đã luyện đến mức khá cao tay. Hai năm nay, ở cầu thang gặp ai cậu cũng gật đầu, nhưng chưa lần nào dừng chân. Cho đến hôm có ai đó nhét qua khe cửa một mẩu giấy, mực xanh lá, nét chữ dứt khoát: “Bốn giờ chiều thứ Bảy, bà mừng thọ bảy mươi. Cấm vắng mặt. Tầng ba, bà Phương.”\n“Cháu chỉ muốn nói là, được bà mời, cháu vui lắm ạ.” Sáng hôm sau, đứng trước cửa nhà bà Phương, cậu lắp ba lắp bắp. “Cháu mang gì đến được ạ?”\n“Bánh thì có rồi. Cháu cứ mang chuyện đến mà kể.”",
+      "Chuyện để kể thì khỏi lo, vì chuyến tàu của cậu chết máy giữa đường.\n“Cháu xin lỗi, xin lỗi, xin lỗi bà ạ!” Bốn rưỡi, cậu ló cái đầu bù xù ra từ sau một chậu tulip. “Với cả, cháu chúc bà sinh nhật vui vẻ!”\n“Xin lỗi một tiếng là đủ rồi. Ngồi đi cháu, ở đây chẳng ai cắn cháu đâu.”",
+      "Một chú ngồi xuống cạnh cậu, hai bàn tay phải lem đến bốn màu là ít.\n“Ơ, cháu là cái cậu ít nói ở tầng một đây mà? Chú cứ tưởng cháu không ưa mọi người.”\n“Cháu lại tưởng mọi người thân nhau từ lâu rồi, cháu đến chỉ tổ vướng chân.”\nHai chú cháu nhìn nhau rồi cùng phá lên cười. Sau đó thì mọi chuyện dễ dàng hẳn. Quê ở đâu, làm nghề gì, xích xe đạp có cần tra dầu không… Chỉ một buổi chiều, Tiểu Kiệt đã nói nhiều hơn cả nửa năm cộng lại.\nLúc cậu xin phép ra về, trời đã tối từ bao giờ. “Cháu ngồi lâu quá, có phiền bà không ạ?”\n“Còn lâu mới đủ,” bà Phương nói, “cháu còn nợ bà hai năm làm phiền đấy.”\nDưới cầu thang, có người chào cậu. Lần này, Tiểu Kiệt dừng lại."
      ],
      "C2": [
-      "Ở chung một mái nhà, có khi cũng chỉ là nghe thấy nhau mà thôi: tiếng ho tầng hai, tiếng dương cầm phía trên gian bếp, một cánh cửa lúc nào cũng phải đóng hai lần mới chịu khép. Trong buổi hòa nhạc ấy, phần đóng góp của Tiểu Kiệt suốt hai năm qua là cố không phát ra tiếng động. Bởi vậy, mẩu giấy dưới khe cửa khiến cậu hoàn toàn không kịp chuẩn bị. “Bốn giờ chiều thứ Bảy, bà tròn bảy mươi.” Mực xanh lá viết. “Ai cũng bảo bảy mươi thì phải làm cái gì đó. Cháu đến giúp bà một tay nhé? Tầng ba, bà Phương.”\nNếu là lời mời, cậu còn từ chối được. Nhưng người ta lại nhờ giúp.\n“Có cần cháu mang gì không ạ?” sáng hôm sau cậu hỏi.\n“Mang bản thân cháu,” bà nói, “những thứ khác đến lúc đó tính.”",
-      "Dĩ nhiên là cậu đến muộn, đúng ba mươi phút. Món nợ này phải tính cho một đoàn tàu nằm ì, có điều, những gì trách được nó thì dọc đường Tiểu Kiệt đã tự trách mình đủ cả rồi.\n“Cháu xin lỗi, cháu…”\n“Tặng bà đấy à?” Trong mắt bà Phương chỉ có chậu tulip. “Vào mau. Đến đúng giờ toàn là mấy người chán ngắt.”",
-      "Thế là âm thanh nào cũng có gương mặt. Tiếng dương cầm họ Diệp, dạy toán; còn cánh cửa phải đóng hai lần thì chủ nhân là một họa sĩ, anh thề sống thề chết rằng đó là lỗi của ổ khóa.\n“Còn cậu, cậu là ai thế?” anh hỏi, “chưa bao giờ nghe thấy động tĩnh gì của cậu.”\nTiểu Kiệt nghĩ một lát. Nói cho đúng thì lâu lắm rồi không có ai hỏi cậu câu ấy. “Tôi sửa xe đạp.” Cậu đáp. Mà lời đã mở ra thì không thu lại được nữa, cậu kể về tiệm sửa xe, về quê nhà, về biển phương Bắc mùa đông nghe như có người đang vỗ tay.\nLúc cậu về, cầu thang vẫn sáng đèn. “Cảm ơn bà đã cho cháu đến.”\n“Cảm ơn cháu đã cho mọi người nghe thấy cháu.” Bà Phương nói.\nPhía sau, một cánh cửa đóng lại, rồi đóng thêm lần nữa. Tiểu Kiệt mỉm cười, thầm chúc nó ngủ ngon."
+      "Ở chung một tòa nhà, có khi chỉ là nghe thấy nhau mà thôi: tiếng ho ở tầng hai, tiếng dương cầm phía trên gian bếp, một cánh cửa lúc nào cũng phải đóng hai lần mới chịu khép. Trong dàn nhạc ấy, phần của Tiểu Kiệt suốt hai năm qua là cố đừng gây ra tiếng động nào. Thế nên mẩu giấy dưới khe cửa làm cậu trở tay không kịp. “Bốn giờ chiều thứ Bảy, bà tròn bảy mươi.” Những dòng chữ mực xanh lá viết. “Ai cũng bảo bảy mươi thì phải làm cái gì đó. Cháu qua giúp bà một tay nhé? Tầng ba, bà Phương.”\nMời thì cậu còn từ chối được. Đằng này bà lại nhờ giúp.\n“Cháu có cần mang gì không ạ?” sáng hôm sau cậu hỏi.\n“Mang cháu đến là được,” bà nói, “mấy thứ khác tính sau.”",
+      "Dĩ nhiên là cậu đến muộn, muộn đúng ba mươi phút. Lỗi là tại đoàn tàu nằm ì, nhưng dọc đường Tiểu Kiệt đã tự trách mình thay cho nó đủ cả rồi.\n“Cháu xin lỗi, cháu…”\n“Cho bà đấy hả?” Bà Phương chỉ để mắt đến chậu tulip. “Vào nhanh đi cháu. Đến đúng giờ toàn là mấy người chán ngắt.”",
+      "Thế là tiếng động nào giờ cũng có một gương mặt. Tiếng dương cầm mang họ Diệp, dạy toán; còn cánh cửa phải đóng hai lần là của một chú họa sĩ, chú thề sống thề chết rằng lỗi tại ổ khóa.\n“Còn cháu, cháu là ai thế?” chú hỏi, “chú chưa nghe thấy tiếng cháu bao giờ.”\nTiểu Kiệt nghĩ một lát. Thật ra lâu lắm rồi chẳng ai hỏi cậu câu ấy. “Cháu sửa xe đạp ạ.” Cậu đáp. Đã nói được một câu thì không dừng lại được nữa, cậu kể về tiệm sửa xe, về quê nhà, về biển phương Bắc mùa đông nghe rào rào như có ai đang vỗ tay.\nLúc cậu về, cầu thang vẫn sáng đèn. “Cháu cảm ơn bà đã cho cháu đến ạ.”\n“Bà cảm ơn cháu vì đã để mọi người nghe thấy cháu.” Bà Phương nói.\nPhía sau, một cánh cửa đóng lại, rồi đóng thêm lần nữa. Tiểu Kiệt mỉm cười, thầm chúc nó ngủ ngon."
      ]
     },
     "phrases": [
@@ -1226,7 +1226,7 @@ LS.STORIES.push(...[
      ],
      [
       "谢谢 您 的 邀请 ， 我 一定 来 。",
-      "Cảm ơn đã mời, nhất định tôi sẽ đến."
+      "Cảm ơn anh/chị đã mời, nhất định tôi sẽ đến."
      ],
      [
       "要 我 带 点 什么 吗 ？",
@@ -1242,7 +1242,7 @@ LS.STORIES.push(...[
      ],
      [
       "你 是 哪里人 ？",
-      "Bạn là người ở đâu?"
+      "Quê bạn ở đâu?"
      ],
      [
       "你 是 做 什么 工作 的 ？",
@@ -1250,7 +1250,7 @@ LS.STORIES.push(...[
      ],
      [
       "今天 特别 开心 。",
-      "Hôm nay vui lắm."
+      "Hôm nay vui thật là vui."
      ]
     ],
     "questions": {
@@ -1279,7 +1279,7 @@ LS.STORIES.push(...[
      "B": [
       {
        "q": "别人请你去家里，你可以客气地问什么？",
-       "vi": "Được mời đến nhà, bạn có thể lịch sự hỏi gì?",
+       "vi": "Được mời đến nhà chơi, bạn nên hỏi gì cho lịch sự?",
        "options": [
         "要我带点什么吗？",
         "几点可以走？",
@@ -1301,7 +1301,7 @@ LS.STORIES.push(...[
      "C": [
       {
        "q": "两年来，邻居们为什么没有说过话？",
-       "vi": "Vì sao hai năm trời hàng xóm chưa nói chuyện với nhau?",
+       "vi": "Vì sao suốt hai năm Tiểu Kiệt và hàng xóm chưa nói chuyện với nhau?",
        "options": [
         "他们吵过架",
         "谁都没有先开口",
@@ -1311,7 +1311,7 @@ LS.STORIES.push(...[
       },
       {
        "q": "“少打扰了两年”，方奶奶的意思是：",
-       "vi": "“少打扰了两年”, ý bà Phương là:",
+       "vi": "Bà Phương nói “少打扰了两年” là có ý gì?",
        "options": [
         "小杰太吵了",
         "希望他早一点来做客",
@@ -1381,34 +1381,34 @@ LS.STORIES.push(...[
     },
     "vi": {
      "A1": [
-      "Ông bà nội Tiểu An cưới nhau được năm mươi năm rồi. Cô muốn mời ông bà đi ăn nhà hàng. Cô phải gọi điện, nhưng cô không thích gọi điện.",
-      "“A lô, xin chào, nhà hàng Chốn Cũ nghe đây ạ.”\n“Chào chị, em muốn đặt bàn tối thứ Bảy.”\n“Mấy người ạ?”\n“Ba người.”\n“Mấy giờ ạ?”\n“Bảy giờ.”\n“Cho chị hỏi em họ gì?”\n“Em họ Điền.”\n“Xin lỗi, em nói lại giúp chị nhé.”\n“Điền, Điền trong từ điền dã ạ.”\n“Được rồi, hẹn em thứ Bảy nhé!”",
-      "Thứ Bảy, trên bàn có hoa, có cả nến. Ông bà vui lắm.\n“Tiểu An, cảm ơn cháu!”\nTiểu An cũng vui. Cô chỉ gọi có một cuộc điện thoại thôi mà."
+      "Ông bà nội Tiểu An cưới nhau đã năm mươi năm. Cô muốn mời ông bà đi ăn nhà hàng. Muốn thế thì phải gọi điện đặt bàn, mà Tiểu An lại chẳng thích gọi điện chút nào.",
+      "“A lô, nhà hàng Chốn Cũ xin nghe ạ.”\n“Chào chị, em muốn đặt bàn tối thứ Bảy ạ.”\n“Mình đi mấy người ạ?”\n“Dạ, ba người.”\n“Mấy giờ ạ?”\n“Bảy giờ ạ.”\n“Cho chị xin họ của em nhé?”\n“Em họ Điền ạ.”\n“Xin lỗi, em nói lại giúp chị với.”\n“Điền ạ, Điền trong từ ‘điền dã’.”\n“Được rồi, hẹn gặp em thứ Bảy nhé!”",
+      "Thứ Bảy, trên bàn có hoa, có cả nến. Ông bà vui lắm.\n“Tiểu An, bà cảm ơn cháu nhé!”\nTiểu An cũng vui. Hóa ra chỉ cần một cuộc điện thoại thôi mà."
      ],
      "A2": [
-      "Ông bà nội Tiểu An cưới nhau tròn năm mươi năm. Tiểu An muốn dành cho ông bà một bất ngờ, mời ông bà ăn ở chính quán nhỏ nơi hai người gặp nhau lần đầu. Nhưng quán ấy chỉ nhận đặt bàn qua điện thoại, mà Tiểu An thì sợ nhất là gọi điện. Cô viết sẵn những câu cần nói ra giấy.",
-      "“A lô, nhà hàng Chốn Cũ xin nghe.”\n“Chào chị, em muốn đặt một bàn tối thứ Bảy.”\n“Cho chị hỏi mấy người ạ?”\n“Ba người, bảy giờ tối ạ.”\n“Tiếc quá, bảy giờ hết bàn rồi, bảy rưỡi được không em?”\n“Được ạ.”\nSau đó người kia nói rất nhanh, Tiểu An chẳng nghe ra câu nào. Cô nhìn vào tờ giấy.\n“Xin lỗi, chị nói chậm lại một chút được không ạ?”\n“Được được! Cho chị hỏi em họ gì?”\n“Em họ Điền, Điền trong từ điền dã ạ.”",
-      "Thứ Bảy, trên bàn có một ngọn nến và một lọ hoa nhỏ màu xanh. Bà nắm tay Tiểu An hỏi: “Sao cháu tìm được chỗ này?”\nTiểu An cười: “Cháu gọi một cuộc điện thoại ạ.”"
+      "Ông bà nội Tiểu An cưới nhau vừa tròn năm mươi năm. Cô muốn dành cho ông bà một bất ngờ: mời ông bà đi ăn ở đúng cái quán nhỏ nơi hai người gặp nhau lần đầu. Khổ nỗi quán ấy chỉ nhận đặt bàn qua điện thoại, mà Tiểu An thì sợ nhất là gọi điện. Cô bèn viết sẵn ra giấy những câu cần nói.",
+      "“A lô, nhà hàng Chốn Cũ xin nghe ạ.”\n“Chào chị, em muốn đặt một bàn tối thứ Bảy ạ.”\n“Mình đi mấy người ạ?”\n“Dạ, ba người, bảy giờ tối ạ.”\n“Tiếc quá, bảy giờ hết bàn mất rồi, bảy rưỡi được không em?”\n“Dạ được ạ.”\nRồi chị ấy nói một tràng thật nhanh, Tiểu An chẳng nghe kịp câu nào. Cô liếc xuống tờ giấy.\n“Xin lỗi, chị nói chậm lại một chút được không ạ?”\n“Được chứ, được chứ! Cho chị xin họ của em nhé?”\n“Em họ Điền ạ, Điền trong từ ‘điền dã’.”",
+      "Thứ Bảy, trên bàn có một ngọn nến và một lọ hoa nhỏ màu xanh. Bà nắm tay Tiểu An hỏi: “Sao cháu tìm được chỗ này hay thế?”\nTiểu An cười: “Cháu gọi điện thoại đấy ạ.”"
      ],
      "B1": [
-      "Ông bà nội Tiểu An đã cưới nhau năm mươi năm. Cô muốn dành cho ông bà một bất ngờ: một bữa tối ở chính quán nhỏ nơi hai người hẹn hò lần đầu. Chỉ có một vấn đề: phải gọi điện đặt bàn, mà Tiểu An thì ghét gọi điện nhất trên đời. Cô viết những câu cần nói lên giấy ghi chú, hít một hơi thật sâu rồi bấm số.",
-      "“A lô, nhà hàng Chốn Cũ xin nghe ạ.”\n“Chào chị, em muốn đặt bàn tối thứ Bảy.”\n“Cho chị hỏi đi mấy người ạ?”\n“Ba người ạ. Tốt nhất là bảy giờ.”\n“Tiếc quá, bảy giờ kín chỗ rồi, bảy rưỡi được không em?”\n“Được ạ, không sao đâu.”\n“Em họ gì nhỉ?”\n“Dạ em họ Điền.”\nTrong điện thoại có tiếng rè rè. “Xin lỗi, em nói lại lần nữa được không?”\n“Điền, Điền trong từ điền dã ạ.”\n“Rồi, em cho chị xin số điện thoại nhé.” Những câu tiếp theo, đầu dây bên kia nói nhanh như gió, tim Tiểu An đập thình thịch. Cô liếc tờ giấy ghi chú: “Xin lỗi, chị nói chậm một chút được không ạ?”\n“Được chứ em,” giọng người phụ nữ dịu lại, “chị hỏi là, hôm ấy có dịp gì đặc biệt không?”\n“Là kỷ niệm đám cưới vàng của ông bà em ạ.”\n“Vậy bên chị sẽ thắp cho nhà mình một ngọn nến trên bàn.”",
-      "Thứ Bảy, trên bàn quả thật có thắp một ngọn nến, trong lọ nhỏ cắm hoa lưu ly. Bà nắm tay Tiểu An: “Sao mà cháu làm được thế này?”\n“Cháu gọi một cuộc điện thoại ạ.” Tiểu An nói. Cô thầm nghĩ, những điều làm ta sợ, đôi khi chỉ dài bằng một câu nói can đảm."
+      "Ông bà nội Tiểu An cưới nhau đã năm mươi năm. Cô muốn dành cho ông bà một bất ngờ: bữa tối ở đúng cái quán nhỏ nơi hai người hẹn hò lần đầu. Chỉ có điều phải gọi điện đặt bàn, mà trên đời này Tiểu An ghét nhất là gọi điện. Cô viết những câu cần nói ra giấy nhớ, hít một hơi thật sâu rồi bấm số.",
+      "“A lô, nhà hàng Chốn Cũ xin nghe ạ.”\n“Chào chị, em muốn đặt bàn tối thứ Bảy ạ.”\n“Mình đi mấy người ạ?”\n“Dạ, ba người. Nếu được bảy giờ thì tốt quá ạ.”\n“Tiếc quá, bảy giờ kín bàn rồi, bảy rưỡi được không em?”\n“Dạ được, không sao đâu ạ.”\n“Cho chị xin họ của em nhé?”\n“Dạ, em họ Điền.”\nĐiện thoại rè rè. “Xin lỗi, em nói lại giúp chị với?”\n“Điền ạ, Điền trong từ ‘điền dã’.”\n“Rồi, em cho chị xin số điện thoại nhé.” Mấy câu sau đó, chị nói nhanh như gió, tim Tiểu An đập thình thịch. Cô liếc tờ giấy nhớ: “Xin lỗi, chị nói chậm lại một chút được không ạ?”\n“Được chứ em,” giọng chị dịu hẳn lại, “chị hỏi là hôm ấy nhà mình có dịp gì đặc biệt không?”\n“Dạ, là kỷ niệm đám cưới vàng của ông bà em ạ.”\n“Thế thì để bên chị thắp thêm một ngọn nến trên bàn nhé.”",
+      "Thứ Bảy, trên bàn có một ngọn nến đang cháy thật, bên cạnh là lọ hoa lưu ly nho nhỏ. Bà nắm tay Tiểu An: “Sao cháu làm được hay thế này?”\n“Cháu gọi điện thoại đấy ạ.” Tiểu An nói. Cô thầm nghĩ, những điều mình sợ, có khi chỉ cần can đảm nói một câu là qua."
      ],
      "B2": [
-      "Tiểu An thà nhắn mười hai tin WeChat còn hơn gọi một cuộc điện thoại. Nhưng quán Chốn Cũ chẳng có trang web, cũng chẳng có trang WeChat, chỉ có một dãy số dán trên cửa. Mà khổ nỗi lại đúng ở đó, bàn số chín cạnh cửa sổ, hơn năm mươi năm trước ông bà cô hẹn hò lần đầu. Tiểu An dán sẵn tờ “phao” lên tường rồi bấm gọi.",
-      "“A lô, Chốn Cũ đây.”\n“Chào chị, em họ Điền, em muốn đặt một bàn tối thứ Bảy, ba người, tốt nhất là bảy giờ ạ.”\nNói xong rồi! Tiếc là chuyện vẫn chưa xong.\n“Bảy giờ thì e là không được, bảy rưỡi thì sao em? Lúc nãy em bảo họ gì nhỉ? Sóng yếu quá.”\n“Bảy rưỡi được ạ. Em họ Điền, Điền trong từ điền dã.”\nĐầu dây lại liến thoắng một tràng dài, Tiểu An chỉ nghe rõ được hai chữ “kiêng món”. Nếu là trước kia, chắc chắn cô sẽ ậm ừ cho qua. Lần này, cô nhìn “phao” mà đọc: “Xin lỗi, vừa rồi em nghe không rõ, chị nói lại lần nữa được không ạ?”\n“Ôi trời, cái tật chị nói nhanh!” Đầu dây bên kia cười. “Chị hỏi là, nhà mình có kiêng món gì không? Với cả, có chuyện vui gì phải không?”\n“Dạ không kiêng gì ạ. Là đám cưới vàng. À… nếu tiện thì, cho em ngồi bàn số chín được không ạ?”",
-      "Bàn số chín kê sát cửa sổ, trên bàn thắp nến, trong lọ cắm hoa lưu ly. Ông đứng trước bàn, mãi không nói gì.\n“Ai bảo cháu là cái bàn này?” cuối cùng bà hỏi.\n“Ông bà chứ ai. Kể phải đến một trăm lần rồi.”\n“Cháu tự gọi điện à? Cháu ấy á?”\nTiểu An gật đầu. Tờ “phao” vẫn nằm trong túi áo cô. Thật ra, dùng đến cũng chỉ có một câu."
+      "Tiểu An thà nhắn mười hai tin còn hơn gọi một cuộc điện thoại. Khổ nỗi quán Chốn Cũ chẳng có trang web, cũng chẳng nhận nhắn tin, chỉ có mỗi dãy số dán trên cửa. Mà hơn năm mươi năm trước, ông bà cô lại hẹn hò lần đầu ở đúng quán đó, bàn số chín cạnh cửa sổ. Tiểu An dán sẵn tờ “phao” lên tường rồi bấm gọi.",
+      "“A lô, Chốn Cũ xin nghe.”\n“Chào chị, em họ Điền, em muốn đặt một bàn tối thứ Bảy cho ba người, nếu được bảy giờ thì tốt quá ạ.”\nXong rồi! Tiếc là vẫn chưa xong.\n“Bảy giờ thì chắc không được rồi, bảy rưỡi nhé em? Mà lúc nãy em bảo họ gì nhỉ? Sóng yếu quá.”\n“Bảy rưỡi được ạ. Em họ Điền, Điền trong từ ‘điền dã’.”\nĐầu dây bên kia lại liến thoắng một tràng, Tiểu An chỉ bắt được đúng hai chữ “ăn kiêng”. Như trước kia thì cô đã ậm ừ cho qua chuyện. Lần này, cô nhìn “phao” mà đọc: “Xin lỗi, lúc nãy em nghe không rõ, chị nói lại giúp em được không ạ?”\n“Ôi, chị cứ hay nói nhanh thế đấy!” Đầu dây bên kia cười. “Chị hỏi là nhà mình có ai kiêng món gì không? Với lại, hôm ấy có chuyện vui hả em?”\n“Dạ không ai kiêng gì ạ. Là đám cưới vàng của ông bà em. À… nếu tiện thì chị cho em xin bàn số chín được không ạ?”",
+      "Bàn số chín kê sát cửa sổ, trên bàn có nến, trong lọ cắm hoa lưu ly. Ông đứng lặng trước bàn hồi lâu, chẳng nói gì.\n“Ai bảo cháu là cái bàn này?” mãi bà mới hỏi.\n“Ông bà chứ ai. Ông bà kể dễ đến trăm lần rồi còn gì.”\n“Rồi cháu tự gọi điện á? Cháu ấy hả?”\nTiểu An gật đầu. Tờ “phao” vẫn nằm trong túi áo cô. Thật ra, cô chỉ phải dùng đến đúng một câu."
      ],
      "C1": [
-      "Chuông reo, có người nhấc máy, rồi nói chuyện: hàng triệu triệu người đều cho đó là việc chẳng có gì nguy hiểm. Tiểu An thì không. Trong điện thoại, mọi thứ cô vẫn bám víu ngày thường đều biến mất: không thấy mặt người ta, không có khoảng dừng, nói sai cũng chẳng thu hồi được. Nhưng đám cưới vàng của ông bà thì chỉ có thể mừng ở nơi mọi chuyện bắt đầu, mà quán Chốn Cũ lại chỉ nhận đặt bàn qua điện thoại.",
-      "“A lô, Chốn Cũ đây, mời chị nói.”\n“Chào chị, em họ Điền.” Câu này cô đã tập mười một lần. “Em muốn đặt bữa tối thứ Bảy tuần này, ba người, nếu bảy giờ còn chỗ thì tốt quá ạ.”\n“Thế thì không khéo rồi, chị chỉ còn bảy rưỡi thôi.”\n“Bảy rưỡi cũng được ạ, phiền chị giúp em.”\n“Em họ gì cơ? Tạp âm lớn quá.”\n“Điền ạ, Điền trong từ điền dã, một chữ ‘khẩu’, bên trong một chữ ‘thập’.” Cái này cô cũng đã tập.\nRồi tới một đoạn không có trong giấy, vừa nhanh, giọng địa phương vừa nặng, nghe rất du dương, chỉ tiếc cô chẳng hiểu lấy một chữ. Tiểu An lại thấy trong lòng trỗi dậy thôi thúc quen thuộc: cúp máy, rồi từ nay mai danh ẩn tích. Vậy mà điều cô thốt ra lại là: “Xin lỗi, em nghe không hiểu. Chị nói lại chậm hơn một chút được không ạ?”\nĐầu dây bên kia dừng một nhịp. “Được chứ, cô bé,” giọng nói bỗng gần hẳn lại, “chị chỉ muốn hỏi, nhà mình mừng chuyện gì thôi.”",
-      "Thế là hôm thứ Bảy, trên bàn có một ngọn nến, trong chiếc ly thủy tinh bên cạnh cắm mấy nhành lưu ly. Bà chủ quán nháy mắt với Tiểu An. Nghe qua điện thoại, cứ tưởng bà phải cao lớn hơn.\n“Vì chuyện này mà cháu còn gọi cả điện thoại.” Bà nội vốn hiểu cháu mình, bà nắm chặt tay Tiểu An, như thể cô vừa trèo qua một ngọn núi.\nKể ra thì cũng là trèo qua rồi. Chỉ có điều đứng trên đỉnh nhìn xuống, ngọn núi ấy nhỏ đến lạ."
+      "Chuông reo, có người nhấc máy, rồi nói chuyện: với hàng triệu người, việc đó chẳng có gì đáng sợ. Tiểu An thì khác. Qua điện thoại, mọi thứ cô vẫn dựa vào đều biến mất: không thấy mặt người ta, không kịp nghĩ, lỡ lời cũng chẳng xóa đi được. Nhưng đám cưới vàng của ông bà thì phải mừng ở đúng nơi mọi chuyện bắt đầu, mà quán Chốn Cũ lại chỉ nhận đặt bàn qua điện thoại.",
+      "“A lô, Chốn Cũ xin nghe, em cần gì ạ?”\n“Chào chị, em họ Điền.” Câu này cô đã tập đúng mười một lần. “Em muốn đặt bàn tối thứ Bảy này cho ba người, nếu bảy giờ còn chỗ thì tốt quá ạ.”\n“Ôi, không may rồi, chị chỉ còn bảy rưỡi thôi.”\n“Bảy rưỡi cũng được ạ, chị giữ chỗ giúp em nhé.”\n“Em họ gì cơ? Ồn quá chị nghe không rõ.”\n“Điền ạ, Điền trong từ ‘điền dã’, chữ ‘khẩu’ bên ngoài, chữ ‘thập’ bên trong.” Câu này cô cũng tập rồi.\nRồi đến một đoạn không có trong giấy, vừa nhanh vừa đặc giọng địa phương, nghe du dương lắm, chỉ tiếc là cô chẳng hiểu chữ nào. Trong lòng Tiểu An lại dậy lên cái ý muốn quen thuộc: cúp máy, rồi từ nay mai danh ẩn tích. Vậy mà lời thốt ra lại là: “Xin lỗi, em nghe không hiểu ạ. Chị nói lại chậm hơn một chút được không?”\nĐầu dây bên kia lặng đi một nhịp. “Được chứ, cô bé,” giọng nói bỗng gần hẳn lại, “chị chỉ muốn hỏi nhà mình mừng dịp gì thôi.”",
+      "Thế là tối thứ Bảy, trên bàn có một ngọn nến, bên cạnh là chiếc ly thủy tinh cắm mấy nhành lưu ly. Bà chủ quán nháy mắt với Tiểu An. Nghe qua điện thoại, cô cứ tưởng bà phải cao lớn hơn thế.\n“Vì chuyện này mà cháu còn gọi cả điện thoại cơ à.” Bà nội vốn hiểu cháu mình, bà nắm chặt tay Tiểu An, cứ như cô vừa vượt qua một ngọn núi.\nMà đúng là cô vừa vượt qua thật. Có điều, đứng trên đỉnh nhìn xuống, ngọn núi ấy bé đến lạ."
      ],
      "C2": [
-      "Người ta thích lấy chiều cao của núi để đo lòng can đảm, điều đó thật chẳng công bằng với những ai mà ngọn núi của họ là một chiếc điện thoại. Từ hôm thứ Ba, Tiểu An cứ đi vòng quanh ngọn núi của mình. Bên cạnh là số của quán ăn, thêm một tờ giấy ghi chú có bốn câu, phòng khi khẩn cấp. Cái gọi là khẩn cấp ấy là năm mươi năm hôn nhân, mà theo lời ông nội, bắt đầu bên một chiếc bàn cạnh cửa sổ: canh thì quá nhiều, tiền thì quá ít.",
-      "“Chốn Cũ.” Chỉ hai chữ. Trong tờ giấy của Tiểu An, lời thoại của bên kia nhiều hơn thế.\n“Chào chị, em họ Điền, em muốn đặt bàn. Tối thứ Bảy, ba người, khoảng bảy giờ ạ.”\n“Bảy giờ thì chạy không kịp thở. Bảy rưỡi nhé?”\n“Bảy rưỡi được ạ.”\n“Họ gì ấy nhỉ?”\n“Điền ạ. Có cần em nói rõ là Điền nào không?”\n“Nói đi, cái điện thoại này còn già hơn cả tôi.”\nĐến đây thì tờ giấy vẫn còn dùng được. Đi tiếp nữa là đồng hoang: một tràng dài ập đến, rồi im lặng, rõ ràng đã đến lượt cô trả lời. Tiểu An nhắm mắt lại: “Xin lỗi, em nghe không hiểu. Phiền chị nói lại lần nữa, cứ coi như cả hai chị em mình đều không vội.”\nĐầu dây bên kia bật cười, giọng ấm, hơi khàn. “Thì có vội gì đâu, cháu. Tôi hỏi là, nhà cháu có chuyện vui phải không?”\nThế là Tiểu An đặt tờ giấy xuống, kể lại mọi chuyện từ đầu đến cuối, không sót cả bát canh.",
-      "Thứ Bảy, bên cửa sổ thắp một ngọn nến, trong cái lọ vốn đựng dưa muối cắm hoa lưu ly. Món dọn lên đầu tiên là món chẳng ai gọi: canh. Đầy ắp cả một thố canh. Ông nhìn bát canh, rồi nhìn bà, và trong một thoáng, ngồi bên bàn là hai con người còn rất trẻ, rất trẻ.\n“Sao họ lại biết được nhỉ?” bà khẽ hỏi.\nDưới gầm bàn, Tiểu An đang gập đôi một mẩu giấy màu vàng, rồi lại gập đôi, cho đến khi nó nhỏ đến mức gần như biến mất."
+      "Người ta hay lấy chiều cao của núi để đo lòng can đảm, thế thì thật bất công với những ai mà ngọn núi của họ là chiếc điện thoại. Từ hôm thứ Ba, Tiểu An cứ đi vòng quanh ngọn núi của mình. Bên cạnh là số của quán ăn, kèm tờ giấy nhớ có bốn câu phòng khi khẩn cấp. Mà cái việc khẩn cấp ấy là năm mươi năm vợ chồng, theo lời ông nội kể thì bắt đầu ở một chiếc bàn cạnh cửa sổ, hôm đó canh thì quá nhiều mà tiền thì quá ít.",
+      "“Chốn Cũ.” Vỏn vẹn hai chữ. Trong tờ giấy của Tiểu An, người ta nói nhiều hơn thế.\n“Dạ chào bác, cháu họ Điền, cháu muốn đặt bàn. Tối thứ Bảy, ba người, khoảng bảy giờ ạ.”\n“Bảy giờ thì bên này chạy không kịp thở. Bảy rưỡi nhé?”\n“Dạ, bảy rưỡi được ạ.”\n“Cháu họ gì ấy nhỉ?”\n“Điền ạ. Có cần cháu nói rõ là Điền nào không bác?”\n“Nói đi cháu, cái điện thoại này còn già hơn cả bác.”\nĐến đây thì tờ giấy vẫn còn dùng được. Quá nữa là đồng không mông quạnh: một tràng dài ập tới, rồi im lặng, rõ ràng đang đợi cô trả lời. Tiểu An nhắm mắt lại: “Xin lỗi bác, cháu nghe không hiểu ạ. Bác nói lại giúp cháu nhé, cứ coi như hai bác cháu mình chẳng ai vội.”\nĐầu dây bên kia bật cười, giọng ấm, hơi khàn. “Thì có vội gì đâu cháu. Bác hỏi là nhà cháu có chuyện vui phải không?”\nThế là Tiểu An đặt tờ giấy xuống, kể hết từ đầu đến cuối, không sót cả bát canh.",
+      "Thứ Bảy, bên cửa sổ có một ngọn nến, hoa lưu ly thì cắm trong cái lọ vốn để muối dưa. Món dọn lên đầu tiên là món chẳng ai gọi: canh. Đầy ắp cả một thố canh. Ông nhìn bát canh, rồi nhìn bà, và trong thoáng chốc, ngồi bên bàn là hai người còn trẻ măng.\n“Sao họ lại biết được nhỉ?” bà khẽ hỏi.\nDưới gầm bàn, Tiểu An gập đôi một mẩu giấy màu vàng, rồi lại gập đôi, cho đến khi nó bé tí, gần như chẳng còn gì."
      ]
     },
     "phrases": [
@@ -1418,7 +1418,7 @@ LS.STORIES.push(...[
      ],
      [
       "请问 几 位 ？",
-      "Cho hỏi mấy người ạ?"
+      "Mình đi mấy người ạ?"
      ],
      [
       "七 点 半 可以 吗 ？",
@@ -1426,19 +1426,19 @@ LS.STORIES.push(...[
      ],
      [
       "您 贵姓 ？",
-      "Anh/chị họ gì ạ?"
+      "Cho tôi xin họ của anh/chị ạ?"
      ],
      [
       "我 姓 田 ， 田野 的 田 。",
-      "Tôi họ Điền, Điền trong “điền dã”."
+      "Tôi họ Điền, Điền trong từ “điền dã”."
      ],
      [
       "您 能 再 说 一 遍 吗 ？",
-      "Anh/chị nói lại lần nữa được không?"
+      "Anh/chị nói lại giúp tôi được không?"
      ],
      [
       "能 说 慢 一点 吗 ？",
-      "Nói chậm một chút được không?"
+      "Anh/chị nói chậm lại một chút được không?"
      ]
     ],
     "questions": {
@@ -1467,7 +1467,7 @@ LS.STORIES.push(...[
      "B": [
       {
        "q": "对方说得太快，你怎么说？",
-       "vi": "Người ta nói nhanh quá, bạn nói thế nào?",
+       "vi": "Người ta nói nhanh quá, bạn nhờ thế nào?",
        "options": [
         "我很忙。",
         "不好意思，能说慢一点吗？",
@@ -1489,7 +1489,7 @@ LS.STORIES.push(...[
      "C": [
       {
        "q": "小安打完电话，发现了什么？",
-       "vi": "Gọi xong, Tiểu An nhận ra điều gì?",
+       "vi": "Gọi điện xong, Tiểu An nhận ra điều gì?",
        "options": [
         "还是发微信好",
         "事情没有想的那么可怕，听不懂可以再问",
@@ -1569,71 +1569,71 @@ LS.STORIES.push(...[
     },
     "vi": {
      "A1": [
-      "Tiểu Nguyệt muốn học cái gì đó mới. Cô đi học làm bát.\n“Em chào thầy! Em muốn học làm bát. Em chưa học bao giờ ạ.”\n“Không sao! Thầy họ Trần. Lớp mình học sáu giờ tối thứ Ba hằng tuần.”",
-      "Tiểu Nguyệt làm được một cái bát, nhưng cái bát bị nghiêng.\n“Thầy ơi, thầy dạy em một lần nữa được không ạ?”\n“Được chứ. Cứ từ từ. Đúng rồi, tốt lắm!”\nBát vẫn nghiêng. Tiểu Nguyệt không thích nó, cô không muốn lấy cái bát này.",
-      "Thứ Ba tuần sau, thầy Trần đang uống trà. Thầy dùng cái bát của Tiểu Nguyệt!\n“Cái bát này tốt lắm, thầy rất thích.” Thầy nói.\nTiểu Nguyệt cười. Hôm nay, cô lại làm thêm một cái nữa."
+      "Tiểu Nguyệt muốn học một thứ gì đó mới. Thế là cô đi học làm bát.\n“Em chào thầy ạ! Em muốn học làm bát. Em chưa học bao giờ ạ.”\n“Không sao! Thầy họ Trần. Lớp mình học vào sáu giờ tối thứ Ba hằng tuần nhé.”",
+      "Tiểu Nguyệt nặn được một cái bát, nhưng nó lại bị nghiêng.\n“Thầy ơi, thầy chỉ lại cho em một lần nữa được không ạ?”\n“Được chứ. Cứ từ từ thôi. Đúng rồi, tốt lắm!”\nCái bát vẫn nghiêng. Tiểu Nguyệt không thích nó, cũng chẳng muốn mang về.",
+      "Thứ Ba tuần sau, thầy Trần đang ngồi uống trà. Thầy uống bằng chính cái bát của Tiểu Nguyệt!\n“Cái bát này được lắm, thầy thích lắm.” Thầy nói.\nTiểu Nguyệt mỉm cười. Hôm nay, cô lại nặn thêm một cái nữa."
      ],
      "A2": [
-      "Tan làm về, Tiểu Nguyệt lúc nào cũng xem điện thoại, cô thấy chán lắm. Một hôm, cô thấy trên cửa một tiệm nọ viết: “Lớp làm gốm, chào đón bạn!”\n“Chào thầy, em muốn đăng ký. Còn chỗ không ạ?”\n“Còn một chỗ. Em học bao giờ chưa?”\n“Chưa ạ, đây là lần đầu tiên của em.”\n“Tốt quá! Thầy họ Trần, lớp học sáu giờ tối thứ Ba hằng tuần.”",
-      "Đất vừa mát vừa mềm. Thầy Trần làm trông thật dễ, còn cái bát của Tiểu Nguyệt thì càng làm càng nghiêng.\n“Em làm sai chỗ nào ạ? Thầy dạy lại em lần nữa được không?”\n“Em mạnh tay quá, nhẹ một chút. Đúng, chính là như thế!”\nHết giờ, bát vẫn nghiêng. Tiểu Nguyệt xấu hổ, đặt nó cạnh thùng rác.",
-      "Một tuần sau, thầy Trần đang uống trà bằng một cái bát nghiêng nghiêng. Tiểu Nguyệt nhìn là nhận ra ngay.\n“Thầy ơi, cái này em làm hỏng mà!”\n“Ai bảo thế? Em xem, ngón tay thầy đặt vào đây là vừa khéo.”\nTiểu Nguyệt vui đến đỏ cả mặt: “Vậy hôm nay em làm thêm một cái nữa!”"
+      "Tan làm về, tối nào Tiểu Nguyệt cũng chỉ lướt điện thoại, cô thấy chán lắm. Một hôm, cô thấy trên cửa một cửa tiệm có dòng chữ: “Lớp làm gốm, mời bạn vào!”\n“Em chào thầy, em muốn đăng ký học. Lớp còn chỗ không ạ?”\n“Còn đúng một chỗ. Em học làm gốm bao giờ chưa?”\n“Dạ chưa, đây là lần đầu tiên ạ.”\n“Thế thì hay quá! Thầy họ Trần, lớp mình học sáu giờ tối thứ Ba hằng tuần.”",
+      "Đất sét vừa mát vừa mềm. Thầy Trần làm trông dễ ợt, còn cái bát của Tiểu Nguyệt thì càng nặn càng nghiêng.\n“Em làm sai chỗ nào ạ? Thầy chỉ lại cho em lần nữa được không?”\n“Em mạnh tay quá, nhẹ thôi. Đúng rồi, chính là thế!”\nHết giờ, cái bát vẫn nghiêng. Tiểu Nguyệt ngượng quá, bỏ nó lại cạnh thùng rác.",
+      "Một tuần sau, thầy Trần ngồi uống trà bằng một cái bát nghiêng nghiêng. Tiểu Nguyệt nhìn là nhận ra ngay.\n“Thầy ơi, cái này em làm hỏng mà!”\n“Ai bảo thế? Em xem này, ngón tay thầy đặt vào đây vừa khít.”\nTiểu Nguyệt vui đỏ cả mặt: “Thế thì hôm nay em làm thêm một cái nữa!”"
      ],
      "B1": [
-      "Mỗi ngày Tiểu Nguyệt ngồi trước máy tính tám tiếng, thế mà đến tối lại chẳng nói được rốt cuộc mình đã làm những gì. Một hôm, trong con hẻm cũ, cô thấy một gian nhà nhỏ, ánh đèn ấm áp hắt ra từ cửa sổ.\n“Chào thầy, em khá hứng thú với lớp gốm, còn đăng ký được không ạ?”\n“Vừa hay còn đúng một chỗ.” Thầy Trần nói, hai tay thầy toàn là đất. “Em có căn bản chưa?”\n“Em chẳng có chút căn bản nào ạ.”\n“Thế thì tuyệt, khỏi phải sửa thói quen xấu. Sáu giờ tối thứ Ba hằng tuần, tạp dề thầy cho mượn.”",
-      "Trong tay thầy Trần, đất cứ như tự biết vươn cao; còn trong tay Tiểu Nguyệt, nó chỉ biết lắc qua lắc lại.\n“Em làm chưa đúng ở đâu ạ?”\n“Em vội quá. Thử xem, bớt dùng sức đi.”\n“Thầy làm mẫu lại lần nữa được không ạ?”\nThầy làm mẫu ba lần. Cuối cùng, Tiểu Nguyệt cũng nặn ra được một cái bát, nghiêng về một bên như đang chăm chú nghe ai nói chuyện. Cô thấy hơi xấu hổ, lúc về lặng lẽ để nó lại cạnh thùng rác.",
-      "Thứ Ba tuần sau, trước mặt thầy Trần có một chiếc bát màu xanh bốc hơi nghi ngút. Chiếc bát ấy nghiêng về một bên.\n“Đây chẳng phải cái của em sao? Nó bị nghiêng mà thầy!”\n“Thì đúng rồi,” thầy Trần nói, “bát không nghiêng thì siêu thị thiếu gì. Còn cái này, lại vừa vặn có một chỗ đặt ngón cái của thầy.”\nTừ đó, tuần nào thầy cũng dùng nó uống trà. Đến mùa xuân, Tiểu Nguyệt đã làm rất nhiều bát, cái sau thẳng hơn cái trước. Nhưng một chiếc bát nghiêng đẹp đến thế thì cô không bao giờ làm lại được nữa."
+      "Mỗi ngày Tiểu Nguyệt ngồi trước máy tính tám tiếng, thế mà tối đến lại chẳng nói được rốt cuộc mình đã làm gì. Một hôm, đi trong con hẻm cũ, cô thấy một gian nhà nhỏ, ánh đèn ấm áp hắt ra từ cửa sổ.\n“Em chào thầy, em thấy lớp gốm hay quá, giờ còn đăng ký được không ạ?”\n“Vừa hay còn đúng một chỗ.” Thầy Trần nói, hai tay dính đầy đất. “Em học qua bao giờ chưa?”\n“Dạ, em chưa biết chút gì luôn ạ.”\n“Thế lại hay, khỏi mất công sửa tật xấu. Sáu giờ tối thứ Ba hằng tuần, tạp dề thầy cho mượn.”",
+      "Trong tay thầy Trần, đất cứ như tự biết vươn lên; vào tay Tiểu Nguyệt thì nó chỉ biết lắc qua lắc lại.\n“Em làm sai chỗ nào ạ?”\n“Em vội quá. Em thử nhẹ tay lại xem.”\n“Thầy làm mẫu lại cho em lần nữa được không ạ?”\nThầy làm mẫu đến ba lần. Cuối cùng, Tiểu Nguyệt cũng nặn ra được một cái bát, nó nghiêng hẳn về một bên như đang chăm chú nghe ai nói chuyện. Cô ngượng quá, lúc về lẳng lặng bỏ nó lại cạnh thùng rác.",
+      "Thứ Ba tuần sau, trước mặt thầy Trần là một chiếc bát màu xanh bốc khói nghi ngút. Chiếc bát ấy nghiêng về một bên.\n“Đây chẳng phải bát của em sao? Nó bị nghiêng mà thầy!”\n“Thì đúng rồi,” thầy Trần nói, “bát không nghiêng thì siêu thị thiếu gì. Còn cái này lại có chỗ đặt vừa khít ngón cái của thầy.”\nTừ đó, tuần nào thầy cũng uống trà bằng cái bát ấy. Đến mùa xuân, Tiểu Nguyệt đã làm được rất nhiều bát, cái sau thẳng hơn cái trước. Nhưng một cái bát nghiêng đẹp đến thế thì cô chẳng bao giờ làm lại được nữa."
      ],
      "B2": [
-      "Mỗi lần có người hỏi lúc rảnh Tiểu Nguyệt có sở thích gì, cô đều đáp: “Chẳng có gì đặc biệt.” Tiếc là nói thật. Cho đến một hôm, trong con hẻm cũ, qua lớp kính mờ hơi nước, cô thấy cả một phòng toàn những người tay thì lấm lem mà mặt thì tươi cười.\n“Ở đây ai cũng tham gia được ạ?” cô hỏi ông cụ đứng ở cửa.\n“Chỉ có một điều kiện, phải động tay vào, đứng nhìn không thì không được. Trước đây em tiếp xúc với gốm bao giờ chưa?”\n“Hồi mẫu giáo em có nặn một cái gạt tàn ạ.”\n“Vậy coi như có kinh nghiệm rồi.” Thầy Trần nói. “Sáu giờ tối thứ Ba, buổi đầu miễn phí.”",
-      "Đất cũng có tính khí của nó. Thành bát bên này vừa dựng lên thì bên kia lại sụp xuống.\n“Em nghĩ chắc em không có năng khiếu mấy thứ này.”\n“Mới bốn mươi phút mà đã biết mình không có năng khiếu rồi à? Nào, thả lỏng tay ra. Không phải em nắm giữ nó, mà là quay cùng nó.”\n“Như thế này ạ?”\n“Đấy, khá hơn nhiều rồi còn gì!”\nKhá hơn nhiều không có nghĩa là thẳng. Người khác hãnh diện bày tác phẩm lên kệ, còn Tiểu Nguyệt nhân lúc không ai để ý, đẩy cái bát của mình về phía thùng rác.",
-      "“Uống trà không?” Lại đến thứ Ba, thầy Trần nâng một chiếc bát màu xanh lên, chiếc bát đang nghiêng về phía thầy. Tiểu Nguyệt há hốc miệng.\n“Thầy đem nung nó ạ? Em định vứt đi mà!”\n“Thầy nhìn ra rồi. Nào, em sờ thử xem.”\nỞ chỗ bị sụp có một cái hõm nho nhỏ, ngón cái của cô đặt vào, không to không nhỏ, như thể đo mà làm. Mà dĩ nhiên rồi, chính cô ấn ra nó chứ ai.\nVề sau, Tiểu Nguyệt vẫn ở lại lớp. Mỗi khi có người mới đến bảo mình không có năng khiếu, thầy Trần lại rót cho người ấy một bát trà trước đã, và lần nào cũng dùng đúng chiếc bát kia."
+      "Mỗi lần có ai hỏi lúc rảnh thích làm gì, Tiểu Nguyệt đều đáp: “Chẳng có gì đặc biệt.” Buồn cái là cô nói thật. Cho đến một hôm, trong con hẻm cũ, qua lớp kính mờ hơi nước, cô thấy một phòng đầy những người tay thì lấm lem mà mặt thì hớn hở.\n“Ở đây ai vào học cũng được ạ?” cô hỏi ông thầy đứng ở cửa.\n“Chỉ có một điều kiện: phải bắt tay vào làm, đứng xem thôi thì không được. Em nặn gốm bao giờ chưa?”\n“Hồi mẫu giáo em có nặn một cái gạt tàn ạ.”\n“Thế coi như có kinh nghiệm rồi.” Thầy Trần nói. “Sáu giờ tối thứ Ba, buổi đầu miễn phí.”",
+      "Đất cũng biết giở chứng. Thành bát bên này vừa dựng lên thì bên kia đã sụp xuống.\n“Chắc em không có khiếu mấy thứ này rồi ạ.”\n“Mới bốn mươi phút mà đã biết mình không có khiếu rồi à? Nào, thả lỏng tay ra. Đừng ghì lấy nó, cứ xoay theo nó thôi.”\n“Thế này ạ?”\n“Đấy, khá hơn bao nhiêu rồi còn gì!”\nKhá hơn không có nghĩa là thẳng. Trong lúc mọi người hãnh diện bày tác phẩm lên kệ, Tiểu Nguyệt nhân lúc không ai để ý, đẩy cái bát của mình về phía thùng rác.",
+      "“Uống trà không em?” Thứ Ba tuần sau, thầy Trần nâng một chiếc bát màu xanh lên, chiếc bát đang nghiêng về phía thầy. Tiểu Nguyệt há hốc miệng.\n“Thầy đem nung nó luôn ạ? Em định vứt đi mà!”\n“Thầy biết thừa. Nào, em sờ thử xem.”\nỞ chỗ bị sụp có một cái hõm nho nhỏ, ngón cái của cô đặt vào vừa khít, cứ như đo ni đóng giày. Mà dĩ nhiên rồi, chính tay cô ấn ra nó chứ ai.\nTừ đó, Tiểu Nguyệt ở lại lớp luôn. Còn mỗi khi có người mới bảo mình không có khiếu, thầy Trần lại rót cho người ấy một bát trà, lần nào cũng bằng đúng chiếc bát kia."
      ],
      "C1": [
-      "Những việc Tiểu Nguyệt giỏi đều là những việc có thể hoàn tác. Suốt ngày cô làm bạn với bảng biểu, con số nào sai thì bấm một phím là xong. Có lẽ chính vì thế mà xưởng gốm trong con hẻm cũ mới cuốn hút cô: ở đó, dường như chẳng ai hoàn tác điều gì.\n“Em muốn đăng ký, nhưng phải nói trước là em bắt đầu từ con số không ạ.”\n“Ai mới đến cũng từ con số không cả.” Thầy Trần nói. “Sáu giờ tối thứ Ba. Đừng mặc bộ nào mà em tiếc.”",
-      "Một tiếng sau, đâu đâu cũng là đất, chỉ trừ chỗ nó phải ở.\n“Sao nó cứ đổ về một bên vậy thầy?”\n“Vì em đấy.” Thầy ôn tồn bảo. “Nó lắc một cái là em cuống, cuống lên thì em chộp lấy nó. Em cứ thử để cho nó lắc một lần xem.”\n“Nhỡ nó sụp thì sao ạ?”\n“Sụp thì lại là một cục đất thôi. Tệ nhất cũng chỉ đến thế.”\nCái bát không sụp, nhưng nghiêng, nghiêng một cách đường hoàng, ai cũng thấy. Tiểu Nguyệt cảm ơn, rửa tay, rồi cố tình “để quên” cái thứ ấy bên cạnh thùng rác.",
-      "Một tuần sau, cô không dám tin vào mắt mình. Thầy Trần ngồi trên chiếc ghế con, đang uống trà bằng chính cái thứ ấy, giờ nó xanh óng lên, như một mẩu nhỏ cắt ra từ bầu trời chập tối.\n“Cái này làm hỏng rồi mà thầy.” Tiểu Nguyệt nói.\n“Em nhìn đâu mà biết?”\n“Nó nghiêng!”\n“Nghiêng là nói về hình dáng của nó. Hỏng là ý kiến của em.” Thầy xoay chiếc bát, ngón cái trượt đúng vào cái hõm nhỏ. “Trong tủ thầy có bốn mươi cái thẳng, em đoán xem, ngày thường thầy dùng cái nào?”\nBây giờ, làm một chiếc bát ngay ngắn đối với Tiểu Nguyệt đã chẳng mấy tốn sức. Thế nhưng ở nhà, cô vẫn uống nước bằng một chiếc nghiêng về một bên. Còn ở chỗ làm, khi có gì đó sai sót, thỉnh thoảng cô cũng dừng lại một chút, rồi mới quyết định có bấm phím kia hay không."
+      "Việc gì bấm “hoàn tác” được thì Tiểu Nguyệt đều làm giỏi. Suốt ngày cô làm bạn với bảng tính, số nào sai thì bấm một phím là xong. Có lẽ vì thế mà xưởng gốm trong con hẻm cũ mới cuốn hút cô: ở đó, dường như chẳng ai hoàn tác điều gì.\n“Em muốn đăng ký, nhưng em phải nói trước là em chưa biết gì hết ạ.”\n“Ai mới đến mà chẳng thế.” Thầy Trần nói. “Sáu giờ tối thứ Ba. Đừng mặc bộ nào em tiếc nhé.”",
+      "Một tiếng sau, đâu đâu cũng thấy đất, chỉ trừ chỗ nó cần ở.\n“Sao nó cứ đổ về một bên thế hả thầy?”\n“Tại em đấy.” Thầy ôn tồn bảo. “Nó lắc một cái là em cuống, mà cuống lên thì em chộp lấy nó. Em cứ thử để yên cho nó lắc một lần xem sao.”\n“Nhỡ nó sụp thì sao ạ?”\n“Sụp thì nó lại là một cục đất thôi. Tệ nhất cũng chỉ đến thế.”\nCái bát không sụp, nhưng nghiêng, nghiêng rành rành, ai nhìn cũng thấy. Tiểu Nguyệt cảm ơn thầy, rửa tay, rồi cố tình “để quên” nó cạnh thùng rác.",
+      "Một tuần sau, cô không tin nổi vào mắt mình. Thầy Trần ngồi trên chiếc ghế con, đang uống trà bằng chính cái bát ấy. Giờ nó xanh óng lên, như một mẩu trời chập tối ai vừa cắt xuống.\n“Cái này em làm hỏng rồi mà thầy.” Tiểu Nguyệt nói.\n“Sao em biết là hỏng?”\n“Nó nghiêng thế kia mà!”\n“Nghiêng là hình dáng của nó. Còn hỏng là do em nghĩ thế.” Thầy xoay chiếc bát, ngón cái trượt đúng vào cái hõm nhỏ. “Trong tủ thầy có bốn mươi cái thẳng, em đoán xem hằng ngày thầy dùng cái nào?”\nGiờ thì làm một cái bát ngay ngắn với Tiểu Nguyệt chẳng còn khó nữa. Vậy mà ở nhà, cô vẫn uống nước bằng một cái nghiêng về một bên. Còn ở chỗ làm, mỗi khi có gì đó sai, thỉnh thoảng cô cũng dừng lại một chút, rồi mới quyết định có bấm cái phím kia hay không."
      ],
      "C2": [
-      "Đó là một ngày thứ Ba tháng Mười một, kiểu ngày mới đến trưa đã chẳng buồn gượng dậy. Tiểu Nguyệt chỉ định tránh mấy vũng nước, tránh qua tránh lại thế nào mà lạc vào một con hẻm cũ, trông thấy một ô cửa sổ mờ hơi nước, bên trong có năm sáu người lớn, đang nghịch đất với cái vẻ nghiêm túc chỉ trẻ con mới có.\n“Một là vào, hai là ra,” một ông cụ nói, “cửa thì phải đóng, đất nó sợ lạnh.”\n“Cái này em chưa đụng vào bao giờ ạ.”\n“Khéo thật, đất cũng chưa đụng vào em bao giờ.”\nÔng cụ họ Trần, một buổi học tám mươi tệ, tạp dề thì đi mượn, nhìn là biết nó cũng từng có một thời tươm tất.",
-      "Ai cho rằng đất sét mềm yếu dễ bắt nạt thì chắc chắn chưa từng đặt nó lên bàn xoay. Mỗi lần Tiểu Nguyệt do dự, nó đều coi như một sự xúc phạm. Tay nặng thì nó né, tay nhẹ thì nó muốn sao làm vậy.\n“Thầy dạy em thêm một lần cuối cùng được không ạ?”\n“Thêm lần áp chót cũng được.” Thầy Trần đặt tay mình bên cạnh tay cô, chứ không đặt lên trên. “Em xem, nó đang bảo em nó muốn đi đâu đấy. Người ta đâu cần cái gì cũng phải cãi với nó.”\nCái thứ cuối cùng đứng trước mặt cô, một lòng một dạ muốn ngả về bên trái. Nói cho rộng lượng thì đó là một cái bát. Tiểu Nguyệt thì không định rộng lượng. Mọi người về hết, cái thứ ấy ở lại bên thùng rác, còn cô cũng hạ quyết tâm, từ nay gặp vũng nước thì cứ ngoan ngoãn đi vòng.",
-      "Cô quay lại, ấy là tại trời mưa. Ít ra thì cô nói vậy. Thầy Trần ngồi cạnh lò nung, đang uống trà, trong tay bưng một vật xanh xanh, một lòng muốn ngả về bên trái.\n“Ngồi đi,” thầy nói, “cầm hộ thầy một lát.” Chiếc bát còn ấm. Tiểu Nguyệt chẳng làm gì cả, thế mà ngón cái tự trượt vào một chỗ lõm nông nông, chỗ lõm ấy dường như đã đợi nó từ lâu lắm.\n“Chỗ này là em làm sai ạ.” Cô nói khẽ.\n“Chỗ này là một ngón tay.” Thầy Trần bảo. “Chỗ đẹp nhất của một món đồ, thường lại chính là chỗ người làm ra nó lơ đãng.”\nNgoài cửa sổ, ngày thứ Ba đã rũ hẳn xuống. Trong nhà, bàn xoay vẫn quay, Tiểu Nguyệt hai tay đầy đất, và lần này, cô chẳng cãi gì nữa."
+      "Đó là một ngày thứ Ba tháng Mười một, kiểu ngày mới đến trưa đã chẳng buồn sáng nữa. Tiểu Nguyệt chỉ định tránh mấy vũng nước, tránh tới tránh lui thế nào lại lạc vào một con hẻm cũ, rồi bắt gặp một ô cửa sổ mờ hơi nước. Bên trong, năm sáu người lớn đang nghịch đất, nghiêm túc như chỉ trẻ con mới nghiêm túc được.\n“Vào thì vào, không thì thôi,” một ông cụ nói, “nhớ khép cửa lại, đất nó sợ lạnh.”\n“Em chưa đụng vào cái này bao giờ ạ.”\n“Khéo thế, đất cũng đã đụng vào em bao giờ đâu.”\nÔng cụ họ Trần, một buổi học tám mươi tệ, tạp dề thì đi mượn, nhìn là biết nó cũng từng có thời tươm tất.",
+      "Ai bảo đất sét mềm thì dễ bắt nạt, hẳn chưa từng đặt nó lên bàn xoay. Hễ Tiểu Nguyệt do dự là nó tự ái ngay. Mạnh tay thì nó né, nhẹ tay thì nó muốn sao làm vậy.\n“Thầy chỉ em nốt lần cuối được không ạ?”\n“Lần gần cuối cũng được.” Thầy Trần đặt tay mình bên cạnh tay cô, chứ không đặt lên trên. “Em xem, nó đang bảo em nó muốn đi đâu đấy. Đâu phải cái gì mình cũng phải cãi với nó.”\nCuối cùng, thứ đứng trước mặt cô cứ một mực đòi ngả sang trái. Nói cho rộng lượng thì đó là một cái bát. Mà Tiểu Nguyệt thì chẳng định rộng lượng. Mọi người về hết, nó bị bỏ lại bên thùng rác, còn cô thì hạ quyết tâm: từ nay gặp vũng nước cứ ngoan ngoãn mà đi vòng.",
+      "Cô quay lại là tại trời mưa. Ít ra thì cô nói vậy. Thầy Trần ngồi cạnh lò nung uống trà, trong tay là một vật xanh xanh, vẫn một mực đòi ngả sang trái.\n“Ngồi đi em,” thầy nói, “cầm hộ thầy một lát.” Chiếc bát còn ấm. Tiểu Nguyệt chẳng làm gì, thế mà ngón cái tự trượt vào một chỗ lõm nông nông, cứ như nó đã đợi cô từ lâu lắm.\n“Chỗ này là em làm sai ạ.” Cô nói khẽ.\n“Chỗ này là một ngón tay.” Thầy Trần bảo. “Chỗ đẹp nhất của một món đồ, nhiều khi lại là chỗ người làm ra nó lơ đãng.”\nNgoài cửa sổ, ngày thứ Ba đã tối hẳn. Trong nhà, bàn xoay vẫn quay, hai tay Tiểu Nguyệt đầy đất, và lần này, cô chẳng cãi gì nữa."
      ]
     },
     "phrases": [
      [
       "我 想 报名 。",
-      "Tôi muốn đăng ký."
+      "Tôi muốn đăng ký học."
      ],
      [
       "还有 位子 吗 ？",
-      "Còn chỗ không?"
+      "Lớp còn chỗ không ạ?"
      ],
      [
       "我 是 第一次 ， 没 学 过 。",
-      "Đây là lần đầu của tôi, tôi chưa học bao giờ."
+      "Đây là lần đầu, tôi chưa học bao giờ."
      ],
      [
       "您 能 再 教 我 一 遍 吗 ？",
-      "Thầy/cô dạy lại tôi lần nữa được không?"
+      "Thầy/cô chỉ lại cho em lần nữa được không ạ?"
      ],
      [
       "我 哪里 做 错 了 ？",
-      "Tôi làm sai chỗ nào?"
+      "Em làm sai chỗ nào ạ?"
      ],
      [
       "慢慢 来 。",
-      "Cứ từ từ."
+      "Cứ từ từ thôi."
      ],
      [
       "对 ， 就是 这样 ！",
-      "Đúng, chính là như thế!"
+      "Đúng rồi, chính là thế!"
      ]
     ],
     "questions": {
      "A": [
       {
        "q": "小月学做什么？",
-       "vi": "Tiểu Nguyệt học làm gì?",
+       "vi": "Tiểu Nguyệt đi học làm gì?",
        "options": [
         "蛋糕",
         "碗",
@@ -1643,7 +1643,7 @@ LS.STORIES.push(...[
       },
       {
        "q": "什么时候上课？",
-       "vi": "Khi nào học?",
+       "vi": "Lớp học vào lúc nào?",
        "options": [
         "星期二晚上六点",
         "星期六晚上六点",
@@ -1655,7 +1655,7 @@ LS.STORIES.push(...[
      "B": [
       {
        "q": "你没学会，可以怎么说？",
-       "vi": "Chưa làm được, bạn có thể nói gì?",
+       "vi": "Làm mãi chưa được, bạn có thể nói gì với thầy?",
        "options": [
         "您能再教我一遍吗？",
         "多喝热水。",
@@ -1677,7 +1677,7 @@ LS.STORIES.push(...[
      "C": [
       {
        "q": "陈老师为什么用这只碗喝茶？",
-       "vi": "Vì sao thầy Trần dùng chiếc bát này uống trà?",
+       "vi": "Vì sao thầy Trần lại uống trà bằng chiếc bát này?",
        "options": [
         "他没有别的碗",
         "在他看来，“做坏”的地方正是它最好的地方",
@@ -1757,44 +1757,44 @@ LS.STORIES.push(...[
     },
     "vi": {
      "A1": [
-      "Ông Châu thích hát, nhưng ông chỉ hát lúc tắm.\nCô hàng xóm Tiểu Mẫn nghe được. “Bác hát hay thật đấy! Chủ nhật bác đến hát cùng tụi cháu nhé!”\n“Tôi á? Không được, không được đâu.”\n“Bác làm được mà! Đến nhé bác!”",
-      "Chủ nhật, ở đó có tám người.\n“Bác thích bài hát gì ạ?” Tiểu Mẫn hỏi.\n“Tôi thích nhạc xưa.”\n“Bác có hay hát không?”\n“Sáng nào tôi cũng hát.” Mọi người cùng cười.",
-      "Ông Châu bắt đầu hát, giọng nho nhỏ. Rồi giọng ông to dần, hay ơi là hay!\n“Tuyệt quá!” Tiểu Mẫn nói. “Tuần sau bác lại đến chứ ạ?”\n“Đến chứ!” ông Châu nói. “Nhất định tôi sẽ đến!”"
+      "Ông Châu mê hát lắm, nhưng chỉ dám hát lúc tắm.\nCô hàng xóm Tiểu Mẫn nghe thấy. “Bác hát hay thật đấy! Chủ nhật bác đến hát với tụi cháu nhé!”\n“Tôi á? Thôi, thôi, không được đâu.”\n“Bác làm được mà! Bác đến nhé!”",
+      "Chủ nhật, có tám người đang đợi ở đó.\n“Bác thích nghe nhạc gì ạ?” Tiểu Mẫn hỏi.\n“Tôi thích nhạc xưa.”\n“Bác có hay hát không?”\n“Sáng nào tôi chẳng hát.” Mọi người cùng cười.",
+      "Ông Châu bắt đầu hát, giọng nho nhỏ. Rồi giọng ông to dần lên, nghe hay ơi là hay!\n“Tuyệt quá!” Tiểu Mẫn nói. “Tuần sau bác lại đến nữa nhé?”\n“Đến chứ!” ông Châu nói. “Nhất định tôi sẽ đến!”"
      ],
      "A2": [
-      "Năm ngoái ông Châu nghỉ hưu, ngày nào cũng yên ắng. Chỉ có buổi sáng lúc tắm là ông hát thật to. Một hôm, trong thang máy ông gặp Tiểu Mẫn ở tầng hai.\n“Bác Châu ơi, giọng bác hay thật đấy!”\nÔng Châu đỏ mặt: “Cháu nghe thấy à?”\n“Tám giờ sáng nào cũng nghe ạ! Tụi cháu có một dàn hợp xướng nhỏ, đang thiếu đúng một giọng nam trầm. Bác có hứng tham gia không ạ?”\n“Nhưng tôi có đọc được bản nhạc đâu.”\n“Không sao ạ, phần lớn tụi cháu cũng có đọc được đâu!”",
-      "Chủ nhật, rốt cuộc ông Châu vẫn đi. Tám người ngồi trong thư viện cũ uống trà.\n“Bình thường bác thích làm gì ạ?” một cậu sinh viên hỏi.\n“Đi dạo, nấu ăn. Còn cháu?”\n“Cháu thích nghe nhạc, cũng thích nhảy nữa, nhưng nhảy dở lắm ạ.”\n“Bác thấy, thích là đủ rồi.” Ông Châu nói.",
-      "Lúc đầu ông Châu hát nhỏ xíu, chẳng ai nghe thấy. Rồi ông quên cả sợ, giọng ông vừa trầm vừa ấm. Hát xong, mọi người đều im lặng.\n“Tôi hát không hay à?”\n“Không phải đâu ạ!” Tiểu Mẫn nói. “Tụi cháu chờ chính giọng này đấy. Bao lâu bác đến được một lần ạ?”\n“Mỗi tuần một lần,” ông Châu cười, “còn tám giờ sáng, tôi tập ở nhà.”"
+      "Ông Châu nghỉ hưu từ năm ngoái, ngày nào cũng lặng lẽ trôi qua. Chỉ có buổi sáng lúc tắm là ông hát thật to. Một hôm, ông gặp Tiểu Mẫn ở tầng hai trong thang máy.\n“Bác Châu ơi, giọng bác hay thật đấy!”\nÔng Châu đỏ mặt: “Cháu nghe thấy à?”\n“Tám giờ sáng nào cháu cũng nghe ạ! Tụi cháu có một dàn hợp xướng nhỏ, đang thiếu đúng một giọng nam trầm. Bác có muốn tham gia không ạ?”\n“Nhưng tôi có biết đọc bản nhạc đâu.”\n“Không sao ạ, tụi cháu cũng có mấy ai biết đọc đâu!”",
+      "Chủ nhật, rốt cuộc ông Châu cũng đi. Tám người đang ngồi uống trà trong thư viện cũ.\n“Lúc rảnh bác thích làm gì ạ?” một cậu sinh viên hỏi.\n“Tôi đi dạo, nấu ăn. Còn cháu?”\n“Cháu thích nghe nhạc, thích nhảy nữa, mà nhảy dở lắm ạ.”\n“Tôi thấy cứ thích là được rồi.” Ông Châu nói.",
+      "Lúc đầu ông Châu hát lí nhí, chẳng ai nghe thấy. Rồi ông quên cả sợ, giọng ông cất lên vừa trầm vừa ấm. Hát xong, cả phòng im phăng phắc.\n“Tôi hát dở lắm à?”\n“Đâu có ạ!” Tiểu Mẫn nói. “Tụi cháu chờ đúng giọng này đấy. Bao lâu bác đến được một lần ạ?”\n“Mỗi tuần một lần,” ông Châu cười, “còn tám giờ sáng thì tôi tập ở nhà.”"
      ],
      "B1": [
-      "Từ ngày nghỉ hưu, có những hôm ông Châu chỉ nói chuyện với cái radio. Nhưng hát thì sáng nào ông cũng hát: trong phòng tắm, vừa to vừa đầy cảm xúc. Ông không biết đường ống nước đã đưa tiếng hát của mình đi khắp tòa nhà, cho đến khi Tiểu Mẫn ở tầng hai nói với ông.\n“Bác Châu ơi, cháu phải khen bác mới được, giọng bác hay thật đấy!”\n“Ôi trời, mọi người nghe thấy hết à?”\n“Cả tòa nhà đều nghe thấy ạ. Tụi cháu có một dàn hợp xướng nhỏ, đang thiếu giọng nam trầm, bác có hứng đến thử không ạ?”\n“Tôi hát chơi thôi mà, đến bản nhạc còn chẳng biết đọc.”\n“Bác cứ đến một lần đi, không thích thì lúc nào về cũng được.”",
-      "Chủ nhật, ông Châu đứng trước cửa thư viện cũ mười phút rồi mới đẩy cửa. Chín cặp mắt nhìn ông thân thiện.\n“Bình thường bác có sở thích gì ạ?” một cậu sinh viên rót trà cho ông.\n“Ngày nào cũng đi dạo, nấu ăn thì cũng tạm được. Còn cháu?”\n“Cháu chơi guitar, nhưng chơi chẳng ra sao ạ.”\n“Bác thấy, chơi hay hay dở không quan trọng đến thế đâu.” Nói xong ông Châu mới nhận ra câu này cũng là nói với chính mình.",
-      "Bài đầu tiên, ông chỉ mấp máy môi, không ra tiếng. Bài thứ hai, ông khe khẽ ngân theo. Đến bài thứ ba, ông quên mất mình đang ở đâu, giọng ông nâng đỡ giọng của mọi người, như sàn nhà ấm áp giữa mùa đông.\nHát xong, căn phòng lặng phắc.\n“Nghe tệ lắm à?”\n“Không ạ,” Tiểu Mẫn nói, “là tụi cháu chưa bao giờ hay đến thế này.”\nTừ đó, ông Châu có một ngày Chủ nhật khác hẳn. Còn cứ tám giờ sáng, cả tòa nhà đều mở cửa phòng tắm ra."
+      "Từ ngày nghỉ hưu, có hôm ông Châu chỉ biết trò chuyện với cái radio. Nhưng sáng nào ông cũng hát: hát trong phòng tắm, thật to và thật say sưa. Ông đâu biết tiếng hát của mình theo đường ống nước vang khắp tòa nhà, cho đến khi Tiểu Mẫn ở tầng hai kể cho ông nghe.\n“Bác Châu ơi, cháu phải khen bác mới được, giọng bác hay thật đấy!”\n“Ôi chết, mọi người nghe thấy hết à?”\n“Cả tòa nhà nghe thấy luôn ạ. Tụi cháu có một dàn hợp xướng nhỏ, đang thiếu giọng nam trầm, bác đến hát thử không ạ?”\n“Tôi hát cho vui thôi mà, đến bản nhạc còn chẳng biết đọc.”\n“Bác cứ đến thử một lần, không thích thì về lúc nào cũng được ạ.”",
+      "Chủ nhật, ông Châu đứng trước cửa thư viện cũ đến mười phút rồi mới đẩy cửa vào. Chín cặp mắt thân thiện nhìn ông.\n“Lúc rảnh bác thích làm gì ạ?” một cậu sinh viên vừa rót trà cho ông vừa hỏi.\n“Ngày nào tôi cũng đi dạo, nấu ăn cũng tàm tạm. Còn cháu?”\n“Cháu chơi guitar, mà chơi chẳng ra sao ạ.”\n“Tôi thấy hay hay dở có quan trọng gì lắm đâu.” Nói xong ông Châu mới nhận ra, câu này cũng là nói với chính mình.",
+      "Bài đầu tiên, ông chỉ mấp máy môi. Bài thứ hai, ông khe khẽ hát theo. Đến bài thứ ba, ông quên bẵng mình đang ở đâu, giọng ông nâng đỡ giọng mọi người, ấm áp như sàn nhà được sưởi giữa mùa đông.\nHát xong, cả phòng im phăng phắc.\n“Tôi hát dở lắm à?”\n“Không đâu ạ,” Tiểu Mẫn nói, “tại tụi cháu chưa bao giờ hát hay được như thế này.”\nTừ đó, Chủ nhật của ông Châu khác hẳn. Còn cứ tám giờ sáng là cả tòa nhà lại mở cửa phòng tắm ra nghe."
      ],
      "B2": [
-      "Ông Châu lái xe buýt bốn mươi năm, ngày nào quanh mình cũng người qua kẻ lại. Nghỉ hưu rồi, căn nhà yên ắng đến mức ông phát hoảng, thế là mỗi sáng lúc tắm, ông lại cất hết giọng mà đọ sức với sự im lặng ấy. Ông vẫn tưởng đó là chuyện riêng của mình.\n“Hôm nay bác hát ‘Hoa nhài’ phải không ạ?” Tiểu Mẫn ở tầng hai hỏi trên cầu thang.\nÔng Châu chỉ muốn tìm cái lỗ nẻ mà chui xuống. “Xin lỗi, xin lỗi cháu, từ nay tôi sẽ nhỏ tiếng hơn.”\n“Đừng, bác ơi! Cháu đang định nhờ bác một việc đây: giọng nam trầm của tụi cháu chuyển nhà rồi, bác đến thế chỗ giúp được không ạ?”\n“Người như tôi không hợp với mấy cái hoạt động đoàn thể.”\n“Tụi cháu cũng có ra đoàn thể gì đâu, chỉ là chín người với một ấm trà thôi.”",
-      "Ông đi, bảo là vì hơi tò mò về cái ấm trà. Chỗ tập là thư viện cũ, giữa những giá sách thoang thoảng mùi giấy cũ và mùi gỗ.\n“Ngoài ca hát, bác còn thích gì nữa ạ?” một cậu sinh viên hỏi.\n“Chủ yếu là nấu ăn. Bóng đá cũng xem, nhưng chỉ xem vào ngày mưa. Còn cháu?”\n“Cháu mê đọc sách. Với lại, cháu không chịu nổi nhất là ăn cơm một mình.”\n“Khoản này,” ông Châu nói, “hai bác cháu mình giống hệt nhau.”",
-      "Không còn tiếng nước ào ào, ông thấy giọng mình cứ trần trụi thế nào ấy, ngượng ghê. Ông hát rón rén như đang bưng một giỏ trứng. Nhưng đến đúng câu mà sáng nào ông cũng hát hăng nhất, ông quên phắt mất chuyện rón rén.\nHát xong, giữa những giá sách im lặng hồi lâu.\n“Cháu nổi hết cả da gà.” Cậu sinh viên nói.\n“Bác cũng thế.” Ông Châu nói.\nChủ nhật tuần sau, ông mang đến một nồi thịt kho to, đủ cho mười người. Từ đó, dàn hợp xướng gồm mười người, một ấm trà, cộng thêm một cái nồi lớn. Còn mấy bài hát trong phòng tắm, ông Châu bảo, giờ chỉ tính là tổng duyệt thôi."
+      "Ông Châu lái xe buýt bốn mươi năm, lúc nào quanh mình cũng đông người lên kẻ xuống. Nghỉ hưu rồi, căn nhà yên ắng đến phát sợ, thế là sáng nào lúc tắm ông cũng cất hết giọng mà hát cho át đi sự im lặng ấy. Ông cứ tưởng chuyện đó chỉ mình ông biết.\n“Hôm nay bác hát bài ‘Hoa nhài’ phải không ạ?” Tiểu Mẫn ở tầng hai hỏi khi gặp ông ở cầu thang.\nÔng Châu chỉ muốn kiếm cái lỗ nẻ mà chui xuống. “Xin lỗi cháu, xin lỗi cháu, từ mai tôi hát nhỏ lại.”\n“Ấy đừng, bác ơi! Cháu đang định nhờ bác đây: giọng nam trầm của tụi cháu chuyển nhà mất rồi, bác vào thế chỗ giúp tụi cháu được không ạ?”\n“Người như tôi chẳng hợp với hội với nhóm đâu.”\n“Tụi cháu cũng có ra hội với nhóm gì đâu, chỉ là chín người với một ấm trà thôi.”",
+      "Thế là ông đi, bảo là vì tò mò cái ấm trà. Chỗ tập là thư viện cũ, giữa những giá sách thoang thoảng mùi giấy cũ và mùi gỗ.\n“Ngoài ca hát, bác còn thích gì nữa ạ?” một cậu sinh viên hỏi.\n“Chủ yếu là nấu ăn. Bóng đá cũng xem, nhưng chỉ xem hôm nào trời mưa. Còn cháu?”\n“Cháu mê đọc sách. Với lại, cháu ghét nhất là phải ăn cơm một mình.”\n“Khoản này thì,” ông Châu nói, “tôi với cháu giống hệt nhau.”",
+      "Không có tiếng nước ào ào, ông thấy giọng mình cứ trơ ra, ngượng chết đi được. Ông hát rón rén như đang bưng một giỏ trứng. Nhưng đến đúng câu mà sáng nào ông cũng hát hăng nhất thì ông quên béng cả rón rén.\nHát xong, giữa những giá sách im lặng hồi lâu.\n“Cháu nổi hết cả da gà.” Cậu sinh viên nói.\n“Tôi cũng thế.” Ông Châu đáp.\nChủ nhật tuần sau, ông mang đến một nồi thịt kho to, đủ cho mười người. Từ đó, dàn hợp xướng có mười người, một ấm trà, và thêm một cái nồi to. Còn mấy bài hát trong phòng tắm thì, ông Châu bảo, giờ chỉ tính là tổng duyệt thôi."
      ],
      "C1": [
-      "Có những người không phải bỗng chốc trở nên lặng lẽ, mà cứ từng chút một mất dần tiếng nói. Ông Châu là như vậy. Nghỉ hưu rồi, ban đầu không còn đồng nghiệp, tiếp đó không còn những bữa hẹn, cuối cùng đến lý do để mở miệng cũng chẳng còn. Thứ còn lại chỉ là phòng tắm. Tám giờ mỗi sáng, ông đứng đó mà hát, say sưa đến mức nếu ở chỗ khác thì có cho vàng ông cũng không dám.\nÔng chẳng hề hay biết, cả tòa nhà từ lâu đã lấy tiếng hát của ông làm đồng hồ báo thức.\n“Cháu nói thật, bác đừng để bụng nhé.” Một hôm, Tiểu Mẫn ở tầng hai bảo ông. “Giọng hay thế này mà ngày nào cũng trôi theo nước tắm thì phí quá. Năm giờ chiều Chủ nhật nào tụi cháu cũng tập, chỉ thiếu mỗi giọng nam trầm.”\n“E là cháu đánh giá tôi cao quá.”\n“Chuyện đó bác cứ để tụi cháu lo.”",
-      "Trong thư viện cũ có chín người, trẻ nhất mười chín, già nhất tám mươi, ai cũng làm ra vẻ không hề đang chờ ông.\n“Người mới nào đến, tụi cháu cũng hỏi cùng một câu.” Một cậu sinh viên nói. “Có việc gì mà bác làm hàng mấy tiếng cũng không thấy chán ạ?”\nCâu hỏi như vậy, bao nhiêu năm rồi chẳng ai hỏi ông. “Hầm một nồi thịt lửa nhỏ liu riu.” Ông Châu nghĩ một lát rồi đáp. “Với lại, ngồi trên xe buýt nhìn ra cửa sổ. Còn cháu?”\n“Khiêu vũ ạ. Tiếc là chẳng có tí năng khiếu nào.”\n“Nghe cháu nói chuyện, chắc bác cũng nghe được mấy tiếng.” Ông nói. May sao, ngay sau đó là bắt đầu hát.",
-      "Không có gạch men, cũng không có tiếng nước, ông vừa cất giọng đã nghe như người vào nhầm nhà. Nhưng đến đoạn thứ ba thì chuyện lạ xảy ra: giọng của những người khác đều tựa vào ông, ông gần như cảm nhận được sức nặng ấy; mà họ càng tựa chặt, giọng ông lại càng vững.\nKhi nốt cuối cùng tan đi giữa những giá sách, Tiểu Mẫn hắng giọng. “Ừm,” cô nói, “giờ thì đủ người rồi.”\nThấy mình thiếu một điều gì đó, và nhận ra bấy lâu nay người khác vẫn thiếu mình, là hai chuyện khác nhau. Tối hôm ấy, ông Châu không đi xe, ông cuốc bộ ba trạm đường về nhà, vừa đi vừa hát."
+      "Có những người không phải bỗng dưng mà lặng lẽ, họ cứ mất dần tiếng nói từng chút một. Ông Châu là như vậy. Nghỉ hưu rồi, ban đầu vắng đồng nghiệp, rồi vắng những bữa hẹn, cuối cùng đến cái cớ để mở miệng cũng chẳng còn. Chỉ còn lại phòng tắm. Tám giờ mỗi sáng, ông đứng đó mà hát, say sưa đến mức ở chỗ khác thì có cho vàng ông cũng chẳng dám.\nÔng đâu hay cả tòa nhà từ lâu đã lấy tiếng hát của ông làm đồng hồ báo thức.\n“Cháu nói thật, bác đừng giận nhé.” Một hôm, Tiểu Mẫn ở tầng hai bảo ông. “Giọng hay thế này mà ngày nào cũng trôi theo nước tắm thì phí quá. Năm giờ chiều Chủ nhật nào tụi cháu cũng tập, thiếu mỗi giọng nam trầm thôi.”\n“Tôi e là cháu đánh giá tôi cao quá rồi.”\n“Chuyện đó bác cứ để tụi cháu lo ạ.”",
+      "Trong thư viện cũ có chín người, trẻ nhất mười chín, già nhất tám mươi, ai cũng làm như chẳng phải đang chờ ông.\n“Ai mới đến tụi cháu cũng hỏi đúng một câu này.” Một cậu sinh viên nói. “Có việc gì mà bác làm mấy tiếng liền cũng không thấy chán không ạ?”\nĐã bao nhiêu năm rồi chẳng ai hỏi ông câu nào như thế. “Hầm một nồi thịt, để lửa liu riu.” Ông Châu nghĩ một lát rồi đáp. “Với lại, ngồi xe buýt nhìn ra cửa sổ. Còn cháu?”\n“Nhảy ạ. Tiếc là cháu chẳng có tí năng khiếu nào.”\n“Nghe cháu nói chuyện, chắc tôi cũng nghe được mấy tiếng liền.” Ông nói. May sao, ngay sau đó mọi người bắt đầu hát.",
+      "Không có gạch men, không có tiếng nước, giọng ông vừa cất lên đã nghe lạc lõng như người vào nhầm nhà. Nhưng đến đoạn thứ ba thì chuyện lạ xảy ra: giọng của mọi người đều tựa vào ông, ông gần như cảm nhận được sức nặng ấy; mà họ càng tựa chặt, giọng ông lại càng vững.\nKhi nốt cuối cùng tan đi giữa những giá sách, Tiểu Mẫn hắng giọng. “Vâng,” cô nói, “giờ thì đủ người rồi ạ.”\nBiết mình thiếu một điều gì đó là một chuyện; biết bấy lâu nay người khác cũng thiếu mình lại là chuyện khác. Tối hôm ấy, ông Châu không đi xe. Ông cuốc bộ ba trạm về nhà, vừa đi vừa hát."
      ],
      "C2": [
-      "Tám giờ sáng, cả tòa nhà là của ông Châu. Chỉ có điều chính ông không biết. Trong lúc ông, người đầy bọt xà phòng, mãn nguyện hát bài “Hoa nhài”, thì ở tầng bốn có những chiếc bàn chải dừng lại lưng chừng, có người khuấy cà phê nhẹ tay hơn, và ở tòa nhà phía sau, một đứa bé khóc từ lúc năm giờ đã ngủ thiếp đi. Rồi ông khóa vòi nước, và suốt phần còn lại của ngày, nếu bảo ông còn trò chuyện với ai, thì chỉ có cái tủ lạnh.\n“Chuyện này không liên quan đến cháu đâu nhé,” Tiểu Mẫn ở tầng hai nói, mà cô chỉ mở đầu như thế khi chuyện liên quan đến mình lắm lắm, “nhưng năm giờ chiều Chủ nhật, bác thường làm gì ạ?”\n“Đợi bản tin thời sự.”\n“Thiếu bác thì thời sự vẫn cứ phát. Chứ dàn hợp xướng của tụi cháu thì không xong, từ hôm giọng nam trầm chuyển đi Thanh Đảo là không xong rồi.”",
-      "Giờ ấy thư viện đã đóng cửa, nghĩa là bên trong có chín người đang ngồi, chia nhau một ấm trà.\n“Tụi cháu phải làm rõ bác là người thế nào đã.” Một cậu sinh viên nghiêm mặt nói. “Bác thích gì? Không thích gì?”\nÔng Châu xoay xoay chiếc mũ trong tay. “Thích trời mưa, nếu lúc ấy tôi đang ở trong nhà. Thích món thịt hầm. Thích những người biết nghe người khác nói hết câu. Còn không thích thì…” Ông nghĩ một lát. “Chủ nhật.” Ông nói, chính ông cũng giật mình. “Thứ tôi không thích nhất, là ngày Chủ nhật.”\nKhông ai cười. Có người kéo cho ông một chiếc ghế.",
-      "Ông vào trễ mất một nhịp, liền dừng ngay lại. “Trong phòng tắm thì hay hơn thế này nhiều.”\n“Hay là, tưới cho anh ít nước nhé?” cụ lớn tuổi nhất hỏi, đầy hy vọng.\nLần thứ hai, ông nhắm mắt lại. Và thế là cái giọng mà ông vẫn coi như tiếng động trong phòng tắm ấy, đi qua căn phòng, trầm trầm, không vội vã, như có người ban đêm đi một vòng quanh nhà, xem mọi người đã về đủ cả chưa. Tám giọng khác khoác lấy tay nó. Những cuốn sách trong gian phòng này chuyện gì mà chưa từng thấy, vậy mà lúc ấy cũng đứng im phăng phắc.\nTám giờ sáng thứ Hai, cả tòa nhà chờ hụt. Mãi đến tám giờ mười, tiếng nước mới vang lên. Ông Châu, bao nhiêu năm nay lần đầu tiên ngủ quên, không hát “Hoa nhài” nữa, mà hát bè trầm của một bài mới. Nghe là biết, bên cạnh nó đang thiếu những giọng khác. Ở tầng hai có ai đó cất tiếng, hát bù cho ông bè cao."
+      "Tám giờ sáng, cả tòa nhà là của ông Châu, chỉ có điều chính ông lại không biết. Trong lúc ông, người đầy bọt xà phòng, đang khoan khoái hát bài “Hoa nhài”, thì ở tầng bốn có mấy chiếc bàn chải đánh răng dừng lại giữa chừng, có người khuấy cà phê nhẹ tay hơn, và ở tòa nhà phía sau, một đứa bé khóc từ năm giờ sáng đã thiu thiu ngủ. Rồi ông khóa vòi nước. Từ đó đến tối, người duy nhất ông còn trò chuyện, nếu gọi được là người, là cái tủ lạnh.\n“Chuyện này chẳng liên quan gì đến cháu đâu ạ,” Tiểu Mẫn ở tầng hai nói, mà hễ cô rào trước như thế thì y như rằng chuyện liên quan đến cô lắm lắm, “nhưng năm giờ chiều Chủ nhật, bác thường làm gì ạ?”\n“Đợi thời sự.”\n“Vắng bác thì thời sự vẫn phát thôi ạ. Chứ dàn hợp xướng của tụi cháu thì nguy, từ hôm giọng nam trầm chuyển đi Thanh Đảo là nguy lắm rồi.”",
+      "Giờ ấy thư viện đã đóng cửa, nghĩa là bên trong đang có chín người ngồi quanh một ấm trà.\n“Trước hết tụi cháu phải biết bác là người thế nào đã.” Một cậu sinh viên nghiêm mặt nói. “Bác thích gì? Ghét gì ạ?”\nÔng Châu xoay xoay chiếc mũ trong tay. “Thích trời mưa, miễn là lúc ấy tôi đang ở trong nhà. Thích thịt hầm. Thích ai biết nghe người khác nói hết câu. Còn ghét thì…” Ông nghĩ một lát. “Chủ nhật.” Ông nói, và chính ông cũng giật mình. “Tôi ghét nhất là ngày Chủ nhật.”\nChẳng ai cười. Có người kéo ghế mời ông ngồi.",
+      "Ông vào trễ mất một nhịp, bèn dừng ngay lại. “Trong phòng tắm tôi hát hay hơn thế này nhiều.”\n“Hay để tôi tưới cho anh ít nước nhé?” cụ lớn tuổi nhất hỏi, mắt sáng rỡ.\nLần thứ hai, ông nhắm mắt lại. Và cái giọng mà ông vẫn coi là tiếng ồn trong phòng tắm ấy đi khắp căn phòng, trầm trầm, thong thả, như người ban đêm đi một vòng quanh nhà xem mọi người đã về đủ chưa. Tám giọng khác khoác lấy tay nó. Sách trong phòng này còn chuyện gì mà chưa từng thấy, vậy mà lúc ấy cũng đứng im phăng phắc.\nTám giờ sáng thứ Hai, cả tòa nhà chờ hụt. Mãi đến tám giờ mười mới có tiếng nước. Ông Châu, lần đầu tiên ngủ quên sau bao nhiêu năm, không hát “Hoa nhài” nữa mà hát bè trầm của một bài mới. Nghe là biết bên cạnh nó còn thiếu những giọng khác. Thế rồi ở tầng hai có ai đó cất tiếng, hát bù cho ông bè cao."
      ]
     },
     "phrases": [
      [
       "您 平时 喜欢 做 什么 ？",
-      "Bình thường anh/chị thích làm gì?"
+      "Lúc rảnh anh/chị thích làm gì?"
      ],
      [
       "您 有 兴趣 参加 吗 ？",
-      "Anh/chị có hứng tham gia không?"
+      "Anh/chị có muốn tham gia không?"
      ],
      [
       "我 喜欢 听 老 歌 。 你 呢 ？",
@@ -1839,7 +1839,7 @@ LS.STORIES.push(...[
      "B": [
       {
        "q": "怎么夸别人唱得好？",
-       "vi": "Khen người ta hát hay thế nào?",
+       "vi": "Muốn khen ai đó hát hay, bạn nói thế nào?",
        "options": [
         "您的声音真好听！",
         "您多大了？",
@@ -1849,7 +1849,7 @@ LS.STORIES.push(...[
       },
       {
        "q": "怎么问别人的爱好？",
-       "vi": "Hỏi sở thích của người khác thế nào?",
+       "vi": "Muốn hỏi sở thích của người khác, bạn nói thế nào?",
        "options": [
         "您哪里不舒服？",
         "您平时喜欢做什么？",
@@ -1942,34 +1942,34 @@ LS.STORIES.push(...[
     },
     "vi": {
      "A1": [
-      "Tiểu Hòa trồng cà chua trên sân thượng, nhưng cà chua bị bệnh.\nBuổi sáng, cô thấy một tờ giấy, trên đó viết: “Nhiều nước quá!”\nAi viết thế nhỉ?",
-      "Tiểu Hòa cũng viết: “Cảm ơn! Cho tôi mượn cái kéo được không ạ?”\nHôm sau, ở đó có một cái kéo, thêm một tờ giấy: “Cho cháu dùng này!”\nTiểu Hòa tưới ít nước hơn. Bây giờ, cà chua vừa cao vừa xanh.",
-      "Mùa hè, cà chua chín đỏ. Trên sân thượng, Tiểu Hòa gặp một ông cụ.\n“Mấy chữ đó là ông viết ạ?”\n“Ông viết đấy. Ông họ Trịnh, ở tầng bốn.”\n“Ông Trịnh ơi, mời ông ăn cà chua ạ!”\n“Ừ, cảm ơn cháu!”\nHai ông cháu cùng ăn cơm trên sân thượng."
+      "Tiểu Hòa trồng cà chua trên sân thượng, nhưng mấy cây cà chua cứ héo dần.\nMột buổi sáng, cô thấy một tờ giấy ghi: “Cháu tưới nhiều nước quá!”\nAi viết thế nhỉ?",
+      "Tiểu Hòa cũng viết lại: “Cháu cảm ơn ạ! Cho cháu mượn cái kéo được không ạ?”\nHôm sau, đã có sẵn một cái kéo, kèm một tờ giấy: “Cháu cầm mà dùng!”\nTiểu Hòa tưới ít nước lại. Giờ thì mấy cây cà chua đã cao và xanh tốt.",
+      "Mùa hè, cà chua chín đỏ. Trên sân thượng, Tiểu Hòa gặp một ông cụ.\n“Mấy tờ giấy đó là ông viết phải không ạ?”\n“Ừ, ông đấy. Ông họ Trịnh, ở tầng bốn.”\n“Ông Trịnh ơi, cháu mời ông ăn cà chua ạ!”\n“Ừ, ông cảm ơn cháu!”\nThế là hai ông cháu cùng ăn cơm trên sân thượng."
      ],
      "A2": [
-      "Trên sân thượng có sáu chậu cà chua, là Tiểu Hòa trồng. Trước giờ cô chưa trồng rau bao giờ, lá vàng hết cả. Một buổi sáng, trong chậu có mẩu giấy: “Cháu tưới nhiều nước quá, một tuần hai lần là đủ.”\nTiểu Hòa nhìn quanh, chẳng có ai cả.",
-      "Cô viết ở mặt sau: “Cảm ơn lời khuyên của ông/bà ạ! Có thể cho cháu mượn một cái kéo không ạ?”\nHôm sau, cái kéo đã nằm ở đó: “Được chứ. Nếu là tôi, tôi sẽ cắt mấy cái lá bên dưới đi.”\nSuốt mùa xuân đều như vậy: Tiểu Hòa hỏi, có người trả lời. Có lần cô còn nhận được một gói hạt giống: “Tặng cháu, rau mùi dễ trồng lắm.”",
-      "Tháng Bảy, cà chua cuối cùng cũng đỏ. Tiểu Hòa viết một mẩu giấy: “Mời ông/bà nếm thử cà chua của cháu! Bảy giờ tối nay, ở đây nhé ạ?”\nBảy giờ, một ông cụ mang sủi cảo đến.\n“Chào cháu, ông họ Trịnh, ở tầng bốn.”\n“Thì ra là ông! Cháu phải cảm ơn ông thế nào đây ạ?”\n“Phiền cháu đưa ông lọ giấm.” Ông nói."
+      "Trên sân thượng có sáu chậu cà chua của Tiểu Hòa. Cô chưa trồng rau bao giờ nên lá cứ vàng hết cả. Một buổi sáng, trong chậu có một mẩu giấy: “Cháu tưới nhiều nước quá, một tuần hai lần là đủ rồi.”\nTiểu Hòa nhìn quanh, chẳng thấy ai.",
+      "Cô viết vào mặt sau: “Cháu cảm ơn ông/bà đã chỉ ạ! Ông/bà cho cháu mượn cái kéo được không ạ?”\nHôm sau, cái kéo đã nằm sẵn ở đó: “Được chứ. Là tôi thì tôi cắt bớt mấy cái lá bên dưới đi.”\nSuốt mùa xuân cứ thế: Tiểu Hòa hỏi, có người trả lời. Có lần cô còn được tặng một gói hạt giống: “Tặng cháu, rau mùi dễ trồng lắm.”",
+      "Tháng Bảy, cà chua cuối cùng cũng chín đỏ. Tiểu Hòa viết một mẩu giấy: “Cháu mời ông/bà ăn thử cà chua của cháu ạ! Bảy giờ tối nay, ở đây nhé ạ?”\nBảy giờ, một ông cụ bưng đĩa sủi cảo đến.\n“Chào cháu, ông họ Trịnh, ở tầng bốn.”\n“Hóa ra là ông ạ! Cháu phải cảm ơn ông thế nào đây?”\n“Đưa hộ ông lọ giấm là được.” Ông nói."
      ],
      "B1": [
-      "Trong tòa nhà Tiểu Hòa ở, mọi người gặp nhau thì gật đầu, thế thôi. Tháng Tư, cô bê mấy chậu cà chua lên sân thượng, vốn chỉ muốn được yên tĩnh một mình. Nào ngờ lá cứ mỗi ngày một vàng. Một buổi sáng, giữa mấy chậu cây có cắm một mẩu giấy: “Xin lỗi, tôi lắm lời rồi. Cháu tưới nhiều quá, bớt lại một chút nhé.”\nTiểu Hòa không biết nên giận hay nên vui. Cô tưới ít đi, và có tác dụng thật.",
-      "“Rất cảm ơn lời khuyên của ông/bà ạ.” Cô viết ở mặt sau. “Không biết ông/bà có kéo không ạ? Cho cháu mượn dùng một chút được không?”\nHôm sau, cái kéo đến. “Cháu cứ thong thả mà dùng, không cần trả vội. Tôi khuyên cháu nên cắt bớt lá phía dưới.”\nChẳng bao lâu, người khác cũng bắt đầu viết. “Tôi hái ít bạc hà được không?” “Cứ hái tự nhiên!” “Ai cần đất nữa không? Tôi mua dư.” Bên cạnh mấy chậu cà chua của Tiểu Hòa bỗng có thêm đậu đũa, dâu tây, và một cây hướng dương chẳng ai rõ từ đâu ra.",
-      "Tháng Tám, chính Tiểu Hòa dán một mẩu giấy: “Bảy giờ tối nay, trứng xào cà chua, ai cũng có phần. Xin tự mang ghế.”\nCó mười một người đến. Một ông cụ đặt đĩa sủi cảo lên bàn, ngắm kỹ mấy cái lá phía dưới gốc cà chua. “Cắt khéo đấy.” Ông nói.\n“Thì ra cái kéo là của ông!” Tiểu Hòa reo lên. “Cháu phải cảm ơn ông thế nào đây ạ?”\n“Chẳng phải cháu đang cảm ơn đó sao?” Ông Trịnh chỉ vào chiếc bàn dài rộn rã dưới ráng chiều."
+      "Ở tòa nhà của Tiểu Hòa, mọi người gặp nhau chỉ gật đầu, thế thôi. Tháng Tư, cô bê mấy chậu cà chua lên sân thượng, cốt để được yên tĩnh một mình. Nào ngờ lá cứ mỗi ngày một vàng. Một buổi sáng, giữa mấy chậu cây có cắm một mẩu giấy: “Xin lỗi, tôi lại lắm lời rồi. Cháu tưới nhiều quá, bớt lại một chút nhé.”\nTiểu Hòa chẳng biết nên giận hay nên vui. Cô thử tưới ít đi, và cây khỏe lên thật.",
+      "“Cháu cảm ơn ông/bà nhiều lắm ạ.” Cô viết vào mặt sau. “Ông/bà có kéo không ạ? Cho cháu mượn dùng một lát được không?”\nHôm sau, cái kéo đã nằm sẵn ở đó. “Cháu cứ thong thả mà dùng, trả lúc nào cũng được. Tôi khuyên cháu cắt bớt lá bên dưới đi.”\nChẳng bao lâu, những người khác cũng bắt đầu viết. “Tôi hái ít bạc hà được không?” “Cứ hái tự nhiên!” “Có ai cần đất không? Tôi mua dư.” Thế là bên cạnh mấy chậu cà chua của Tiểu Hòa mọc thêm đậu đũa, dâu tây, và một cây hướng dương chẳng ai biết từ đâu ra.",
+      "Tháng Tám, đến lượt Tiểu Hòa dán một mẩu giấy: “Bảy giờ tối nay có trứng xào cà chua, ai cũng có phần. Nhớ tự mang ghế nhé.”\nMười một người đến. Một ông cụ đặt đĩa sủi cảo lên bàn, ngắm nghía mấy cành lá phía dưới gốc cà chua. “Cháu cắt khéo đấy.” Ông nói.\n“Hóa ra cái kéo là của ông ạ!” Tiểu Hòa reo lên. “Cháu phải cảm ơn ông thế nào đây?”\n“Thì cháu đang cảm ơn đấy thôi.” Ông Trịnh chỉ vào chiếc bàn dài rộn rã tiếng cười dưới ráng chiều."
      ],
      "B2": [
-      "Nói thật, Tiểu Hòa mua mấy chậu cà chua ấy chỉ vì đang giảm giá. Giờ chúng đứng trên sân thượng, ngày nào cũng có nước uống mà mỗi ngày một xấu. Đến ngày thứ mười, trong đất cắm một mẩu giấy gấp gọn.\n“Chuyện này vốn chẳng liên quan đến tôi, nhưng cà chua của cháu sắp chết đuối rồi. Tôi khuyên nên tưới một tuần hai lần, tưới buổi sáng.”\nKhông ký tên. Tiểu Hòa nghĩ mãi cũng không ra trong tòa nhà này ai lại xót rau củ đến thế.",
-      "Hai tuần sau, lá xanh trở lại, cô viết hồi âm: “Ông/bà đã cứu cà chua của cháu! Có thể phiền thêm một chút, cho cháu mượn cái kéo được không ạ?”\n“Dưới chậu hoa màu xanh ấy. Cứ mạnh dạn mà cắt, nó không trách cháu đâu.”\nChuyện viết giấy cứ thế lan ra. Có người xin ít bạc hà, có người dư nửa bao đất, có người vẽ một con ốc sên, bên cạnh ghi “Cẩn thận!” Đến tháng Sáu, cạnh cửa sân thượng giăng một sợi dây phơi, kẹp đầy những câu hỏi và câu trả lời, như một cuộc trò chuyện chẳng bao giờ kết thúc.",
-      "“Được mùa rồi! Bảy giờ tối thứ Bảy.” Mẩu giấy to nhất tháng Tám viết. “Nhà có gì thì mang nấy.”\nMọi người mang theo sủi cảo, món nguội, một cây guitar, còn ghế thì thiếu hẳn. Tiểu Hòa vừa chia cà chua vừa lén nhìn mấy tờ công thức người ta mang đến, nhìn nét chữ trên đó, cho đến khi cô nhận ra một tờ.\n“Là ông ạ!”\n“Tầng bốn, lão Trịnh.” Ông cụ nói. “Hồi trước ông cũng có một mảnh vườn. Mấy cái khác thì không sao, chỉ là chẳng có ai để mà lắm lời, khó chịu lắm.”\n“Vậy thì ông nhất định phải lắm lời tiếp nhé,” Tiểu Hòa nói, “sang năm cháu định trồng bí đỏ.”"
+      "Nói thật, Tiểu Hòa mua mấy chậu cà chua ấy chỉ vì thấy giảm giá. Giờ chúng đứng trên sân thượng, ngày nào cũng được uống nước mà mỗi ngày một xấu. Đến ngày thứ mười, trong đất cắm một mẩu giấy gấp gọn.\n“Chuyện này vốn chẳng liên quan đến tôi, nhưng cà chua của cháu sắp chết đuối rồi. Theo tôi thì một tuần tưới hai lần thôi, tưới buổi sáng.”\nKhông thấy ký tên. Tiểu Hòa nghĩ mãi cũng chẳng ra trong tòa nhà này có ai lại thương rau cỏ đến thế.",
+      "Hai tuần sau, lá xanh trở lại, cô viết hồi âm: “Ông/bà đã cứu mấy cây cà chua của cháu đấy ạ! Cháu làm phiền thêm chút nữa, ông/bà cho cháu mượn cái kéo được không ạ?”\n“Ở dưới cái chậu màu xanh ấy. Cứ mạnh dạn mà cắt, nó không giận cháu đâu.”\nRồi cả tòa nhà cùng viết. Người xin ít bạc hà, người cho nửa bao đất thừa, có người vẽ một con ốc sên, bên cạnh ghi “Coi chừng!” Đến tháng Sáu, cạnh cửa sân thượng giăng hẳn một sợi dây phơi, kẹp đầy những câu hỏi và câu trả lời, như một cuộc trò chuyện chẳng bao giờ hết.",
+      "“Được mùa rồi! Bảy giờ tối thứ Bảy nhé.” Mẩu giấy to nhất tháng Tám ghi thế. “Nhà có gì thì mang nấy.”\nMọi người mang đến sủi cảo, món nguội, cả một cây guitar, chỉ có ghế là thiếu. Tiểu Hòa vừa chia cà chua vừa liếc trộm nét chữ trên mấy tờ công thức người ta mang theo, cho đến khi cô nhận ra một tờ.\n“Là ông phải không ạ!”\n“Lão Trịnh tầng bốn đây.” Ông cụ nói. “Hồi trước ông cũng có một mảnh vườn. Thứ khác thì không sao, chỉ khổ là chẳng còn ai để mà lắm lời, bứt rứt lắm.”\n“Thế thì ông nhất định phải lắm lời tiếp nhé,” Tiểu Hòa nói, “sang năm cháu định trồng bí đỏ đấy ạ.”"
      ],
      "C1": [
-      "Tòa nhà này có sáu tầng, hai mươi hai cái chuông cửa, nhưng trong mắt Tiểu Hòa, bên trong không có người ở, chỉ có tiếng bước chân. Mấy chậu cà chua trên sân thượng là cách cô thử giữ lấy chút hơi sống bên mình. Chẳng ngờ đến cả việc ấy cô cũng làm không xong.\n“Xin nói thẳng,” một buổi sáng, giữa đám lá vàng, cô thấy một mẩu giấy, “cháu đối với chúng tốt quá. Bớt nước đi một chút, thêm kiên nhẫn vào một chút.”\nTiểu Hòa đọc ba lần, rồi đặt bình tưới sang một bên.",
-      "“Có hiệu quả rồi ạ!” cuối tháng Năm, cô viết. “Nếu không phiền quá, cho cháu hỏi thêm, mấy nhánh con mọc ra bên cạnh thì phải làm sao ạ?”\n“Ngắt đi. Tôi biết, không nỡ xuống tay. Kéo để ở đây rồi, không cần trả vội.”\nDần dần, những nét chữ lạ nhiều lên. Bạc hà này ai trồng thế? Cứ như một bài thơ. Có ai cần dùng bốn mươi lít đất không? Lại có một tờ chỉ ghi: “Hôm nay tôi ngồi đây một tiếng đồng hồ. Cảm ơn.” Tờ ấy, Tiểu Hòa cất đi.",
-      "Đến tháng Tám, cà chua bị chính sự hào phóng của mình đè cong cả lưng, Tiểu Hòa bèn mời luôn tất cả những ai biết chữ. Tiếng bước chân vang lên trên cầu thang còn nhiều hơn số đĩa nhà cô, và mỗi tiếng bước chân lại mang một gương mặt.\n“Rốt cuộc thì mấy nhánh con cũng ngắt rồi nhỉ.” Một ông cụ bưng đĩa sủi cảo, ngó qua rồi nói.\n“Ông là ông Trịnh phải không ạ? Không có ông thì làm gì có bàn ăn này.”\n“Đâu có đâu có, ông chẳng qua chỉ bảo cháu bớt bận rộn đi một chút thôi.”\nPhía dưới, đèn trong thành phố lần lượt sáng lên. Có người xin giấm, có người đòi nghe thêm một câu chuyện, và hai mươi hai cái chuông cửa, cuối cùng đã biết tên nhau."
+      "Tòa nhà này có sáu tầng, hai mươi hai cái chuông cửa, nhưng với Tiểu Hòa thì trong đó chẳng có ai ở, chỉ có tiếng bước chân. Mấy chậu cà chua trên sân thượng là để cô có chút gì xanh tươi bên mình. Ai ngờ đến cả việc ấy cô cũng làm không xong.\n“Nói thật nhé,” một buổi sáng, cô thấy một mẩu giấy giữa đám lá vàng, “cháu chiều chúng quá rồi. Bớt nước đi một chút, thêm kiên nhẫn vào một chút.”\nTiểu Hòa đọc đi đọc lại ba lần, rồi đặt bình tưới sang một bên.",
+      "“Có kết quả rồi ạ!” cuối tháng Năm, cô viết. “Nếu không phiền thì cho cháu hỏi thêm, mấy nhánh con mọc ra bên cạnh phải làm sao ạ?”\n“Ngắt đi. Tôi biết là không nỡ. Kéo tôi để đây rồi, trả lúc nào cũng được.”\nDần dần, những nét chữ lạ nhiều lên. Bạc hà này ai trồng thế? Thơm như một bài thơ. Có ai cần bốn mươi lít đất không? Lại có một tờ chỉ ghi: “Hôm nay tôi đã ngồi đây một tiếng. Cảm ơn.” Tờ ấy, Tiểu Hòa cất đi làm kỷ niệm.",
+      "Đến tháng Tám, cà chua sai quả đến oằn cả cành, Tiểu Hòa bèn mời luôn tất cả những ai biết chữ. Tiếng bước chân trên cầu thang nhiều hơn cả số đĩa nhà cô, và tiếng bước chân nào giờ cũng có một gương mặt.\n“Rốt cuộc cũng chịu ngắt mấy nhánh con rồi nhỉ.” Một ông cụ bưng đĩa sủi cảo, ngó qua rồi nói.\n“Ông là ông Trịnh phải không ạ? Không có ông thì làm gì có bữa hôm nay.”\n“Có gì đâu, ông chỉ bảo cháu bớt tay bớt chân lại thôi mà.”\nPhía dưới, đèn thành phố lần lượt sáng lên. Người xin lọ giấm, người đòi nghe thêm một chuyện nữa, và hai mươi hai cái chuông cửa, cuối cùng cũng biết tên nhau."
      ],
      "C2": [
-      "Sân thượng là gác xép của bầu trời, thứ gì bên dưới không còn chỗ để, người ta mang lên trên ấy. Thứ Tiểu Hòa mang lên là sáu chậu cà chua, và một điều ước mà chính cô không chịu thừa nhận: mong có ai đó hỏi thăm chúng. Cô tưới nước rất siêng, siêng như người mang nỗi áy náy trong lòng. Đáp lại, cà chua tặng cô cả một chùm lá vàng.\nMẩu giấy kẹp giữa hai chậu cây, viết ở mặt sau một tờ hóa đơn siêu thị: “Xin thứ lỗi cho một người lạ lắm lời: yêu thương, cũng có khi tưới quá tay.”",
-      "Một con người có thể dốc bao nhiêu lời gan ruột vào một tờ hóa đơn siêu thị, kể cũng lạ. “E là cháu giống mẹ cháu.” Tiểu Hòa viết trả lời. “Không biết chỗ ông/bà có cả kéo không ạ?”\nCó chứ. Ông còn có cả một bụng ý kiến, về sâu bọ, về mặt trăng, về những người ra siêu thị mua rau mùi. Dần dà, những người khác cũng góp vào, lúc đầu còn giữ kẽ, về sau hễ viết là cả một bài dài. “Sáng sáng ai hát thế?” “Người tầng một. Có ồn đến bác không ạ?” “Nói gì vậy, cứ hát tiếp đi.” Đến cuối tháng Sáu, giấy trên dây phơi nhiều đến nỗi cứ xào xạc cả lên, từ dưới phố ngước nhìn, ai cũng tưởng tòa nhà này đang ăn mừng ngày lễ gì. Mà đúng là nó đang ăn mừng thật, chỉ là chính nó chưa biết mừng ngày gì thôi.",
-      "Đến tháng Tám thì nó biết. Hai mươi hai gia đình khiêng ghế lên sân thượng, và trên mỗi chiếc ghế, rốt cuộc đều có một người ngồi, người mà trước đây chỉ là một nét chữ. Họ nhận ra nhau nhờ… dấu chấm dấu phẩy.\n“Ông chính là vị người lạ ấy phải không ạ?” Tiểu Hòa hỏi một ông cụ đang ngắm nghía cà chua của cô với vẻ mặt của một người buôn châu báu.\n“Họ Trịnh. Còn cháu là cái người áy náy trong lòng.” Ông gắp sủi cảo, đặt cái to hơn vào bát cô. “Xem chừng giờ hết áy náy rồi.”\nĐêm đã khuya. Lúc gió nổi lên, một mẩu giấy tuột khỏi dây, bay qua hết mái nhà này đến mái nhà khác, xa dần. Chẳng ai đuổi theo. Trên ấy viết gì cũng được, bây giờ, họ đã có thể nói thẳng với nhau rồi."
+      "Sân thượng là gác xép của bầu trời, thứ gì ở dưới hết chỗ để thì người ta mang lên đó. Tiểu Hòa mang lên sáu chậu cà chua, cùng một mong muốn mà chính cô cũng không chịu nhận: mong có ai đó hỏi thăm chúng. Cô tưới nước rất siêng, siêng như người đang có lỗi. Đáp lại, cà chua tặng cô cả một chùm lá vàng.\nMẩu giấy kẹp giữa hai chậu cây, viết ở mặt sau một tờ hóa đơn siêu thị: “Xin thứ lỗi cho một người lạ lắm lời: thương quá cũng có khi thành tưới quá tay.”",
+      "Kể cũng lạ, một tờ hóa đơn siêu thị mà chứa được bao nhiêu lời gan ruột. “Chắc cháu giống mẹ cháu.” Tiểu Hòa viết trả lời. “Không biết ông/bà có cả kéo không ạ?”\nCó chứ. Người ấy còn có cả một bụng ý kiến, về sâu bọ, về mặt trăng, về những ai phải ra siêu thị mua rau mùi. Dần dà, mọi người cũng góp vào, lúc đầu còn giữ ý, về sau hễ đặt bút là dài cả trang. “Sáng sáng ai hát thế?” “Người tầng một ạ. Có ồn đến bác không?” “Ồn gì mà ồn, cứ hát tiếp đi.” Đến cuối tháng Sáu, giấy trên dây phơi nhiều đến nỗi gió thổi là xào xạc, ai ở dưới phố nhìn lên cũng tưởng tòa nhà này đang ăn mừng lễ gì. Mà nó đang ăn mừng thật, chỉ là chưa biết mừng cái gì thôi.",
+      "Đến tháng Tám thì nó biết. Hai mươi hai gia đình khiêng ghế lên sân thượng, và trên mỗi chiếc ghế là một người mà trước đây chỉ là một nét chữ. Họ nhận ra nhau nhờ… cách đặt dấu phẩy.\n“Ông chính là người lạ ấy phải không ạ?” Tiểu Hòa hỏi một ông cụ đang ngắm nghía mấy quả cà chua của cô như người thợ kim hoàn ngắm đá quý.\n“Ông họ Trịnh. Còn cháu là cái người có lỗi đây.” Ông gắp sủi cảo, đặt cái to hơn vào bát cô. “Xem ra giờ hết thấy có lỗi rồi.”\nKhuya, gió nổi lên, một mẩu giấy tuột khỏi dây, bay qua hết mái nhà này đến mái nhà khác, xa dần. Chẳng ai đuổi theo. Trên ấy viết gì cũng chẳng sao, giờ họ đã có thể nói thẳng với nhau rồi."
      ]
     },
     "phrases": [
@@ -1979,19 +1979,19 @@ LS.STORIES.push(...[
      ],
      [
       "谢谢 您 的 建议 ！",
-      "Cảm ơn lời khuyên của anh/chị!"
+      "Cảm ơn anh/chị đã góp ý!"
      ],
      [
       "我 建议 你 少 浇 一点 水 。",
-      "Tôi khuyên bạn nên tưới ít nước hơn."
+      "Theo tôi thì nên tưới ít nước lại."
      ],
      [
       "随便 拿 ， 别 客气 ！",
-      "Cứ lấy tự nhiên, đừng khách sáo!"
+      "Cứ lấy tự nhiên, đừng ngại!"
      ],
      [
       "谁 还 要 ？ 我 买 多 了 。",
-      "Ai cần nữa không? Tôi mua dư."
+      "Có ai cần nữa không? Tôi mua dư."
      ],
      [
       "我 该 怎么 谢 您 呢 ？",
@@ -2024,7 +2024,7 @@ LS.STORIES.push(...[
      "B": [
       {
        "q": "怎么客气地借东西？",
-       "vi": "Mượn đồ một cách lịch sự thế nào?",
+       "vi": "Muốn mượn đồ cho lịch sự, bạn nói thế nào?",
        "options": [
         "给我剪刀！",
         "能不能借我一把剪刀？",
@@ -2046,7 +2046,7 @@ LS.STORIES.push(...[
      "C": [
       {
        "q": "除了西红柿，屋顶上还长出了什么？",
-       "vi": "Ngoài cà chua, trên sân thượng còn “mọc” lên điều gì?",
+       "vi": "Ngoài cà chua, trên sân thượng còn “nảy nở” điều gì nữa?",
        "options": [
         "邻居之间的感情",
         "很多垃圾",
@@ -2127,40 +2127,40 @@ LS.STORIES.push(...[
     },
     "vi": {
      "A1": [
-      "Tiểu Mai muốn chạy bộ. Trong công viên có nhiều người đang chạy.\n“Chào mọi người! Mình chạy cùng được không?”\n“Được chứ! Bọn mình chạy lúc bảy giờ tối thứ Tư. Bạn rảnh không?”\n“Rảnh!”",
-      "Mọi người chạy rất nhanh, còn Tiểu Mai chạy rất chậm.\n“Mình chạy hết nổi rồi.” Cô nói.\nPhía trước có một chú chó trắng nhỏ, tên là Tiểu Bạch. Nó đang đợi Tiểu Mai!\n“Cố lên!” A Bân nói. Tiểu Bạch là chó của anh.",
-      "Giờ thì thứ Tư nào Tiểu Mai cũng đến chạy. Cô vẫn chậm, nhưng cô không một mình, Tiểu Bạch chạy cùng cô.\nHôm nay có một người bạn mới. Cô ấy mệt lắm. Tiểu Mai đợi cô ấy.\n“Cố lên!” Tiểu Mai nói. “Bạn làm được mà!”"
+      "Tiểu Mai muốn tập chạy bộ. Trong công viên có một nhóm đang chạy.\n“Chào mọi người! Cho mình chạy cùng với được không?”\n“Được chứ! Bọn mình chạy lúc bảy giờ tối thứ Tư. Bạn rảnh không?”\n“Mình rảnh!”",
+      "Mọi người chạy nhanh lắm, còn Tiểu Mai thì chậm rì.\n“Mình chạy hết nổi rồi.” Cô nói.\nPhía trước có một chú chó trắng nho nhỏ tên là Tiểu Bạch. Nó đang đợi Tiểu Mai!\n“Cố lên!” A Bân gọi. Tiểu Bạch là chó của cậu ấy.",
+      "Giờ thì thứ Tư nào Tiểu Mai cũng đến chạy. Cô vẫn chậm như thế, nhưng không còn một mình nữa, vì có Tiểu Bạch chạy cùng.\nHôm nay nhóm có một bạn mới. Bạn ấy mệt lắm rồi. Tiểu Mai dừng lại đợi.\n“Cố lên!” Tiểu Mai nói. “Bạn làm được mà!”"
      ],
      "A2": [
-      "Tiểu Mai muốn vận động nhiều hơn. Thấy một nhóm chạy bộ trong công viên, cô bước đến hỏi: “Chào mọi người, mình tham gia được không? Nhưng mà mình chạy chậm lắm.”\n“Không vấn đề gì!” A Bân nói. “Khi nào bạn rảnh? Bảy giờ tối thứ Tư hằng tuần, bọn mình gặp nhau ở cổng công viên.”\n“Thứ Tư được đó. Vậy hẹn gặp nhé!”",
-      "Mới chạy năm phút, mọi người đã ở tít đằng xa. Chân Tiểu Mai càng lúc càng nặng, mặt cũng đỏ lên. “Mình chịu thôi.” Cô nghĩ.\nTrên đường phía trước, có một chú chó trắng nhỏ đang ngồi, miệng còn ngậm một bông hoa. Nó nhìn Tiểu Mai rồi chạy chầm chậm lên trước. Tiểu Mai bật cười, chạy theo nó.\nĐến đích, mọi người vỗ tay cho cô. “Tiểu Mai, giỏi quá! Tiểu Bạch lúc nào cũng đợi người cuối cùng.”",
-      "Sau đó trời hay mưa, Tiểu Mai không muốn đi nữa. Đúng lúc ấy, A Bân nhắn WeChat: “Hôm nay đến không? Tiểu Bạch đang tìm bạn đấy.”\nThế là cô đi. Mùa thu, có một bạn mới, chạy còn chậm hơn cả Tiểu Mai. Tiểu Mai dừng lại đợi.\n“Đừng vội,” cô nói, “cứ từ từ, tụi mình có thời gian mà.”"
+      "Tiểu Mai muốn vận động nhiều hơn. Thấy một nhóm chạy bộ trong công viên, cô đến hỏi: “Chào mọi người, cho mình tham gia với được không? Nhưng mình chạy chậm lắm đấy.”\n“Có sao đâu!” A Bân nói. “Khi nào bạn rảnh? Bọn mình gặp nhau ở cổng công viên, bảy giờ tối thứ Tư hằng tuần.”\n“Thứ Tư thì được. Vậy hẹn gặp mọi người nhé!”",
+      "Mới chạy năm phút mà mọi người đã ở tít đằng xa. Chân Tiểu Mai mỗi lúc một nặng, mặt đỏ bừng. “Mình không chạy nổi nữa.” Cô nghĩ.\nPhía trước, có một chú chó trắng nho nhỏ ngồi giữa đường, miệng còn ngậm một bông hoa. Nó nhìn Tiểu Mai rồi thong thả chạy lên trước. Tiểu Mai bật cười, chạy theo nó.\nĐến đích, mọi người vỗ tay khen cô: “Tiểu Mai giỏi quá! Tiểu Bạch lúc nào cũng đợi người cuối cùng mà.”",
+      "Sau đó trời hay mưa, Tiểu Mai cũng ngại đi. Đúng lúc ấy, A Bân nhắn tin: “Hôm nay bạn đến không? Tiểu Bạch đang tìm bạn đấy.”\nThế là cô đi. Đến mùa thu, nhóm có một bạn mới, chạy còn chậm hơn cả Tiểu Mai. Tiểu Mai dừng lại đợi.\n“Đừng vội,” cô nói, “cứ từ từ, mình còn nhiều thời gian mà.”"
      ],
      "B1": [
-      "Tiểu Mai mua một đôi giày chạy, rồi đôi giày ấy nằm ở cửa suốt ba tháng. Một buổi tối mùa xuân, cuối cùng cô cũng bắt chuyện được với nhóm chạy bộ trong công viên.\n“Làm phiền chút, mình chạy cùng mọi người được không? Nhưng mình chạy hơi bị chậm.”\n“Được chứ, ở đây ai cũng chạy theo sức mình.” A Bân nói. “Bảy giờ tối thứ Tư, bạn rảnh không?”\n“Thứ Tư mình phải tăng ca, bảy rưỡi được không?”\nA Bân nhìn mọi người, ai cũng gật đầu. “Vậy bảy rưỡi, gặp ở cổng công viên nhé.”",
-      "Còn thảm hơn cô tưởng. Mới xong một vòng, những người phía trước chỉ còn là mấy chấm màu nho nhỏ. Tiểu Mai đang tính hay là lẳng lặng về nhà, bỗng thấy giữa đường có một chú chó trắng nhỏ, miệng ngậm bông hoa, đang ngóng nhìn cô.\n“Mày đi trước đi,” Tiểu Mai thở hổn hển, “tao theo không nổi nữa.”\nChú chó thì không nghĩ thế. Nó chạy lên mười mét, ngồi xuống, chờ. Rồi lại mười mét nữa.\n“Lần nào Tiểu Bạch cũng vậy,” đến cổng, A Bân nói, “nó biết đếm người, thiếu một người là nó không chịu về. Bạn chạy đến cùng được, giỏi thật đấy!”",
-      "Tiểu Mai mãi vẫn không chạy nhanh lên được. Nhưng thứ Tư nào cô cũng đến, mưa cũng đến, tuyết cũng đến, vì nếu cô không đến thì sẽ có ai đó phải chờ công cốc.\nMùa thu, ở cổng có một người mới, giày thì mới tinh, vẻ mặt thì căng thẳng. Mới một vòng, anh đã tụt lại phía sau. Tiểu Mai dừng bước, Tiểu Bạch ngồi xuống cạnh cô.\n“Cứ từ từ!” cô gọi. “Bọn mình đợi anh.”"
+      "Tiểu Mai mua một đôi giày chạy, rồi để nó nằm ở cửa suốt ba tháng. Mãi đến một buổi tối mùa xuân, cô mới lấy hết can đảm bắt chuyện với nhóm chạy bộ trong công viên.\n“Bạn ơi, cho mình chạy cùng với được không? Nhưng mình chạy hơi chậm đấy.”\n“Được chứ, ở đây ai cũng chạy theo sức mình thôi.” A Bân nói. “Bảy giờ tối thứ Tư, bạn rảnh không?”\n“Thứ Tư mình phải tăng ca, bảy rưỡi có được không?”\nA Bân nhìn mọi người, ai cũng gật đầu. “Vậy bảy rưỡi, gặp nhau ở cổng công viên nhé.”",
+      "Hóa ra còn thê thảm hơn cô tưởng. Mới xong một vòng, những người phía trước chỉ còn là mấy chấm màu bé xíu. Tiểu Mai đang tính lẳng lặng về nhà thì bỗng thấy giữa đường có một chú chó trắng nho nhỏ, miệng ngậm bông hoa, đang ngóng nhìn cô.\n“Mày cứ đi trước đi,” Tiểu Mai thở hổn hển, “tao không theo nổi nữa đâu.”\nChú chó thì không nghĩ vậy. Nó chạy lên mười mét, ngồi xuống chờ. Rồi lại thêm mười mét nữa.\n“Lần nào Tiểu Bạch cũng thế đấy,” đến cổng, A Bân nói, “nó biết đếm người, thiếu một người là nhất định không chịu về. Bạn chạy được đến cùng, giỏi thật!”",
+      "Tiểu Mai chạy mãi vẫn chẳng nhanh lên được. Nhưng thứ Tư nào cô cũng đến, mưa cũng đến, tuyết cũng đến, vì cô mà vắng thì sẽ có ai đó phải đợi mãi.\nMùa thu, ở cổng có một người mới, giày mới tinh, mặt mày căng thẳng. Mới một vòng, anh đã tụt lại phía sau. Tiểu Mai dừng bước, Tiểu Bạch cũng ngồi xuống cạnh cô.\n“Cứ từ từ thôi!” cô gọi. “Bọn mình đợi bạn mà.”"
      ],
      "B2": [
-      "Đôi giày chạy ấy là kế hoạch năm mới của Tiểu Mai. Cũng như phần lớn kế hoạch năm mới, nó cứ nằm mãi ở cửa, chẳng đi đâu bao giờ. Một buổi tối tháng Tư, cô xỏ giày vào thật, là vì thấy một tờ thông báo: “Nhóm chạy bộ tuyển thành viên mới, nhanh chậm đều hoan nghênh.”\n“Chậm ơi là chậm thì có hoan nghênh không ạ?” cô hỏi ở cổng công viên.\n“Càng hoan nghênh.” A Bân nói. “Bảy giờ tối thứ Tư, bạn có tiện không?”\n“Bảy giờ e là mình không kịp, bảy rưỡi thì sao?”\n“Chốt vậy nhé!”",
-      "Nhanh chậm đều hoan nghênh, về sau Tiểu Mai mới hiểu, nghĩa là trừ cái kiểu chậm như cô. Mười phút sau, ai nấy đã khuất sau rặng cây, chỉ còn cô và tiếng thở của chính mình, nghe như một đoàn tàu cũ. Giờ mà quay đầu về nhà, cô nghĩ, đằng nào cũng chẳng ai phát hiện.\nĐã có kẻ phát hiện rồi. Kẻ ấy lông trắng muốt, chưa cao đến đầu gối cô, miệng ngậm ngang một bông hoa dại.\n“Mày cứ bảo họ là tao có việc đột xuất.” Tiểu Mai năn nỉ nó.\nTiểu Bạch không nhúc nhích. Cô bước một bước, nó chạy ba bước, rồi ngoái lại đợi. Người ta không có cách nào làm một chú chó đang chờ mình phải thất vọng, thế là cô cứ chạy, chạy cho đến khi thấy cổng công viên.\n“Bạn làm được rồi!” mọi người reo lên. “Đừng bỏ cuộc, ngày đầu tiên là khó nhất!”",
-      "Ngày thứ hai thật ra cũng chẳng dễ hơn bao nhiêu, nhưng cô vẫn đến. Những tối mùa đông, mấy lần cô đã gõ xong mấy chữ “hôm nay mình không đi”, rồi cứ nghĩ đến đôi mắt đen láy ở chỗ khúc cua là lại xóa đi.\nMột năm sau, đang chạy giữa chừng, Tiểu Mai ngoái lại nhìn. Tít phía sau, một cô gái đang ì ạch chạy lên, chỉ chực quay đầu, Tiểu Mai nhìn đôi vai là biết. Cô ngồi xuống vệ đường, Tiểu Bạch cũng ngồi xuống bên cạnh.\n“Không vội đâu!” cô gọi. “Hai đứa tôi chuyên phụ trách phần chậm mà!”"
+      "Đôi giày chạy ấy là quyết tâm đầu năm của Tiểu Mai. Cũng như phần lớn quyết tâm đầu năm, nó cứ nằm mãi ở cửa, chẳng đi đến đâu. Mãi đến một buổi tối tháng Tư, cô mới xỏ giày vào thật, vì trông thấy một tờ thông báo: “Nhóm chạy bộ tuyển thành viên, nhanh chậm gì cũng nhận.”\n“Chậm ơi là chậm thì có nhận không ạ?” cô hỏi ở cổng công viên.\n“Càng nhận chứ.” A Bân nói. “Bảy giờ tối thứ Tư, bạn đến được không?”\n“Bảy giờ chắc mình không kịp, bảy rưỡi được không?”\n“Chốt nhé!”",
+      "Về sau Tiểu Mai mới hiểu, nhanh chậm gì cũng nhận, có điều chẳng ai ngờ lại có người chậm như cô. Mười phút sau, ai nấy đã khuất sau rặng cây, chỉ còn lại cô và tiếng thở phì phò như một đoàn tàu cũ. Giờ mà quay về nhà, cô nghĩ, chắc cũng chẳng ai biết.\nCó kẻ biết rồi đấy. Kẻ ấy lông trắng muốt, chưa cao đến đầu gối cô, miệng ngậm ngang một bông hoa dại.\n“Mày cứ bảo với họ là tao có việc đột xuất nhé.” Tiểu Mai năn nỉ.\nTiểu Bạch không nhúc nhích. Cô bước một bước, nó chạy ba bước, rồi ngoái lại đợi. Chẳng ai nỡ làm một chú chó đang chờ mình thất vọng, thế là cô cứ chạy, chạy mãi cho đến khi thấy cổng công viên.\n“Bạn làm được rồi!” mọi người reo lên. “Đừng bỏ cuộc nhé, buổi đầu tiên là khó nhất đấy!”",
+      "Thật ra buổi thứ hai cũng chẳng dễ hơn là bao, nhưng cô vẫn đến. Những tối mùa đông, mấy lần cô đã gõ xong dòng “hôm nay mình nghỉ nhé”, rồi cứ nghĩ đến đôi mắt đen láy chờ ở khúc cua là lại xóa đi.\nMột năm sau, đang chạy giữa chừng, Tiểu Mai ngoái lại nhìn. Tít phía sau có một cô gái đang ì ạch chạy, trông đôi vai là biết chỉ chực quay về. Tiểu Mai ngồi xuống vệ đường, Tiểu Bạch cũng ngồi xuống bên cạnh.\n“Không vội đâu!” cô gọi. “Hai đứa mình chuyên lo khoản chậm mà!”"
      ],
      "C1": [
-      "Có người chạy thì nhìn đồng hồ, còn Tiểu Mai chạy thì nhìn xem chiếc ghế đá tiếp theo ở đâu. Sao cô lại vào nhóm chạy bộ ư? Chỉ có thể trách hôm ấy cô mềm lòng nhất thời, cộng thêm một ly cà phê đậm quá.\n“Nói trước cho khỏi mất lòng,” cô cảnh báo mọi người, “mình sẽ kéo chân các bạn đấy.”\n“Câu này bọn mình ai cũng từng nói.” A Bân đáp. “Bảy giờ tối thứ Tư, bạn thấy được không?”\n“Nếu dời được sang bảy rưỡi thì tốt quá.”\n“Vậy bảy rưỡi. Giờ giấc cũng thế, tốc độ cũng thế, bọn mình không câu nệ lắm đâu.”",
-      "Cây số đầu tiên chạy bằng sĩ diện, sang cây số thứ hai thì đến sĩ diện cũng vô dụng. Những chiếc áo khoác sặc sỡ phía trước nhỏ dần, rồi tắt hẳn trong rừng cây. Tiểu Mai dừng lại, hai tay chống gối, bắt đầu bịa một cái cớ. Cô biết mọi người đều sẽ rất lịch sự mà giả vờ tin.\nNgẩng lên, cô thấy một chú chó. Nhỏ nhỏ, trắng trắng, miệng ngậm một bông hoa dại nhai gần nát, cái vẻ mặt thì y như người soát vé phát hiện còn thiếu một vé.\n“Mày đang phí thời gian đấy.” Tiểu Mai nói.\nTiểu Bạch rõ ràng có quan điểm khác. Lên trước mười bước, ngoái lại, đợi. Không có chút gì trách móc, mà giống như nó coi việc đợi người là một môn thể thao, và ở môn này, nó cũng đã có chút tiếng tăm.\n“Chẳng ai dạy nó cả,” sau đó A Bân đưa cô chai nước, “nó chỉ là không chịu được khi thiếu một người.”",
-      "Chuyện chạy bộ thì chẳng bao giờ gọi là quen được; nhưng có người đang đợi mình thì lại quen được. Trời mưa, Tiểu Mai đến; trời tuyết, Tiểu Mai đến; ngay cả cái thứ Tư cô mất việc, chẳng thiết đi đâu, cô cũng vẫn đến.\nCô không hề nhanh lên. Nhưng tháng Mười, khi một người mới tụt lại phía sau, đưa mắt tìm chiếc ghế đá tiếp theo bằng cái nhìn mà cô quá đỗi quen thuộc, cô chẳng cần nghĩ, tự nhiên chậm bước lại.\n“Mọi người… không phải là đang đợi tôi đấy chứ?” anh hỏi, thở không ra hơi.\n“Không đợi anh thì còn đợi ai?” Tiểu Mai nói. Bên cạnh cô, Tiểu Bạch mãn nguyện đặt một bông hoa dại xuống cỏ."
+      "Người ta chạy thì nhìn đồng hồ, còn Tiểu Mai chạy thì ngó xem cái ghế đá tiếp theo ở đâu. Sao cô lại vào nhóm chạy bộ ư? Chỉ có thể trách hôm ấy cô yếu lòng, cộng thêm một ly cà phê đậm quá.\n“Mình nói trước cho khỏi mất lòng nhé,” cô rào trước với mọi người, “mình chỉ tổ làm các bạn chậm theo thôi đấy.”\n“Câu đó ở đây ai cũng từng nói rồi.” A Bân đáp. “Bảy giờ tối thứ Tư, bạn thấy được không?”\n“Nếu dời sang bảy rưỡi được thì tốt quá.”\n“Vậy bảy rưỡi. Giờ giấc hay tốc độ, bọn mình đều thoải mái hết.”",
+      "Cây số đầu tiên cô chạy bằng sĩ diện, sang cây số thứ hai thì sĩ diện cũng cạn. Những chiếc áo khoác sặc sỡ phía trước nhỏ dần rồi mất hút trong rừng cây. Tiểu Mai dừng lại, hai tay chống gối, bắt đầu bịa một cái cớ. Cô biết mọi người sẽ rất lịch sự mà vờ tin.\nNgẩng lên, cô thấy một chú chó. Bé bé, trắng trắng, miệng ngậm một bông hoa dại đã nhai gần nát, vẻ mặt y như người soát vé vừa phát hiện còn thiếu một vé.\n“Mày đang phí thời gian đấy.” Tiểu Mai bảo nó.\nTiểu Bạch rõ ràng không nghĩ thế. Nó chạy lên mười bước, ngoái lại, đợi. Không hề có ý trách móc, trông cứ như nó coi việc đợi người là một môn thể thao, mà ở môn này thì nó cũng có số có má.\n“Chẳng ai dạy nó cả,” lúc sau A Bân đưa cho cô chai nước rồi nói, “chỉ là nó không chịu được cảnh thiếu một người.”",
+      "Chạy bộ thì chẳng bao giờ quen được, nhưng có người đợi mình thì lại quen được. Trời mưa, Tiểu Mai đến; trời tuyết, Tiểu Mai cũng đến; ngay cả thứ Tư cô mất việc, chẳng thiết đi đâu, cô vẫn đến.\nCô chẳng hề nhanh lên. Nhưng đến tháng Mười, có một người mới tụt lại phía sau, đưa mắt tìm cái ghế đá tiếp theo, cái nhìn mà cô quen quá đi rồi. Chẳng cần nghĩ, chân cô tự chậm lại.\n“Mọi người… đang đợi tôi đấy à?” anh hỏi, thở không ra hơi.\n“Không đợi anh thì đợi ai?” Tiểu Mai nói. Bên cạnh cô, Tiểu Bạch hài lòng đặt một bông hoa dại xuống cỏ."
      ],
      "C2": [
-      "Làm người về chót có một cái hay mà những người chạy trước không ngờ tới: bạn nhìn thấy tất cả mọi người. Bảy giờ rưỡi tối thứ Tư nào, Tiểu Mai cũng nhìn thấy họ, thoạt tiên là lưng, rồi đến áo khoác, rồi mấy đốm màu, rồi cây cối. Cô vào nhóm này là vì bác sĩ nói hai chữ “vận động”, lúc nói còn mỉm cười, cái kiểu cười không cho phép thương lượng.\n“Bảy rưỡi được không?” hồi ấy A Bân hỏi cô.\n“Về thời gian thì được.” Cô đáp. Mọi người đều cười, dẫu sao thì đó cũng là một khởi đầu.",
-      "Đến tuần thứ ba, cô quyết định không chạy nữa, ngay tại chỗ con đường nhỏ quành ra sau hồ nước, nơi chẳng có lấy một nhân chứng. Nhưng cô quên tính cả con chó. Nó ngồi ngay khúc cua, trắng trắng, chắc nịch một cục nhỏ, miệng ngậm bông hoa, cứ như có người cử nó canh ở đây để chuyển một lời nhắn, khổ nỗi lời nhắn ấy, nó quên mất rồi.\n“Tao rút lui đây.” Tiểu Mai thông báo cho nó.\nNó nghiêng đầu nghe hết, rồi làm đúng cái việc nó vẫn luôn làm: chạy lên trước một đoạn, ngồi xuống, ngoái nhìn. Không thương hại, cũng không giục giã, chỉ là chẳng mảy may nghi ngờ rằng cô sẽ tới. Cái sự không nghi ngờ ấy, chính Tiểu Mai đã thiếu từ lâu lắm rồi.\nBỏ cuộc trước mặt một chú chó là điều rất, rất khó. Sau đó cô còn thử thêm hai lần nữa.\n“Nó luôn đợi người cuối cùng.” Ở cổng công viên, A Bân nói. “Hồi trước, người đó là mình.”",
-      "Lại hai mùa đông nữa trôi qua. Tiểu Mai vẫn là kiểu người chạy bộ không tiện giới thiệu bằng con số. Nếu có ai hỏi rốt cuộc cô học được gì ở đây, chắc cô sẽ đáp: học cách đợi người.\nMấy hôm trước, lại có một người tụt lại phía sau, giày mới, tật cũ, và ở khúc cua sau hồ nước, gương mặt ấy lộ ra vẻ mà Tiểu Mai từng thấy trong gương.\n“Mọi người chạy đi!” người ấy gọi. “Tôi là người chót rồi!”\n“Xin lỗi nhé,” Tiểu Mai gọi lại, rồi ngồi xuống đường, sát bên Tiểu Bạch, “chỗ này có người ngồi rồi.”"
+      "Về chót có một cái hay mà những người chạy trước chẳng bao giờ biết: ta nhìn thấy tất cả mọi người. Bảy rưỡi tối thứ Tư nào Tiểu Mai cũng nhìn thấy họ, thoạt tiên là những tấm lưng, rồi mấy chiếc áo khoác, rồi mấy đốm màu, rồi chỉ còn cây. Cô vào nhóm này vì bác sĩ bảo phải “vận động”, vừa bảo vừa cười, cái kiểu cười không cho ai cãi.\n“Bảy rưỡi được không bạn?” hồi ấy A Bân hỏi cô.\n“Giờ thì được.” Cô đáp. Mọi người đều cười, thôi thì cũng coi như có khởi đầu.",
+      "Đến tuần thứ ba, cô quyết định bỏ cuộc, ngay chỗ con đường nhỏ vòng ra sau hồ nước, nơi chẳng có lấy một nhân chứng. Có điều cô quên tính con chó. Nó ngồi ngay khúc cua, một cục trắng trắng chắc nịch, miệng ngậm bông hoa, cứ như có ai cử nó ra đây nhắn một lời, khổ nỗi nhắn gì thì nó quên mất rồi.\n“Tao bỏ cuộc đây.” Tiểu Mai thông báo.\nNó nghiêng đầu nghe hết, rồi làm đúng việc nó vẫn làm: chạy lên một đoạn, ngồi xuống, ngoái nhìn. Không thương hại, cũng chẳng giục giã, chỉ là không mảy may nghi ngờ rằng cô sẽ tới. Mà niềm tin ấy, chính Tiểu Mai đã đánh mất từ lâu lắm rồi.\nBỏ cuộc trước mặt một chú chó khó vô cùng. Sau đó cô còn thử thêm hai lần nữa, lần nào cũng không xong.\n“Nó lúc nào cũng đợi người cuối cùng.” Ở cổng công viên, A Bân nói. “Hồi trước, người đó là mình.”",
+      "Lại hai mùa đông nữa trôi qua. Thành tích chạy của Tiểu Mai vẫn thuộc loại tốt nhất là đừng nhắc đến con số. Nếu có ai hỏi rốt cuộc cô học được gì ở đây, chắc cô sẽ đáp: học cách đợi người.\nMấy hôm trước, lại có một người tụt lại phía sau, giày mới, bệnh cũ. Đến khúc cua sau hồ nước, trên gương mặt ấy hiện ra đúng cái vẻ mà Tiểu Mai từng thấy trong gương.\n“Mọi người cứ chạy đi!” người ấy gọi. “Tôi về chót rồi!”\n“Xin lỗi nhé,” Tiểu Mai gọi lại, rồi ngồi xuống đường, sát bên Tiểu Bạch, “chỗ này có người rồi.”"
      ]
     },
     "phrases": [
      [
       "我 可以 参加 吗 ？",
-      "Tôi tham gia được không?"
+      "Cho tôi tham gia với được không?"
      ],
      [
       "你 什么时候 有空 ？",
@@ -2168,7 +2168,7 @@ LS.STORIES.push(...[
      ],
      [
       "七 点 我 赶不到 ， 七 点 半 怎么样 ？",
-      "Bảy giờ tôi không kịp, bảy rưỡi thì sao?"
+      "Bảy giờ tôi không kịp, bảy rưỡi được không?"
      ],
      [
       "那 到 时候 见 ！",
@@ -2184,7 +2184,7 @@ LS.STORIES.push(...[
      ],
      [
       "慢慢 来 ， 我们 等 你 。",
-      "Cứ từ từ, bọn mình đợi bạn."
+      "Cứ từ từ, bọn mình đợi bạn mà."
      ]
     ],
     "questions": {
@@ -2213,7 +2213,7 @@ LS.STORIES.push(...[
      "B": [
       {
        "q": "七点你没有时间，怎么说？",
-       "vi": "Bảy giờ bạn không rảnh, nói thế nào?",
+       "vi": "Bảy giờ bạn không rảnh thì nói thế nào?",
        "options": [
         "我不喜欢你。",
         "七点半怎么样？",
@@ -2223,7 +2223,7 @@ LS.STORIES.push(...[
       },
       {
        "q": "怎么鼓励朋友？",
-       "vi": "Động viên bạn bè thế nào?",
+       "vi": "Muốn động viên bạn bè, bạn nói gì?",
        "options": [
         "加油！你可以的！",
         "多少钱？",
@@ -2245,7 +2245,7 @@ LS.STORIES.push(...[
       },
       {
        "q": "下雨天小梅为什么也去？",
-       "vi": "Vì sao trời mưa Tiểu Mai cũng đi?",
+       "vi": "Vì sao trời mưa mà Tiểu Mai vẫn đi chạy?",
        "options": [
         "她喜欢下雨",
         "她知道有谁在等她",
@@ -2315,40 +2315,40 @@ LS.STORIES.push(...[
     },
     "vi": {
      "A1": [
-      "Tiểu Hạ đi máy bay du lịch. Ở khách sạn, cô mở vali. Đây không phải quần áo của cô! Bên trong có một con búp bê cũ.\n“Mình lấy nhầm vali rồi!” cô nói.",
-      "Tiểu Hạ gọi điện cho sân bay.\n“Chào anh, em lấy nhầm vali ạ.”\n“Vali của chị màu gì ạ?”\n“Màu xanh, không to, trên đó có một dải ruy băng đỏ.”\n“Chị chờ chút. Có một ông họ Hứa cũng lấy nhầm!”",
-      "Hôm sau, Tiểu Hạ gặp ông Hứa.\n“Đây là vali của ông ạ.”\n“Cảm ơn cháu! Con búp bê này là cho cháu ngoại ông, hôm nay sinh nhật con bé.”\n“Chúc bé sinh nhật vui vẻ ạ!”\n“Cháu có muốn đi cùng không?”\n“Dạ được ạ!” Tiểu Hạ cười."
+      "Tiểu Hạ đi máy bay du lịch. Đến khách sạn, cô mở vali ra. Ơ, đây đâu phải quần áo của cô! Bên trong còn có một con búp bê cũ.\n“Thôi chết, mình lấy nhầm vali rồi!” cô kêu lên.",
+      "Tiểu Hạ gọi điện cho sân bay.\n“Chào anh, em lấy nhầm vali mất rồi ạ.”\n“Vali của chị màu gì ạ?”\n“Màu xanh, không to lắm, có buộc một dải ruy băng đỏ ạ.”\n“Chị chờ một chút. Có một ông họ Hứa cũng lấy nhầm đấy ạ!”",
+      "Hôm sau, Tiểu Hạ gặp ông Hứa.\n“Vali của ông đây ạ.”\n“Ông cảm ơn cháu! Con búp bê này ông để tặng cháu ngoại, hôm nay là sinh nhật con bé.”\n“Cháu chúc bé sinh nhật vui vẻ ạ!”\n“Cháu có muốn đi cùng ông không?”\n“Dạ có ạ!” Tiểu Hạ cười."
      ],
      "A2": [
-      "Vali của Tiểu Hạ buộc một dải ruy băng đỏ, nên cô nhận ra rất dễ. Thế nhưng ở khách sạn, vừa mở vali cô giật mình: bên trong là mấy chiếc sơ mi đàn ông, còn có một con búp bê cũ mặc váy xanh.\n“Chết rồi,” cô nghĩ, “đây không phải vali của mình!”",
-      "Cô gọi ngay cho sân bay.\n“Chào anh, em sơ ý lấy nhầm vali ạ.”\n“Chị đừng lo. Chị đi chuyến bay nào ạ?”\n“Chuyến năm giờ chiều từ Bắc Kinh đến ạ.”\n“Vali của chị trông thế nào?”\n“Màu xanh đậm, không to cũng không nhỏ, buộc ruy băng đỏ. Bên trong có một chiếc áo mưa màu vàng.”\n“Chị chờ chút… Có rồi! Ông Hứa đang tìm chị đấy ạ.”",
-      "Hôm sau, họ gặp nhau ở một quán cà phê, đổi lại vali.\n“Con búp bê này hồi trước là của con gái ông,” ông Hứa nói nhỏ, “hôm nay cháu ngoại ông tròn năm tuổi. Ông với con gái lâu lắm rồi không nói chuyện, ông hơi hồi hộp.”\n“Nhất định sẽ suôn sẻ thôi ạ.” Tiểu Hạ nói.\nÔng Hứa nhìn cô: “Cháu có muốn đi cùng ông không?”\nCửa mở, con gái ông nhìn thấy con búp bê, rồi ôm chặt lấy bố."
+      "Vali của Tiểu Hạ có buộc một dải ruy băng đỏ, nên nhìn là nhận ra ngay. Thế mà ở khách sạn, vừa mở vali ra cô đã giật mình: bên trong là mấy chiếc sơ mi đàn ông và một con búp bê cũ mặc váy xanh.\n“Chết rồi,” cô nghĩ, “đây có phải vali của mình đâu!”",
+      "Cô vội gọi cho sân bay.\n“Chào anh, em sơ ý lấy nhầm vali mất rồi ạ.”\n“Chị đừng lo. Chị đi chuyến nào ạ?”\n“Chuyến từ Bắc Kinh, năm giờ chiều ạ.”\n“Vali của chị trông thế nào ạ?”\n“Màu xanh đậm, cỡ vừa vừa, có buộc ruy băng đỏ. Bên trong có một chiếc áo mưa màu vàng ạ.”\n“Chị chờ một chút… Có rồi! Ông Hứa đang tìm chị đấy ạ.”",
+      "Hôm sau, hai người gặp nhau ở quán cà phê để đổi lại vali.\n“Con búp bê này hồi xưa là của con gái ông,” ông Hứa nói nhỏ, “hôm nay cháu ngoại ông tròn năm tuổi. Hai bố con ông lâu lắm rồi không nói chuyện, ông cũng hơi run.”\n“Mọi chuyện sẽ ổn thôi ông ạ.” Tiểu Hạ nói.\nÔng Hứa nhìn cô: “Hay cháu đi cùng ông nhé?”\nCửa mở. Cô con gái nhìn thấy con búp bê, rồi ôm chầm lấy bố."
      ],
      "B1": [
-      "Để liếc một cái là nhận ra vali của mình, Tiểu Hạ buộc lên đó một dải ruy băng đỏ. Cô thấy sáng kiến này thông minh hết sức, cho đến khi mở vali ở khách sạn. Bên trong không có quần áo của cô, chỉ có mấy chiếc sơ mi, một cặp kính lão, và một con búp bê cũ mặc váy xanh, được bọc cẩn thận trong khăn tắm.",
-      "“Xin chào, phòng đồ thất lạc sân bay nghe ạ.”\n“Chào anh, hình như em lấy nhầm vali của người khác rồi ạ.”\n“Chuyện này xảy ra thường lắm. Chị đi chuyến bay nào? Chị mô tả vali của mình được không ạ?”\n“Chuyến năm giờ chiều từ Bắc Kinh ạ. Vali màu xanh đậm, cỡ vừa, tay cầm buộc một dải ruy băng đỏ.”\nĐầu dây bên kia có tiếng lật giấy. “Chị chờ chút, mười phút trước có một ông họ Hứa gọi đến, bảo trong vali có cái áo mưa vàng mà ông mặc không vừa.”\nTiểu Hạ phì cười: “Cái đó của em ạ!”",
-      "Sáng hôm sau, họ gặp nhau ở một quán cà phê. Ông cụ mở vali ra nhìn trước tiên, thở phào: “May quá, nó vẫn còn đây.”\n“Nó quan trọng với ông lắm phải không ạ?”\n“Của con gái ông hồi nhỏ đấy. Hôm nay cháu ngoại ông lên năm, lần đầu tiên ông đến mừng sinh nhật con bé. Ông với con gái, lâu lắm rồi không nói chuyện.” Ông ngập ngừng. “Nói thật, ông cũng run lắm.”\n“Hay để cháu đi cùng ông nhé?” Tiểu Hạ nói. “Hôm nay cháu cũng chẳng có kế hoạch gì.”\nTrước cửa nhà, người con gái ôm con búp bê vào lòng trước, rồi ôm lấy cha. Tiểu Hạ tháo dải ruy băng đỏ trên vali, tặng cho cô bé chủ nhân bữa tiệc, để bé buộc tóc cho búp bê."
+      "Để nhìn là nhận ra vali của mình ngay, Tiểu Hạ buộc lên đó một dải ruy băng đỏ. Cô thấy mình thật sáng dạ, cho đến lúc mở vali ở khách sạn. Bên trong chẳng có quần áo của cô, chỉ có mấy chiếc sơ mi, một cặp kính lão, và một con búp bê cũ mặc váy xanh được bọc cẩn thận trong khăn tắm.",
+      "“Phòng đồ thất lạc sân bay xin nghe ạ.”\n“Chào anh, hình như em lấy nhầm vali của người khác mất rồi ạ.”\n“Chuyện này gặp suốt ấy mà. Chị đi chuyến nào ạ? Chị tả giúp em cái vali của chị nhé?”\n“Chuyến từ Bắc Kinh, năm giờ chiều ạ. Vali màu xanh đậm, cỡ vừa, tay cầm buộc một dải ruy băng đỏ.”\nĐầu dây bên kia có tiếng lật giấy sột soạt. “Chị chờ chút, mười phút trước có một ông họ Hứa gọi đến, bảo trong vali có cái áo mưa vàng mà ông mặc không vừa.”\nTiểu Hạ phì cười: “Áo của em đấy ạ!”",
+      "Sáng hôm sau, hai người gặp nhau ở quán cà phê. Ông cụ mở ngay vali ra xem rồi thở phào: “May quá, nó vẫn còn đây.”\n“Con búp bê này quý với ông lắm phải không ạ?”\n“Của con gái ông hồi nhỏ đấy. Hôm nay cháu ngoại ông lên năm, lần đầu tiên ông đến mừng sinh nhật con bé. Hai bố con ông lâu lắm rồi không nói chuyện.” Ông ngập ngừng. “Nói thật là ông cũng run lắm.”\n“Hay để cháu đi cùng ông nhé?” Tiểu Hạ nói. “Hôm nay cháu cũng rảnh mà.”\nCửa vừa mở, cô con gái ôm con búp bê vào lòng, rồi ôm lấy bố. Tiểu Hạ tháo dải ruy băng đỏ trên vali, tặng cho cô bé đang mừng sinh nhật để bé buộc tóc cho búp bê."
      ],
      "B2": [
-      "“Buộc cái gì đó lên thì sẽ không lấy nhầm.” Trước lúc đi, mẹ dặn Tiểu Hạ như thế. Tiểu Hạ nghe lời, buộc một dải ruy băng đỏ chót. Và giờ đây, cô ngồi trên giường khách sạn, cùng một con búp bê lạ hoắc nhìn nhau. Chiếc váy xanh của búp bê đã được vá rất nhiều lần, mũi kim nào cũng nắn nót.\nRõ ràng là có một bà mẹ nào khác cũng đã dặn y như vậy.",
-      "“Phòng đồ thất lạc xin nghe ạ.”\n“Em lấy nhầm vali, giống của em y đúc: xanh đậm, vỏ vải, buộc ruy băng đỏ.”\n“Bên trong có gì chứng minh được là của chị không ạ?”\n“Có một chiếc áo mưa màu vàng chanh, với một cuốn tiểu thuyết trinh thám, em còn chương cuối chưa đọc. Anh tuyệt đối đừng nói cho em biết ai là hung thủ nhé.”\n“Chị chờ một lát… Nửa tiếng trước ông Hứa có gọi đến. Ông bảo áo mưa vẫn nguyên vẹn, có điều hung thủ là ai thì ông đã biết rồi.”",
-      "“Xin lỗi cháu nhé,” sáng hôm sau, ông Hứa đẩy chiếc vali sang, “ông mất ngủ nên đọc hết cuốn tiểu thuyết của cháu rồi.”\n“Có phải ông làm vườn không ạ?”\n“Ông chẳng nói gì đâu nhé!” Ông cười, nhưng tay hơi run. Thì ra hôm nay là sinh nhật năm tuổi của cháu ngoại ông, mà từ sau một trận cãi nhau, ông và con gái đã ba năm không gặp mặt. Con búp bê là của con gái ông hồi nhỏ. “Ông còn chẳng biết nó có cho ông vào nhà không.”\n“Ông có muốn có người đi cùng không ạ? Cháu đợi ở bên cạnh là được.”\nÔng không phải đợi uổng công, Tiểu Hạ cũng thế. Sau tiếng chuông cửa, thoạt tiên là im lặng, rồi có ai khẽ gọi: “Bố?” Rồi một cô bé chạy ra, chỉ vào hai dải ruy băng đỏ giống hệt nhau mà hỏi: “Hai người là người một nhà ạ?”\n“Từ hôm qua,” ông Hứa nói, “thì coi như là vậy.”"
+      "“Cứ buộc cái gì đó vào là khỏi lo lấy nhầm.” Trước lúc đi, mẹ dặn Tiểu Hạ như thế. Cô nghe lời, buộc một dải ruy băng đỏ chót. Vậy mà giờ đây, cô ngồi trên giường khách sạn, mắt tròn mắt dẹt nhìn một con búp bê lạ hoắc. Chiếc váy xanh của búp bê đã vá không biết bao nhiêu lần, đường kim nào cũng nắn nót.\nRõ là ở đâu đó, có một bà mẹ khác cũng dặn con y như vậy.",
+      "“Phòng đồ thất lạc xin nghe ạ.”\n“Em lấy nhầm vali mất rồi ạ, giống của em y đúc: xanh đậm, vỏ vải, buộc ruy băng đỏ.”\n“Trong vali của chị có món gì để bên em nhận ra không ạ?”\n“Có một chiếc áo mưa màu vàng chanh, với một cuốn truyện trinh thám em đọc còn đúng chương cuối. Anh đừng có nói cho em biết ai là hung thủ đấy nhé.”\n“Chị chờ một lát… Nửa tiếng trước ông Hứa có gọi đến. Ông bảo áo mưa vẫn nguyên vẹn, còn hung thủ là ai thì ông biết mất rồi.”",
+      "“Xin lỗi cháu nhé,” sáng hôm sau, ông Hứa đẩy chiếc vali sang, “đêm qua ông mất ngủ nên đọc hết cuốn truyện của cháu rồi.”\n“Có phải ông làm vườn không ạ?”\n“Ông chẳng nói gì đâu nhé!” Ông cười, nhưng tay hơi run. Thì ra hôm nay cháu ngoại ông tròn năm tuổi, mà sau một trận cãi nhau, hai bố con ông đã ba năm không gặp. Con búp bê là của con gái ông hồi nhỏ. “Ông còn chẳng biết nó có cho ông vào nhà không nữa.”\n“Ông có muốn có người đi cùng không ạ? Cháu đứng đợi bên cạnh thôi cũng được.”\nQuả là không uổng công đợi. Chuông cửa vừa dứt, thoạt đầu im lặng, rồi có tiếng ai khẽ gọi: “Bố?” Rồi một cô bé chạy ùa ra, chỉ vào hai dải ruy băng đỏ giống hệt nhau mà hỏi: “Hai người là người một nhà ạ?”\n“Từ hôm qua đến giờ,” ông Hứa nói, “thì coi như là thế.”"
      ],
      "C1": [
-      "Mở một chiếc vali lạ cũng giống như bước vào nhà người khác mà không gõ cửa. Tiểu Hạ mở vali, thấy một con búp bê ló đầu ra từ chiếc khăn tắm nhìn mình, liền lập tức đóng lại. Một lúc sau, cô vẫn phải mở ra, vì dù sao cũng cần tìm một số điện thoại. Số điện thoại thì không thấy, chỉ thấy một tấm thiệp sinh nhật, ngoài bì đề “Tặng Hạt Mưa, mừng con năm tuổi”, bên trong lại chẳng có lấy một chữ.",
-      "“Tôi muốn trình báo một vụ tráo đồ,” cô nói trong điện thoại, “thủ phạm là tôi, nhưng không cố ý.”\n“Chị chắc là người thứ tư trong hôm nay.” Nhân viên phòng đồ thất lạc nói. “Chị mô tả hành lý giúp em ạ.”\n“Màu xanh đậm, cỡ vừa, có một cái bánh xe hay kêu. Tay cầm buộc dải ruy băng đỏ, tôi cứ tưởng chắc chắn không đụng hàng với ai.”\n“Bánh xe hay kêu, có đây rồi. Ông Hứa có nhắc riêng chuyện này, ông bảo ông đã tra dầu cho nó rồi.”",
-      "Sáng sớm hôm sau, ông Hứa ngồi trong quán cà phê, đối diện chiếc vali của mình mà trông chẳng vui.\n“Tấm thiệp để trống,” Tiểu Hạ dè dặt nói, “cháu xin lỗi, cháu chỉ định tìm địa chỉ.”\n“Ông viết ba buổi tối rồi,” ông nói, “mà chẳng viết ra được chữ nào. Một ông ngoại chưa từng ló mặt đến thì biết viết gì đây?” Ông và con gái đã ba năm không nói chuyện. Vì chuyện gì ư, kể ra thì dài, mà nói ra thì thật chẳng đáng.\nTiểu Hạ rút một cây bút. “Ông cứ viết điều đang ở trong lòng ông là được ạ.”\nÔng nghĩ rất lâu, rồi viết: Xin lỗi, ông đến muộn.\nChiều hôm ấy, trước cửa nhà, câu đó ông không cần phải nói lại nữa. Con gái ông nhìn tấm thiệp, nhìn những miếng vá trên váy búp bê, tất cả đều do chính tay ông khâu ngày nào, rồi bước sang một bên, nhường chỗ cho ông. “Bánh vẫn chưa cắt đâu,” cô nói, “bố đến vừa đúng lúc.”"
+      "Mở vali của người lạ cũng giống như vào nhà người ta mà không gõ cửa. Tiểu Hạ vừa mở ra, thấy một con búp bê thò đầu khỏi chiếc khăn tắm nhìn mình, liền đóng sập lại. Lát sau cô vẫn phải mở ra lần nữa, vì dù sao cũng phải tìm một số điện thoại. Số điện thoại thì không thấy, chỉ thấy một tấm thiệp sinh nhật, bên ngoài đề “Tặng Hạt Mưa, mừng cháu năm tuổi”, còn bên trong chẳng có lấy một chữ.",
+      "“Tôi muốn trình báo một vụ tráo vali,” cô nói qua điện thoại, “thủ phạm là tôi, nhưng tôi không cố ý.”\n“Hôm nay chắc chị là người thứ tư rồi đấy.” Nhân viên phòng đồ thất lạc nói. “Chị tả giúp em cái vali nhé.”\n“Màu xanh đậm, cỡ vừa, có một cái bánh xe hay kêu. Tay cầm buộc dải ruy băng đỏ, tôi cứ đinh ninh là không đụng hàng với ai.”\n“Bánh xe hay kêu, có đây rồi. Ông Hứa có nhắc riêng chuyện này, ông bảo ông tra dầu cho nó rồi đấy ạ.”",
+      "Sáng hôm sau, ông Hứa ngồi trong quán cà phê, trước mặt là chiếc vali của mình mà trông chẳng vui chút nào.\n“Tấm thiệp chưa viết gì ạ,” Tiểu Hạ dè dặt nói, “cháu xin lỗi, cháu chỉ định tìm địa chỉ thôi.”\n“Ông ngồi viết ba tối liền,” ông nói, “mà chẳng ra được chữ nào. Một ông ngoại chưa từng ló mặt đến thì biết viết gì đây?” Hai bố con ông đã ba năm không nói chuyện. Vì sao ư? Kể ra thì dài, mà nghĩ lại thì chẳng đáng.\nTiểu Hạ lấy ra một cây bút. “Trong lòng ông nghĩ gì thì ông cứ viết thế thôi ạ.”\nÔng nghĩ rất lâu, rồi viết: Xin lỗi cháu, ông đến muộn.\nChiều hôm ấy, trước cửa nhà, ông chẳng cần nói lại câu đó nữa. Cô con gái nhìn tấm thiệp, nhìn những miếng vá trên váy búp bê, miếng nào cũng do chính tay ông khâu ngày trước, rồi bước sang một bên nhường lối. “Bánh vẫn chưa cắt đâu,” cô nói, “bố đến vừa kịp đấy.”"
      ],
      "C2": [
-      "Hai dải ruy băng, dải nào cũng đỏ, người buộc nào cũng chắc mẩm rằng sẽ không đời nào nhầm với ai. Số phận vốn có khiếu hài hước, chỉ là nó cười không ra tiếng. Mãi đến khi nắp vali bật mở trong phòng khách sạn, Tiểu Hạ tìm chiếc áo mưa vàng mà lại thấy một con búp bê, khăn tắm kéo lên tận cằm, như một người đi xa nhà ngủ không ngon giấc.\nBên cạnh là một tấm thiệp sinh nhật. Thiệp của người khác thì không nên xem. Có điều trong tấm này vốn chẳng có gì để xem, và điều đó gần như còn khiến người ta xót xa hơn.",
-      "“Tôi thiếu mất một cái vali, và thừa ra một cái vali.” Cô báo với sân bay.\n“Khéo quá,” một giọng nói mệt mỏi mà hiền hòa đáp, “chỗ chúng tôi có một ông, tình cảnh vừa đúng ngược lại. Phiền chị tả sơ qua cái của chị được không?”\n“Màu xanh, buộc ruy băng. Lúc kéo đi thì nó hơi thiếu bình tĩnh.”\n“Còn cái chị đang giữ thì sao ạ?”\nTiểu Hạ nhìn con búp bê. Trên váy có cả thảy mười một chỗ vá, mỗi chỗ một màu xanh khác. “Anh nhắn với ông ấy,” cô nói, “là nó vẫn khỏe.”",
-      "“Toàn là ông khâu đấy.” Sáng hôm sau, ông Hứa nói, như thể ông còn nợ ai một lời giải thích. “Nó chơi rách một lỗ, ông lại vá một lỗ. Về sau nó không chơi nữa, rồi về sau nữa, nó không gọi điện nữa. Chuyện sau thì ông cũng không phải là không có phần trách nhiệm.” Ông xoay chén trà nửa vòng trên đĩa. “Còn hôm nay, có một đứa trẻ tròn năm tuổi, nó chỉ biết ông ngoại nó tên là gì.”\n“Sao tấm thiệp lại để trống ạ?”\n“Vì những lời đáng viết, đều muộn quá rồi.”\nTiểu Hạ nghĩ đến chiếc vali của mình, nó cũng đến muộn trọn một đêm, vậy mà bây giờ cô đã chẳng bận lòng chút nào. “Đến muộn, thì cũng là đến rồi ạ.” Cô nói.\nÔng đặt bút, chỉ hết chừng thời gian viết một câu. Lúc ông đi, con búp bê ngồi ngay ngắn trên cánh tay ông, ngoái nhìn lại qua vai, cổ tay buộc hai dải ruy băng đỏ, thắt nút chết."
+      "Hai dải ruy băng, dải nào cũng đỏ, và cả hai người buộc đều chắc mẩm rằng có nhầm cũng chẳng nhầm được. Số phận vốn có khiếu hài hước, chỉ có điều nó cười không ra tiếng. Mãi đến lúc mở vali trong phòng khách sạn, định tìm chiếc áo mưa vàng, Tiểu Hạ mới thấy một con búp bê, khăn tắm kéo lên tận cằm, như người xa nhà ngủ chẳng yên giấc.\nBên cạnh là một tấm thiệp sinh nhật. Thiệp của người khác thì không nên xem. Có điều tấm này vốn chẳng có gì để xem, và thế lại càng khiến người ta xót xa.",
+      "“Tôi mất một cái vali, và thừa ra một cái vali.” Cô báo với sân bay.\n“Khéo thế,” một giọng nói mệt mỏi mà hiền hòa đáp, “bên em có một ông, tình cảnh y hệt như chị. Chị tả qua cái của chị giúp em được không ạ?”\n“Màu xanh, buộc ruy băng. Kéo đi thì nó hơi ồn ào.”\n“Còn cái chị đang giữ thì sao ạ?”\nTiểu Hạ nhìn con búp bê. Chiếc váy có cả thảy mười một miếng vá, mỗi miếng một màu xanh khác nhau. “Anh nhắn giúp với ông ấy,” cô nói, “là nó vẫn khỏe.”",
+      "“Toàn là ông khâu đấy.” Sáng hôm sau, ông Hứa nói, cứ như đang nợ ai một lời giải thích. “Con bé chơi rách chỗ nào, ông vá chỗ ấy. Rồi nó lớn, không chơi nữa, rồi lâu dần nó cũng không gọi điện nữa. Chuyện sau thì ông cũng có phần lỗi.” Ông xoay nhẹ chén trà trên đĩa. “Hôm nay có một đứa bé tròn năm tuổi, mà nó chỉ biết mỗi cái tên của ông ngoại.”\n“Sao ông để trống tấm thiệp ạ?”\n“Vì những lời đáng viết thì đều muộn mất rồi.”\nTiểu Hạ nghĩ đến chiếc vali của mình. Nó cũng đến muộn cả một đêm, vậy mà giờ cô chẳng còn bận lòng chút nào. “Muộn thì vẫn là đến mà ông.” Cô nói.\nÔng đặt bút, chỉ một loáng, vừa đủ viết một câu. Lúc ông đi, con búp bê ngồi ngay ngắn trên cánh tay ông, ngoái lại nhìn qua vai, cổ tay buộc hai dải ruy băng đỏ, thắt nút thật chặt."
      ]
     },
     "phrases": [
      [
       "我 不小心 拿 错 了 行李箱 。",
-      "Tôi sơ ý lấy nhầm vali."
+      "Tôi sơ ý lấy nhầm vali mất rồi."
      ],
      [
       "您 的 行李箱 是 什么 样子 的 ？",
@@ -2356,7 +2356,7 @@ LS.STORIES.push(...[
      ],
      [
       "深蓝色 的 ， 不 大 也 不 小 。",
-      "Màu xanh đậm, không to cũng không nhỏ."
+      "Màu xanh đậm, cỡ vừa vừa."
      ],
      [
       "您 坐 的 是 哪个 航班 ？",
@@ -2364,11 +2364,11 @@ LS.STORIES.push(...[
      ],
      [
       "请 等 一下 。",
-      "Xin chờ một chút."
+      "Anh/chị chờ một chút nhé."
      ],
      [
       "要 不要 一起 去 ？",
-      "Có muốn đi cùng không?"
+      "Đi cùng nhé?"
      ]
     ],
     "questions": {
@@ -2385,7 +2385,7 @@ LS.STORIES.push(...[
       },
       {
        "q": "娃娃是给谁的？",
-       "vi": "Con búp bê là cho ai?",
+       "vi": "Con búp bê để tặng ai?",
        "options": [
         "许爷爷的外孙女",
         "小夏的妈妈",
@@ -2397,7 +2397,7 @@ LS.STORIES.push(...[
      "B": [
       {
        "q": "你拿错了行李箱，打电话怎么说？",
-       "vi": "Lấy nhầm vali, bạn gọi điện nói gì?",
+       "vi": "Lấy nhầm vali, bạn gọi điện báo thế nào?",
        "options": [
         "我想买一个行李箱。",
         "您好，我不小心拿错了行李箱。",
@@ -2407,7 +2407,7 @@ LS.STORIES.push(...[
       },
       {
        "q": "“能描述一下您的行李箱吗？”是想知道什么？",
-       "vi": "“能描述一下您的行李箱吗？” muốn biết điều gì?",
+       "vi": "Hỏi “能描述一下您的行李箱吗？” là muốn biết điều gì?",
        "options": [
         "行李箱是什么样子的",
         "行李箱多少钱",
@@ -2500,34 +2500,34 @@ LS.STORIES.push(...[
     },
     "vi": {
      "A1": [
-      "Mười giờ tối, Tiểu Ngải lên tàu.\n“Chào anh, đây có phải toa số mười hai không ạ?”\n“Đúng rồi. Bạn đi đâu?” một chàng trai hỏi.\n“Mình đi ngắm biển. Còn bạn?”\n“Mình cũng đến đó, đi làm. Mình tên Tiểu Khải.”",
-      "Một cô lấy ra rất nhiều quýt.\n“Ăn đi, cô tự trồng đấy.”\n“Cháu cảm ơn cô! Ngọt quá!”\n“Cô họ Trần, cô đi thăm em gái.”\nHọ trò chuyện, ăn quýt. Bên ngoài tối đen.",
-      "Buổi sáng, dì Trần nói: “Tiểu Ngải, nhìn kìa!”\nNgoài cửa sổ là biển! Vừa rộng vừa xanh.\n“Đẹp quá!” Tiểu Ngải nói.\nTàu đến nơi rồi.\n“Thượng lộ bình an nhé!”\n“Tạm biệt, chúc mọi người may mắn!”"
+      "Mười giờ tối, Tiểu Ngải lên tàu.\n“Chào bạn, đây có phải toa mười hai không?”\n“Đúng rồi. Bạn đi đâu thế?” một chàng trai hỏi.\n“Mình đi ngắm biển. Còn bạn?”\n“Mình cũng ra đó, nhưng là đi làm. Mình tên Tiểu Khải.”",
+      "Dì ngồi đối diện lấy ra bao nhiêu là quýt.\n“Ăn đi các cháu, dì tự trồng đấy.”\n“Cháu cảm ơn dì! Quýt ngọt quá ạ!”\n“Dì họ Trần, dì đi thăm em gái.”\nBa người vừa ăn quýt vừa trò chuyện. Ngoài cửa sổ, trời tối đen.",
+      "Sáng ra, dì Trần gọi: “Tiểu Ngải, nhìn kìa cháu!”\nNgoài cửa sổ là biển! Biển rộng mênh mông, xanh biếc.\n“Đẹp quá!” Tiểu Ngải reo lên.\nTàu đến ga rồi.\n“Các cháu đi mạnh khỏe nhé!”\n“Tạm biệt, chúc dì và bạn may mắn!”"
      ],
      "A2": [
-      "Tiểu Ngải chưa từng thấy biển. Tối thứ Sáu, cô mua một tấm vé tàu. Mười giờ mười bốn phút, tàu sắp chạy, cô chạy vội lên.\n“Xin lỗi, chỗ này có ai ngồi chưa ạ?”\n“Chưa có ai, bạn ngồi đi!” Một chàng trai giúp cô cất túi.\n“Cảm ơn bạn! Đây là toa mười hai đúng không?”\n“Đúng rồi. Bạn đi đâu thế?”\n“Đến ga cuối. Mình muốn ngắm biển.”",
-      "Đối diện là một cô lớn tuổi, trên đùi đặt một túi quýt to.\n“Ăn một quả nhé? Nhà cô tự trồng đấy.”\n“Cháu cảm ơn cô, thơm quá! Cô cũng đi du lịch ạ?”\n“Cô đi thăm em gái. Chị em cô mười năm rồi không nói chuyện.” Dì Trần nhìn túi quýt. “Cô hơi hồi hộp.”\n“Cháu cũng hồi hộp,” Tiểu Khải nói, “mai là ngày đầu tiên cháu đi làm, trên một con tàu.”\nCả ba cùng cười, chia nhau ăn quýt.",
-      "“Mình mở cửa sổ một chút được không?” Tiểu Ngải hỏi.\n“Mở đi, không sao đâu.”\nSáu giờ sáng, dì Trần gọi cô dậy: “Tiểu Ngải, nhìn này!”\nMặt trời vừa mới mọc, biển lấp lánh ánh vàng. Tiểu Ngải ngắm rất lâu, không nói gì.\n“Chúc cô và em gái mọi điều tốt đẹp ạ!” lúc xuống tàu, cô nói.\n“Chúc cháu thuận buồm xuôi gió, cháu gái.”"
+      "Tiểu Ngải chưa thấy biển bao giờ. Tối thứ Sáu, cô mua một tấm vé tàu. Mười giờ mười bốn phút, tàu sắp chạy, cô vội nhảy lên.\n“Xin lỗi, chỗ này có ai ngồi chưa?”\n“Chưa, bạn ngồi đi!” Một chàng trai cất túi giúp cô.\n“Cảm ơn bạn nhé! Đây là toa mười hai đúng không?”\n“Đúng rồi. Bạn đi đâu thế?”\n“Mình đi đến ga cuối. Mình muốn ngắm biển.”",
+      "Ngồi đối diện là một dì lớn tuổi, trên đùi đặt một túi quýt to.\n“Ăn một quả nhé cháu? Nhà dì tự trồng đấy.”\n“Cháu cảm ơn dì, thơm quá ạ! Dì cũng đi du lịch ạ?”\n“Dì đi thăm em gái. Hai chị em dì mười năm rồi không nói chuyện với nhau.” Dì Trần nhìn túi quýt. “Dì cũng hơi hồi hộp.”\n“Cháu cũng thế,” Tiểu Khải nói, “mai là ngày đầu tiên cháu đi làm, mà lại làm trên tàu biển.”\nCả ba cùng cười, chia nhau quýt ăn.",
+      "“Mình mở cửa sổ một chút được không ạ?” Tiểu Ngải hỏi.\n“Cứ mở đi, không sao đâu.”\nSáu giờ sáng, dì Trần gọi cô dậy: “Tiểu Ngải, nhìn này cháu!”\nMặt trời vừa mọc, mặt biển lấp lánh ánh vàng. Tiểu Ngải ngắm mãi, chẳng nói nên lời.\n“Cháu chúc hai chị em dì mọi điều tốt lành ạ!” lúc xuống tàu, cô nói.\n“Cháu đi đường bình an nhé, cô bé.”"
      ],
      "B1": [
-      "Chuyến tàu đêm rời sân ga số bảy lúc mười giờ mười bốn phút, còn Tiểu Ngải chạy đến lúc mười giờ mười ba. Cô thở không ra hơi, kéo cửa khoang tàu.\n“Xin lỗi, hình như số bốn mươi lăm là chỗ của mình. Đây là toa mười hai phải không ạ?”\n“Đúng rồi. Để mình cất ba lô giúp bạn.” Một chàng trai nói.\nĐối diện là một cô lớn tuổi, trên đùi đặt một cái túi, to đến mức như muốn tiếp tế cho cả một trường mẫu giáo.",
-      "Ngoài cửa sổ, ánh đèn thành phố thưa dần. Ba người lịch sự chẳng ai nhìn ai, cho đến khi cô lớn tuổi bóc một quả quýt, mùi thơm tức thì tràn ngập cả khoang.\n“Nào, nếm thử đi, nhà cô tự trồng đấy.”\n“Cô chu đáo quá! Cô đi du lịch ạ?”\n“Cô đi thăm em gái. Mười năm trước, chỉ vì một cây quýt mà hai chị em cạch mặt nhau.” Cô nhìn cái túi. “Cô nghĩ bụng, mang cho nó một ít.”\nHôm sau Tiểu Khải phải đến nhận việc trên một con tàu, thế mà ngay cả bơi cậu cũng không rành.\n“Còn bạn?” cậu hỏi Tiểu Ngải.\n“Mình ba mươi tuổi rồi mà chưa thấy biển bao giờ.” Cô nói. “Hôm nay tan làm là mình lên tàu luôn.”",
-      "Gần một giờ, họ tắt đèn. “Mình mở hé cửa sổ, bạn có phiền không?” Tiểu Ngải hỏi nhỏ.\n“Không phiền đâu.” Tiểu Khải đáp trong cơn ngái ngủ.\nHơn sáu giờ sáng, có ai vỗ vai cô: “Cháu ơi, dậy đi, đến rồi.”\nBiển ở ngay đó, như thể đã đợi cô suốt cả đêm. Không ai nói gì. Rồi tàu dừng, họ chúc nhau: chúc cho người em gái, cho con tàu, cho biển.\n“Biết đâu lúc về lại gặp nhau đấy.” Tiểu Khải nói.\nTiểu Ngải ngửi tay mình, có mùi quýt. Và bây giờ, còn thêm một chút xíu mùi của biển."
+      "Chuyến tàu đêm rời sân ga số bảy lúc mười giờ mười bốn phút, còn Tiểu Ngải chạy đến lúc mười giờ mười ba. Cô kéo cửa khoang tàu, thở không ra hơi.\n“Xin lỗi, hình như số bốn mươi lăm là chỗ của mình. Đây là toa mười hai đúng không ạ?”\n“Đúng rồi. Để mình cất ba lô giúp bạn nhé.” Một chàng trai nói.\nNgồi đối diện là một dì lớn tuổi, trên đùi đặt một cái túi to đùng, cứ như sắp tiếp tế cho cả một trường mẫu giáo.",
+      "Ngoài cửa sổ, ánh đèn thành phố thưa dần. Cả ba giữ ý chẳng ai nhìn ai, cho đến khi dì lớn tuổi bóc một quả quýt, mùi thơm lập tức tỏa khắp khoang.\n“Nào, các cháu ăn thử đi, nhà dì tự trồng đấy.”\n“Dì chu đáo quá ạ! Dì đi du lịch ạ?”\n“Dì đi thăm em gái. Mười năm trước, chỉ vì một cây quýt mà hai chị em dì cạch mặt nhau.” Dì nhìn cái túi. “Dì nghĩ bụng, thôi thì mang cho nó một ít.”\nHôm sau Tiểu Khải phải lên nhận việc trên một con tàu, thế mà đến bơi cậu cũng chẳng rành.\n“Còn bạn thì sao?” cậu hỏi Tiểu Ngải.\n“Mình ba mươi tuổi rồi mà chưa thấy biển bao giờ.” Cô nói. “Hôm nay tan làm là mình lên tàu luôn.”",
+      "Gần một giờ sáng, họ tắt đèn. “Mình mở hé cửa sổ, bạn có phiền không?” Tiểu Ngải hỏi nhỏ.\n“Không đâu.” Tiểu Khải ngái ngủ đáp.\nHơn sáu giờ sáng, có ai vỗ nhẹ vai cô: “Dậy đi cháu, đến nơi rồi.”\nBiển ở ngay kia, như đã đợi cô suốt cả đêm. Chẳng ai nói gì. Rồi tàu dừng, họ chúc nhau thật nhiều: chúc cho cô em gái, cho con tàu, và cho biển.\n“Biết đâu lúc về mình lại gặp nhau đấy.” Tiểu Khải nói.\nTiểu Ngải đưa tay lên ngửi, tay cô thơm mùi quýt. Mà giờ còn thoang thoảng cả mùi biển nữa."
      ],
      "B2": [
-      "Có những quyết định phải nghĩ mấy tuần mới ra, lại có những quyết định bật ra lúc sáu giờ chiều thứ Sáu, trên đường tan làm. Tiểu Ngải không về nhà mà ra ga tàu. Bốn tiếng sau, cô đứng trong toa mười hai, tay nắm chặt một tấm vé giường nằm, ngoài cục sạc và một chiếc áo len ra thì chẳng mang theo gì.\n“Ở đây còn chỗ trống phải không ạ?”\n“Còn, còn, mời vào.” Tiểu Khải đẩy vali của mình vào trong. “Chị cũng đi đến ga cuối ạ?”\n“Vâng. Ở đó nhìn thấy biển thật chứ?”\n“Hy vọng là vậy. Không thì công việc trên tàu của em gay go rồi.”",
-      "Qua mấy ga đầu, họ nói chuyện thời tiết. Qua thêm mấy ga nữa, dì Trần ở giường dưới bắt đầu chia quýt, không khí liền khác hẳn.\n“Ngọt quá! Cô mua ở đâu thế ạ?”\n“Cái này không mua được đâu. Hái từ chính cái cây đã khiến chị em cô mười năm không nói chuyện đấy.” Cô lấy một ngón tay quệt giọt nước quýt trên bàn. “Kể ra thật xấu hổ, hai bà già, chỉ vì mấy quả quýt.”\n“Vậy giờ cô đi làm hòa với em ạ?”\n“Giờ thì cô chỉ mang quýt đến thôi. Còn làm hòa, phải xem nó có mở cửa cho cô không.”",
-      "“Hai người có phiền nếu cháu mở cửa sổ không ạ?” nửa đêm Tiểu Ngải hỏi. “Cháu muốn biết đã ngửi thấy được chưa.”\n“Mở đi,” có tiếng nói từ giường dưới, “cô cũng muốn biết.”\nVẫn chưa ngửi thấy gì. Nhưng chẳng ai đóng cửa sổ lại.\nVừa qua sáu giờ, ba người khoác chăn, chen nhau bên cửa sổ, nhìn mặt trời nhô lên khỏi mặt nước. Họ quen nhau mới có tám tiếng, mà như thể đã cùng nhau trải qua rất nhiều buổi sáng.\nTrên sân ga, một bà cụ đang kiễng chân tìm ai đó. Dì Trần hít một hơi thật sâu, nắm chặt cái túi.\n“Cô đi nhanh lên,” Tiểu Khải nói khẽ, “quýt ăn lúc còn tươi là ngon nhất.”"
+      "Có những quyết định phải nghĩ mấy tuần mới ra, lại có những quyết định bật ra lúc sáu giờ chiều thứ Sáu, trên đường tan làm. Tiểu Ngải không về nhà mà ra thẳng ga tàu. Bốn tiếng sau, cô đứng trong toa mười hai, tay nắm chặt tấm vé giường nằm, trong người chỉ có cục sạc và một chiếc áo len.\n“Ở đây còn chỗ phải không ạ?”\n“Còn, còn, chị vào đi.” Tiểu Khải đẩy vali của mình vào trong. “Chị cũng đi đến ga cuối ạ?”\n“Ừ. Ở đó thấy được biển thật chứ em?”\n“Mong là thế ạ. Không thì công việc trên tàu của em gay go rồi.”",
+      "Mấy ga đầu, họ nói chuyện thời tiết. Thêm vài ga nữa, dì Trần ở giường dưới bắt đầu chia quýt, thế là không khí khác hẳn.\n“Ngọt quá! Dì mua ở đâu thế ạ?”\n“Cái này thì mua đâu ra. Hái từ chính cái cây đã khiến hai chị em dì mười năm không nói chuyện đấy.” Dì lấy ngón tay quệt giọt nước quýt trên bàn. “Kể ra cũng xấu hổ, hai bà già mà chỉ vì mấy quả quýt.”\n“Vậy giờ dì đi làm hòa ạ?”\n“Giờ thì dì chỉ mang quýt đến thôi. Còn làm hòa hay không thì phải xem nó có mở cửa cho dì không đã.”",
+      "“Cháu mở cửa sổ được không ạ?” nửa đêm Tiểu Ngải hỏi. “Cháu muốn xem đã ngửi thấy mùi biển chưa.”\n“Mở đi cháu,” có tiếng nói từ giường dưới, “dì cũng muốn biết.”\nVẫn chưa thấy gì. Nhưng chẳng ai đóng cửa sổ lại.\nVừa qua sáu giờ, ba người trùm chăn chen nhau bên cửa sổ, ngắm mặt trời nhô lên khỏi mặt nước. Họ quen nhau mới tám tiếng, mà cứ như đã cùng nhau đón biết bao buổi sáng.\nTrên sân ga, một bà cụ đang kiễng chân tìm ai đó. Dì Trần hít một hơi thật sâu, nắm chặt cái túi.\n“Dì đi nhanh đi,” Tiểu Khải nói khẽ, “quýt phải ăn lúc còn tươi mới ngon.”"
      ],
      "C1": [
-      "Người ta đến tuổi ba mươi thì thế nào cũng có vài chuyện ngại nói ra. Với Tiểu Ngải, đó là: cô chưa từng thấy biển. Trước thì không có dịp, sau thì không có thời gian, rồi sau nữa thì cô sợ mình sẽ thất vọng. Tối thứ Sáu này, cuối cùng cô cũng nghĩ đến phát chán, bèn mua luôn một tấm vé tàu đêm.\n“Xin lỗi, tôi đang tìm giường dưới số bốn mươi lăm.”\n“Chúc mừng chị, chị tìm thấy rồi đấy.” Chàng trai đối diện đứng lên, suýt nữa thì cụng đầu. “Em là Tiểu Khải. Em xin tuyên bố trước là em không ngáy, ít ra chưa có ai khiếu nại.”\nNgười phụ nữ lớn tuổi bên cửa sổ mỉm cười: “Ba người mình thì thế nào cũng phải có một người ngáy. Vậy để cô nhận cho.”",
-      "Cũng như lệ thường trong những khoang tàu, lúc đầu ai cũng rất chừng mực, và chẳng ai nói thật.\n“Đi du lịch à?” “Đi công tác.” “Đi thăm họ hàng.”\nRồi dì Trần bóc một quả quýt. Mùi thơm ấy thì không cách nào vờ như không ngửi thấy, nó băng qua đầu gối, băng qua hành lý, băng qua cả “công tác” lẫn “thăm họ hàng”. Nửa tiếng sau, Tiểu Ngải đã biết ngày mai Tiểu Khải phải lên một chiếc tàu hàng và trong lòng sợ muốn chết; cũng biết rằng hai chị em có thể vì một cái cây mọc giữa hai khoảnh sân mà cãi nhau đến mười năm không nói một lời.\n“Rồi sao cô lại quyết định đi ạ?”\n“Năm nay cây sai quả quá,” dì Trần nói, “một mình cô ăn không hết.”",
-      "Đêm ngắn, toa tàu cứ lắc lư mãi. Có lúc Tiểu Ngải tỉnh giấc, cửa sổ đang mở, bên ngoài trời vẫn tối, nhưng trong không khí đã có một thứ gì đó, cô chưa từng ngửi thấy bao giờ mà nhận ra ngay lập tức.\n“Chị đoán nó to cỡ nào?” Tiểu Khải hỏi trong bóng tối.\n“Chắc là đủ to.” Cô đáp.\nSáu giờ sáng, nó đến thật, chẳng hề báo trước, ngay giữa hai nhà kho, một mảng xanh lấp lánh. Tiểu Ngải chờ cơn thất vọng, nhưng thất vọng không đến.\nXuống tàu rồi, họ còn đứng lại một lúc, như thể không nỡ đánh rơi mất cái đêm này.\n“Cô cho cháu gửi lời thăm em gái cô nhé.” Tiểu Ngải nói.\n“Cháu tự nói với nó đi,” dì Trần hất cằm về phía cuối sân ga, giọng hơi run, “cái người tay cũng xách một túi quýt kia kìa, là nó đấy.”"
+      "Đến tuổi ba mươi, ai mà chẳng có vài chuyện ngại nói ra. Với Tiểu Ngải, đó là chuyện cô chưa thấy biển bao giờ. Hồi trước thì không có dịp, sau thì không có thời gian, rồi sau nữa thì cô sợ mình thất vọng. Tối thứ Sáu này, nghĩ mãi đến phát chán, cô mua luôn một tấm vé tàu đêm.\n“Xin lỗi, cho tôi hỏi giường dưới số bốn mươi lăm ở đâu ạ?”\n“Chúc mừng chị, chị tìm thấy rồi đấy.” Chàng trai đối diện đứng dậy, suýt cụng đầu. “Em là Tiểu Khải. Em xin tuyên bố trước là em không ngáy, ít ra thì chưa ai phàn nàn.”\nDì lớn tuổi bên cửa sổ mỉm cười: “Ba người thì thế nào chẳng có một người ngáy. Thôi để dì nhận cho.”",
+      "Cũng như mọi khoang tàu khác, lúc đầu ai cũng giữ ý, và chẳng ai nói thật.\n“Đi du lịch à?” “Đi công tác.” “Đi thăm họ hàng.”\nRồi dì Trần bóc một quả quýt. Mùi thơm ấy thì chẳng ai vờ như không thấy được, nó len qua đầu gối, qua hành lý, qua cả “công tác” lẫn “thăm họ hàng”. Nửa tiếng sau, Tiểu Ngải đã biết ngày mai Tiểu Khải phải lên một chiếc tàu hàng và đang sợ muốn chết; cũng biết hai chị em ruột có thể chỉ vì một cái cây mọc giữa hai khoảnh sân mà mười năm không nhìn mặt nhau.\n“Thế sao giờ dì lại quyết định đi ạ?”\n“Năm nay cây sai quả quá,” dì Trần nói, “một mình dì ăn không hết.”",
+      "Đêm ngắn, toa tàu cứ lắc lư mãi. Có lúc Tiểu Ngải tỉnh giấc, thấy cửa sổ đang mở, ngoài trời vẫn tối, nhưng trong gió đã có một mùi gì đó, cô chưa ngửi thấy bao giờ mà nhận ra ngay.\n“Chị đoán xem biển to cỡ nào?” Tiểu Khải hỏi trong bóng tối.\n“Chắc là đủ to rồi.” Cô đáp.\nSáu giờ sáng, biển đến thật, chẳng báo trước tiếng nào, ngay giữa hai nhà kho, một mảng xanh lấp lánh. Tiểu Ngải chờ xem mình có thất vọng không, nhưng chẳng thấy thất vọng đâu cả.\nXuống tàu rồi, ba người còn nấn ná đứng lại, như thể chẳng nỡ để đêm ấy trôi mất.\n“Dì cho cháu gửi lời chào em gái dì nhé.” Tiểu Ngải nói.\n“Cháu tự chào nó đi,” dì Trần hất cằm về phía cuối sân ga, giọng hơi run, “cái người cũng xách một túi quýt đằng kia, nó đấy.”"
      ],
      "C2": [
-      "Giờ này mà còn đứng ở sân ga số bảy thì nếu không phải người muốn đi cũng là người buộc phải đi, Tiểu Ngải chẳng nói được mình thuộc loại nào. Lúc cô mua tấm vé này, nó giống như có những câu tự mình tuột ra khỏi miệng. Mười giờ mười bốn phút, một chiều, ra biển.\n“Chỗ này có ai chưa ạ?”\nĐó là câu nói xưa nhất trên những chuyến tàu, và cũng như bao lần, lời vừa dứt, thế giới lại nhích vào gần nhau thêm một chút. Một chàng trai thu chân lại. Một người phụ nữ lớn tuổi nhấc cái túi giấy khỏi giường, tay nhẹ đến mức như thể bên trong có gì đang ngủ.\n“Quýt đấy,” cô nói, “chúng nó không chịu được xóc. Mà kể ra thì cô cũng vậy.”",
-      "Màn đêm áp vào mặt kính, và khoang tàu dần trở thành thứ phòng mà trong đó người ta có thể nói ra vài điều, bởi đến sáng, có thể để chúng lại đấy.\n“Cháu sắp đi làm trên tàu biển,” Tiểu Khải nói, “mà cháu không biết bơi. Ngoài hai người ra, chẳng ai biết cả.”\n“Biển biết,” dì Trần nói, “nhưng nó chẳng để tâm đâu.” Cô kể về cây quýt, không lệch chút nào, mọc đúng ngay ranh giới hai nhà, rễ thì ở bên cô, quả thì ở bên em gái. Mười năm rồi, hai chị em cứ tranh cãi xem rốt cuộc ai lợi dụng ai. “Còn cháu? Cháu không mang hành lý. Người đi xa mà không mang hành lý, hoặc là không định ở lâu, hoặc là không định quay về.”\nTiểu Ngải nhìn gương mặt mình trong ô kính đen, từng hàng cây đang chạy qua gương mặt ấy. “Cháu muốn xem có biển thật không.” Cô nói. “Cứ nghe người ta nhắc đến nó mãi.”",
-      "Có thật. Sáu giờ chín phút, nó nằm sau một triền đất, ửng hồng, ra cái vẻ ai đến cũng mặc, bận bịu với việc của riêng mình, bận đến nỗi Tiểu Ngải không nhịn được cười. Những nỗi phiền muộn cô định ném xuống đó, xem ra nó đã nếm trải cả từ lâu rồi.\n“Sao rồi chị?” Tiểu Khải hỏi, mặt mày xanh lét, ra dáng liều một phen.\n“Là thật.” Tiểu Ngải nói.\nTrên sân ga có một người phụ nữ đang đợi, cũng xách một túi giấy, nhỏ hơn cái của chị một chút, tôi nói cái túi chứ không phải người, và bên trong cũng là quýt. Hai chị em nhìn nhau trước, rồi nhìn thứ người kia mang đến, rồi cười đến đứng không vững, đành ngồi xuống ghế băng, dưới nắng, sát vào nhau, rễ một bên, quả một bên.\nTiểu Ngải mua một tấm vé về. Vé buổi tối, không phải vé đi ngay."
+      "Giờ này mà còn đứng ở sân ga số bảy thì không phải người muốn đi, cũng là người buộc phải đi. Tiểu Ngải chẳng biết mình thuộc loại nào. Cô mua tấm vé này cũng giống như khi người ta lỡ miệng nói ra một câu. Mười giờ mười bốn phút, một chiều, ra biển.\n“Chỗ này có ai ngồi chưa ạ?”\nĐó là câu nói xưa nhất trên những chuyến tàu, và lần nào cũng thế, lời vừa dứt, người ta lại xích gần nhau thêm một chút. Một chàng trai thu chân lại. Một dì lớn tuổi nhấc cái túi giấy khỏi giường, nhẹ tay như thể có gì đang ngủ trong đó.\n“Quýt đấy,” dì nói, “chúng nó không chịu được xóc. Mà nói thật thì dì cũng vậy.”",
+      "Đêm áp sát vào mặt kính, và khoang tàu dần trở thành một căn phòng nơi người ta dám nói ra vài điều, vì đến sáng là có thể bỏ chúng lại đó.\n“Cháu sắp đi làm trên tàu biển,” Tiểu Khải nói, “mà cháu không biết bơi. Chuyện này cháu mới kể cho dì với chị đấy.”\n“Biển thì biết,” dì Trần nói, “nhưng nó chẳng để bụng đâu.” Dì kể về cây quýt mọc đúng ngay ranh giới hai nhà, rễ ở bên dì mà quả lại ở bên cô em. Mười năm nay, hai chị em cứ cãi nhau xem rốt cuộc ai lợi dụng ai. “Còn cháu? Cháu chẳng mang hành lý gì cả. Đi xa mà không mang hành lý thì một là không định ở lâu, hai là không định quay về.”\nTiểu Ngải nhìn gương mặt mình trong ô kính tối đen, từng hàng cây đang lướt qua trên đó. “Cháu muốn xem có biển thật không.” Cô nói. “Cháu cứ nghe người ta nhắc mãi.”",
+      "Có thật. Sáu giờ chín phút, nó nằm sau một triền đất, ửng hồng, ai đến cũng mặc, cứ bận bịu với việc của mình, bận đến nỗi Tiểu Ngải phì cười. Những nỗi phiền muộn cô định ném xuống đó, chắc nó đã nếm đủ cả từ lâu rồi.\n“Sao rồi chị?” Tiểu Khải hỏi, mặt xanh lét, trông như sắp ra trận.\n“Có thật.” Tiểu Ngải nói.\nTrên sân ga có một người phụ nữ đang đợi, cũng xách một túi giấy, nhỏ hơn của chị mình một chút (cái túi ấy, chứ không phải người), và bên trong cũng là quýt. Hai chị em nhìn nhau, rồi nhìn thứ người kia mang đến, rồi cười đến đứng không vững, đành ngồi xuống ghế băng, dưới nắng, sát vào nhau, rễ một bên, quả một bên.\nTiểu Ngải mua vé về. Vé chuyến tối, chứ không phải chuyến sắp chạy."
      ]
     },
     "phrases": [
@@ -2545,11 +2545,11 @@ LS.STORIES.push(...[
      ],
      [
       "来 一 个 吧 ？ 自己 家 种 的 。",
-      "Ăn một quả nhé? Nhà trồng đấy."
+      "Ăn một quả nhé? Nhà tôi tự trồng đấy."
      ],
      [
       "你 介意 我 开 窗 吗 ？",
-      "Tôi mở cửa sổ có phiền bạn không?"
+      "Tôi mở cửa sổ được không?"
      ],
      [
       "祝 你 好运 ！",
@@ -2557,7 +2557,7 @@ LS.STORIES.push(...[
      ],
      [
       "一路平安 ！",
-      "Thượng lộ bình an!"
+      "Đi đường bình an nhé!"
      ]
     ],
     "questions": {
@@ -2586,7 +2586,7 @@ LS.STORIES.push(...[
      "B": [
       {
        "q": "在火车上，怎么问座位？",
-       "vi": "Trên tàu, hỏi chỗ ngồi thế nào?",
+       "vi": "Trên tàu, muốn hỏi chỗ đã có ai ngồi chưa thì nói thế nào?",
        "options": [
         "您贵姓？",
         "不好意思，这个座位有人吗？",
@@ -2596,7 +2596,7 @@ LS.STORIES.push(...[
       },
       {
        "q": "“你介意我开窗吗？”，怎么回答？",
-       "vi": "“你介意我开窗吗？”, trả lời thế nào?",
+       "vi": "Có người hỏi “你介意我开窗吗？”, bạn trả lời thế nào?",
        "options": [
         "不介意，开吧。",
         "我三十岁。",
@@ -2618,7 +2618,7 @@ LS.STORIES.push(...[
       },
       {
        "q": "夜车上，陌生人为什么愿意说心里话？",
-       "vi": "Vì sao trên tàu đêm người lạ lại chịu nói lời gan ruột?",
+       "vi": "Vì sao trên chuyến tàu đêm, người lạ lại dễ trải lòng với nhau?",
        "options": [
         "他们以前就认识",
         "列车员让他们说的",
@@ -2689,34 +2689,34 @@ LS.STORIES.push(...[
     },
     "vi": {
      "A1": [
-      "A Minh và Tiểu Vĩ du lịch ở một thị trấn cổ. A Minh có một tấm bản đồ.\n“Mình đi xem lầu thành cổ trước nhé!” A Minh nói.\n“Được! Rồi đi ăn. Tớ đói rồi.”\nHọ đi mãi, đi mãi, nhưng lầu thành ở đâu?",
-      "“Tớ thấy mình đi nhầm rồi.” Tiểu Vĩ nói.\nHọ bước vào một tiệm bánh.\n“Cho cháu hỏi, lầu thành ở đâu ạ?”\nBà chủ nhìn bản đồ rồi cười: “Cháu cầm ngược bản đồ rồi!”",
-      "Họ cũng cười, ngồi xuống ăn bánh.\n“Ngon quá! Theo cô thì tụi cháu nên đi đâu ạ?”\n“Ra bờ sông đi, ở đó đẹp lắm.”\nBuổi tối, họ ngồi bên bờ sông.\n“Mình chưa xem được lầu thành.” A Minh nói.\n“Không sao,” Tiểu Vĩ nói, “hôm nay vui mà!”"
+      "A Minh và Tiểu Vĩ đi chơi ở một thị trấn cổ. A Minh mang theo một tấm bản đồ.\n“Mình đi xem lầu thành trước nhé!” A Minh nói.\n“Được! Xong rồi đi ăn nhé. Tớ đói lắm rồi.”\nHọ đi mãi, đi mãi mà chẳng thấy lầu thành đâu.",
+      "“Hình như mình đi nhầm đường rồi.” Tiểu Vĩ nói.\nHai người vào một tiệm bánh.\n“Cô ơi, cho cháu hỏi lầu thành ở đâu ạ?”\nBà chủ nhìn bản đồ rồi bật cười: “Cháu cầm ngược bản đồ rồi!”",
+      "Họ cũng phá lên cười, rồi ngồi xuống ăn bánh.\n“Ngon quá cô ạ! Theo cô thì tụi cháu nên đi đâu chơi ạ?”\n“Các cháu ra bờ sông đi, ngoài đó đẹp lắm.”\nTối đến, hai người ngồi bên bờ sông.\n“Rốt cuộc vẫn chưa xem được lầu thành.” A Minh nói.\n“Có sao đâu,” Tiểu Vĩ nói, “hôm nay vui mà!”"
      ],
      "A2": [
-      "A Minh thích nhất là lập kế hoạch. Trên danh sách của cậu ghi mười một chỗ: lầu thành, chùa, bảo tàng… Tiểu Vĩ là bạn thân nhất của cậu, còn cậu này chỉ muốn ăn một bữa cho ngon.\n“Mình đi lầu thành trước, được không?” A Minh nói.\n“Ý hay đấy. Thế mấy giờ mình ăn?”\n“Mười hai rưỡi đến một giờ.”\n“Có nửa tiếng thôi á?!”",
-      "Đi một tiếng đồng hồ, họ lại quay về đúng cái giếng ấy.\n“Có phải mình lạc rồi không?”\n“Không thể nào, tớ có bản đồ mà!”\nNgửi thấy mùi bánh thơm, họ bước vào một tiệm nhỏ.\n“Xin lỗi, cô tìm giúp tụi cháu lầu thành trên bản đồ được không ạ?”\nBà chủ xoay ngược tấm bản đồ lại: “Được chứ. Có điều phải xem thế này.”",
-      "Hai người cười đau cả bụng.\n“Cô có gợi ý gì cho tụi cháu không ạ?” Tiểu Vĩ hỏi.\n“Nếm thử bánh hoa quế của cô trước đã, rồi ra bờ sông dạo, ở đó hầu như chẳng có du khách.”\nBên bờ sông, họ đánh cờ với mấy cụ già, còn làm quen với một con mèo.\n“Mình chẳng xem được điểm tham quan nào.” Buổi tối A Minh nói.\n“Cậu có tiếc không?”\n“Chẳng tiếc tí nào!”"
+      "A Minh mê nhất là lên kế hoạch. Danh sách của cậu có tới mười một chỗ: lầu thành, chùa, bảo tàng… Còn Tiểu Vĩ, cậu bạn thân nhất, thì chỉ mong được ăn một bữa cho ngon.\n“Mình đi lầu thành trước nhé?” A Minh nói.\n“Hay đấy. Thế mấy giờ thì ăn?”\n“Từ mười hai rưỡi đến một giờ.”\n“Có nửa tiếng thôi á?!”",
+      "Đi cả tiếng đồng hồ, họ lại quay về đúng cái giếng ban nãy.\n“Có phải mình lạc rồi không?”\n“Làm gì có chuyện đó, tớ có bản đồ mà!”\nNgửi thấy mùi bánh thơm, họ vào một cửa tiệm nhỏ.\n“Cô ơi, cô chỉ giúp tụi cháu lầu thành ở chỗ nào trên bản đồ với ạ?”\nBà chủ xoay ngược tấm bản đồ lại: “Được chứ. Có điều phải xem thế này cơ.”",
+      "Hai cậu cười đau cả bụng.\n“Cô thấy tụi cháu nên đi đâu ạ?” Tiểu Vĩ hỏi.\n“Ăn thử bánh hoa quế của cô đã, rồi ra bờ sông mà dạo, ngoài đó hầu như chẳng có khách du lịch.”\nNgoài bờ sông, họ đánh cờ với mấy cụ già, còn làm quen được với một con mèo.\n“Rốt cuộc mình chẳng xem được chỗ nào cả.” Tối đến, A Minh nói.\n“Cậu tiếc à?”\n“Chẳng tiếc tí nào!”"
      ],
      "B1": [
-      "A Minh lên lịch cho ngày ở thị trấn cổ chính xác đến từng phút: mười một điểm tham quan, nghỉ trưa ba mươi phút.\n“Tớ đề nghị bắt đầu từ lầu thành.” Cậu vừa nói vừa mở bản đồ.\n“Theo cậu hết. Nhưng mà, uống ly cà phê trước được không?”\n“Cà phê xếp lúc mười một giờ bốn mươi.”\nTiểu Vĩ thở dài, lẽo đẽo theo sau.",
-      "Ngõ mỗi lúc một hẹp, còn lầu thành thì mỗi lúc một chẳng có vẻ gì là sẽ xuất hiện. Một tiếng sau, họ đứng trước cùng một cái giếng đến lần thứ ba.\n“Không phải bọn mình lạc rồi đấy chứ?”\n“Không thể nào,” A Minh nói, “theo bản đồ thì bây giờ mình đang ở trong bảo tàng.”\nTừ một cánh cửa bay ra mùi thơm ngòn ngọt. Bà chủ tiệm bánh nhìn bản đồ, rồi nhìn hai người bạn, nhẹ nhàng xoay ngược tờ giấy lại. “Thế này thì đúng rồi. Có điều, muốn đến lầu thành thì phải đi bốn mươi phút theo hướng ngược lại.”\nTiểu Vĩ bật cười trước: “Thế nếu tụi cháu cứ ở lại đây, cô có gợi ý gì không ạ?”\n“Đó là câu hỏi hay nhất cô nghe được trong hôm nay.” Bà vừa nói vừa cắt một miếng bánh hoa quế.",
-      "Họ được ăn bánh hoa quế nóng hổi, còn được mách một chỗ chẳng có trong cuốn cẩm nang du lịch nào: cứ men theo bờ sông mà đi, đến chỗ có người đánh cờ. Họ thua liền sáu ván, học được bốn câu tiếng địa phương, còn giúp người ta quét sơn một chiếc thuyền nhỏ.\n“Không xem được lầu thành, cậu có thất vọng không?” Tiểu Vĩ hỏi khi đèn lồng sáng lên.\nA Minh móc tờ danh sách ra. Mặt sau có in một dấu chân mèo, vì có con mèo đã ngủ trưa trên đó. “Nói thật,” cậu bảo, “tớ thấy may là mình không biết xem bản đồ.”"
+      "A Minh lên lịch cho ngày đi chơi ở thị trấn cổ chính xác đến từng phút: mười một điểm tham quan, nghỉ trưa ba mươi phút.\n“Tớ đề nghị đi lầu thành trước.” Cậu vừa nói vừa mở bản đồ.\n“Nghe cậu hết. Nhưng mà uống ly cà phê trước đã được không?”\n“Cà phê thì mười một giờ bốn mươi mới đến lượt.”\nTiểu Vĩ thở dài, lẽo đẽo đi theo.",
+      "Ngõ mỗi lúc một hẹp, mà lầu thành thì chẳng thấy tăm hơi. Một tiếng sau, họ đứng trước cái giếng ấy đến lần thứ ba.\n“Đừng bảo là bọn mình lạc rồi nhé?”\n“Không thể nào,” A Minh nói, “theo bản đồ thì bọn mình đang ở trong viện bảo tàng mà.”\nTừ một cánh cửa bay ra mùi thơm ngòn ngọt. Bà chủ tiệm bánh nhìn bản đồ, nhìn hai cậu, rồi nhẹ nhàng xoay ngược tờ giấy lại. “Thế này mới đúng. Có điều muốn đến lầu thành thì các cháu phải đi ngược lại bốn mươi phút nữa cơ.”\nTiểu Vĩ bật cười trước: “Thế nếu tụi cháu cứ ở lại quanh đây thì nên đi đâu hả cô?”\n“Cả ngày hôm nay cô mới nghe được một câu hỏi hay thế đấy.” Bà vừa nói vừa cắt một miếng bánh hoa quế.",
+      "Họ được ăn bánh hoa quế nóng hổi, lại còn được mách một chỗ chẳng có trong cuốn cẩm nang nào: cứ men theo bờ sông mà đi, đến chỗ có người đánh cờ. Họ thua liền sáu ván, học được bốn câu tiếng địa phương, còn sơn giúp người ta một chiếc thuyền nhỏ.\n“Không xem được lầu thành, cậu có thất vọng không?” Tiểu Vĩ hỏi khi đèn lồng đã sáng.\nA Minh móc tờ danh sách ra. Mặt sau in một dấu chân mèo, vì con mèo đã nằm ngủ trưa trên đó. “Nói thật,” cậu bảo, “may mà tớ không biết xem bản đồ.”"
      ],
      "B2": [
-      "Hai mươi năm nay, A Minh và Tiểu Vĩ luôn đi chơi cùng nhau, và hai mươi năm nay, cách phân công cũng chưa từng thay đổi: A Minh lập kế hoạch, Tiểu Vĩ kêu đói. Danh sách năm nay có mười một điểm, xếp theo lộ trình, còn tô cả màu.\n“Tớ đề xuất chín giờ đến lầu thành, mười giờ mười lăm qua chùa.”\n“Tớ đề xuất ăn sáng trước.”\n“Khoản này mình dung hòa được,” A Minh nói, “vừa đi vừa ăn.”",
-      "Mười một giờ, họ chẳng tìm thấy lầu thành, cũng chẳng tìm thấy chùa, bù lại gặp cùng một con dê, gặp những hai lần.\n“Tớ không muốn nói nhiều,” Tiểu Vĩ bảo, “nhưng con dê kia bắt đầu chào bọn mình rồi đấy.”\n“Không thể nào! Theo bản đồ thì phía trước phải là phố chính chứ.”\nPhía trước là một cánh cửa, sau cửa bày một khay bánh hoa quế vừa ra lò. Bà chủ chẳng cần hỏi cũng hiểu, bà khẽ xoay tấm bản đồ. “Cháu cầm ngược rồi. Đừng buồn, tuần trước còn có cả một anh hướng dẫn viên cũng y như vậy.”\nMặt A Minh đỏ như đèn lồng. Tiểu Vĩ thì đã ngồi xuống rồi: “Nếu có một ngày không phải làm việc, cô sẽ đi đâu ạ?”\n“Rốt cuộc cũng có người hỏi cô câu này.” Bà nói.",
-      "Bà sẽ ra bờ sông, ngồi dưới gốc liễu già; sẽ đi xem con thuyền mà từ năm 1987, hè nào cũng bảo sắp hạ thủy; sẽ đến ngồi với mấy ông cụ đánh cờ, những người thua hay thắng cũng vui như nhau. Theo tờ danh sách mới ấy, họ xem lần lượt từng thứ, không vội giờ giấc, cũng chẳng theo thứ tự.\nLúc mặt trời lặn, A Minh rút bút, thêm một dòng vào cuối tờ danh sách cũ rồi đánh một dấu tích.\n“Cậu viết gì thế?”\n“Điểm thứ mười hai,” A Minh nói, “đi lạc. Rất nên thử.”"
+      "Hai mươi năm nay, A Minh và Tiểu Vĩ đi đâu cũng có nhau, và hai mươi năm nay vẫn chia việc y như cũ: A Minh lên kế hoạch, Tiểu Vĩ kêu đói. Danh sách năm nay có mười một điểm, xếp theo lộ trình, lại còn tô màu hẳn hoi.\n“Tớ đề nghị chín giờ đi lầu thành, mười giờ mười lăm sang chùa.”\n“Tớ đề nghị ăn sáng trước.”\n“Khoản này thì mình thỏa hiệp được,” A Minh nói, “vừa đi vừa ăn.”",
+      "Đến mười một giờ, họ chẳng thấy lầu thành, cũng chẳng thấy chùa, bù lại gặp cùng một con dê tận hai lần.\n“Tớ không muốn nói nhiều đâu,” Tiểu Vĩ bảo, “nhưng con dê kia bắt đầu chào bọn mình rồi đấy.”\n“Không thể nào! Theo bản đồ thì phía trước phải là phố chính chứ.”\nPhía trước là một cánh cửa, sau cửa là khay bánh hoa quế vừa ra lò. Bà chủ chẳng cần hỏi cũng hiểu, bà khẽ xoay tấm bản đồ. “Cháu cầm ngược rồi. Đừng buồn, tuần trước có cả anh hướng dẫn viên cũng y như thế.”\nMặt A Minh đỏ như đèn lồng. Tiểu Vĩ thì đã ngồi xuống từ lúc nào: “Nếu được nghỉ hẳn một ngày thì cô sẽ đi đâu ạ?”\n“Mãi mới có người hỏi cô câu này.” Bà nói.",
+      "Bà sẽ ra bờ sông, ngồi dưới gốc liễu già; sẽ đi xem con thuyền mà từ năm 1987 đến giờ, hè nào người ta cũng bảo sắp hạ thủy; sẽ ngồi với mấy ông cụ đánh cờ, thắng hay thua cũng vui như nhau. Theo tờ danh sách mới ấy, hai cậu đi xem từng thứ một, chẳng vội giờ giấc, cũng chẳng cần thứ tự.\nLúc mặt trời lặn, A Minh rút bút, viết thêm một dòng vào cuối tờ danh sách cũ rồi đánh dấu đã xong.\n“Cậu viết gì thế?”\n“Điểm thứ mười hai,” A Minh nói, “đi lạc. Rất đáng thử.”"
      ],
      "C1": [
-      "Có người đi du lịch để đến một nơi nào đó; có người đi du lịch để rời một nơi nào đó. A Minh đi du lịch là để hoàn thành. Kế hoạch cho thị trấn cổ, cậu làm bốn trang giấy, có cả mục “hoạt động tự do”, từ ba giờ mười lăm đến ba giờ bốn mươi.\n“Về nguyên tắc thì tớ không có ý kiến,” Tiểu Vĩ vừa buộc dây giày vừa nói, “tớ chỉ muốn biết trong kế hoạch có mục ‘ngồi xuống’ không.”\n“Có thể thương lượng.”\n“Thế tớ đề nghị ngồi ngay bây giờ.”\n“Xem xong lầu thành đã.” A Minh nói.",
-      "Nhưng lầu thành chẳng biết trốn đi đâu mất. Ngõ ngách trở nên vừa hẹp vừa xiêu vẹo, những tấm ga giường đang phơi căng phồng như cánh buồm, và bên cạnh một cái giếng mà họ đã quá quen, cuối cùng A Minh cũng thốt ra câu mà hai mươi năm nay cậu chưa từng nói: “Tớ không biết mình đang ở đâu.”\n“Cậu nói lại lần nữa xem nào?” Tiểu Vĩ sướng rơn.\nTừ ô cửa sổ bên cạnh vọng ra tiếng cười. Bà chủ tiệm bánh đã nhìn họ đi qua trước cửa nhà mình đến ba lượt. “Nếu hai cháu không phiền,” bà nói, rồi cầm lấy tấm bản đồ, xoay ngược đầu lại, “bản đồ không sai đâu, chỉ là phía trên của nó không phải phía trên của các cháu.”\nHóa ra lầu thành ở tận đầu kia thị trấn. Còn trong tiệm thì vừa khéo trống hai cái ghế.\n“Cô có gợi ý gì không ạ?” Tiểu Vĩ hỏi.\n“Nghỉ một lát đã.” Bà bảo. “Phần còn lại tự nó sẽ đến.”",
-      "Quả nhiên nó tự đến: đầu tiên là một con mèo, tiếp đó là một ông cụ đánh cờ đang thiếu đối thủ, rồi sau nữa là một bà cụ, chẳng nói chẳng rằng bắt dạy họ gói bánh ú, vì bà thật tình nhìn không nổi nữa. Chẳng ai hỏi họ từ đâu tới, mà ai cũng hỏi họ có ở lại ăn cơm không.\nKhuya rồi, họ ngồi bên sông, ngâm chân trong nước. Ở bờ bên kia, xa xa, nho nhỏ, sáng đèn, chính là tòa lầu thành ấy.\n“Cậu xem,” Tiểu Vĩ nói, “nó vẫn ở đó suốt mà.”\n“Hay là ngày mai…” A Minh vừa mở lời lại dừng, ngẫm nghĩ một chút. “Thôi. Mai mình lại cầm ngược bản đồ lần nữa đi.”"
+      "Có người đi du lịch để đến một nơi nào đó, có người đi để rời khỏi một nơi nào đó. Còn A Minh đi du lịch để hoàn thành. Kế hoạch cho thị trấn cổ dài bốn trang giấy, có cả mục “hoạt động tự do”, từ ba giờ mười lăm đến ba giờ bốn mươi.\n“Về nguyên tắc thì tớ chẳng có ý kiến gì,” Tiểu Vĩ vừa buộc dây giày vừa nói, “tớ chỉ muốn biết trong đó có mục ‘ngồi nghỉ’ không thôi.”\n“Có thể bàn thêm.”\n“Thế tớ đề nghị ngồi luôn bây giờ.”\n“Xem xong lầu thành đã.” A Minh nói.",
+      "Nhưng lầu thành chẳng biết trốn đi đằng nào. Ngõ ngách cứ hẹp dần, ngoằn ngoèo dần, mấy tấm ga giường đang phơi căng phồng như cánh buồm. Và bên cạnh cái giếng mà cả hai đã quá quen mặt, A Minh cuối cùng cũng thốt ra câu mà hai mươi năm nay cậu chưa từng nói: “Tớ không biết mình đang ở đâu.”\n“Cậu nói lại lần nữa xem nào?” Tiểu Vĩ khoái chí.\nTừ ô cửa sổ bên cạnh vọng ra tiếng cười. Bà chủ tiệm bánh đã nhìn họ đi ngang qua cửa đến ba lượt. “Cho cô xem một chút nhé,” bà nói, rồi cầm tấm bản đồ, xoay ngược lại, “bản đồ không sai đâu, có điều phía trên của nó không phải phía trên của các cháu.”\nHóa ra lầu thành ở tận đầu kia thị trấn. Còn trong tiệm thì vừa khéo trống đúng hai ghế.\n“Cô thấy tụi cháu nên đi đâu ạ?” Tiểu Vĩ hỏi.\n“Cứ ngồi nghỉ đã.” Bà bảo. “Mấy thứ còn lại tự khắc sẽ đến.”",
+      "Mà chúng đến thật: đầu tiên là một con mèo, rồi một ông cụ đang thiếu người đánh cờ, rồi một bà cụ chẳng nói chẳng rằng, bắt hai cậu học gói bánh ú, vì bà nhìn họ gói mà không chịu nổi. Chẳng ai hỏi họ từ đâu tới, ai cũng chỉ hỏi họ có ở lại ăn cơm không.\nKhuya, hai cậu ngồi bên sông, ngâm chân xuống nước. Bên kia bờ, xa xa, nho nhỏ, sáng ánh đèn, chính là tòa lầu thành ấy.\n“Đấy, cậu xem,” Tiểu Vĩ nói, “nó vẫn ở đó suốt mà.”\n“Hay là ngày mai…” A Minh vừa mở lời lại thôi, ngẫm nghĩ một chút. “Thôi. Mai mình lại cầm ngược bản đồ lần nữa đi.”"
      ],
      "C2": [
-      "Nhìn ngược lại, thành phố nào cũng là một thành phố khác, mà trên đời chẳng có gì nhắc cho ta biết điều đó. Sáng hôm ấy, A Minh nâng tấm bản đồ đi trước, dáng điệu y như anh bồi bưng khay, lầu thành, chùa, bảo tàng, trên bản đồ không thiếu thứ gì, thứ nào cũng có ghi chữ; còn chuyện chữ nào cũng lộn ngược thì cậu cho là phong tục địa phương.\n“Hay là tìm ai hỏi thử?” hai tiếng sau, Tiểu Vĩ đề nghị.\n“Có gì mà hỏi? Gần như đến nơi rồi.”\nHọ gần như đã đến khắp mọi nơi, chỉ trừ nơi ấy.",
-      "Con dê kia, họ gặp cả thảy ba lần. Lần đầu, họ thấy nó ngộ nghĩnh; lần thứ hai, họ chào nó; lần thứ ba, Tiểu Vĩ quay người đi, nói với một cái ống thoát nước: “Hai mươi năm rồi.” Ngoài ra không nói gì thêm. Nhưng thế là đủ, A Minh đứng lại.\n“Cái gì hai mươi năm?”\n“Tớ đi theo sau cậu hai mươi năm rồi. Tớ không than phiền đâu, chỉ muốn nói với cái ống này một tiếng.”\nĐúng lúc ngượng ngập ấy, một cánh cửa mở ra, mùi bánh hoa quế thoảng tới. Bà chủ nhìn bản đồ, rồi nhìn hai người, tỏ tường hết thảy đầu đuôi, đưa một ngón tay ra, xoay ngược tờ giấy lại.\n“À.” A Minh nói.\n“Cũng tùy mình đứng ở đầu nào thôi.” Bà bảo. “Hai miếng nhé?”",
-      "Nửa ngày còn lại do Tiểu Vĩ dẫn đường, nghĩa là cậu chẳng dẫn đi đâu cả, mà lại dẫn rất tài. Họ đánh cờ với mấy ông cụ cộng tuổi lại chừng ba trăm, thua sạch. Họ giúp người ta giữ một con thuyền, thuyền ấy tên là “Để Sau Hẵng Hay”. Suốt buổi chiều, A Minh không xem đồng hồ lấy một lần, điều này mãi sau cậu mới nhận ra, khi hai người đã ngồi bên bờ sông, và tòa lầu bên kia đang sáng lên từng ô cửa một.\n“Đẹp thật,” cậu nói, “nhìn từ đây rõ hơn từ đó nhiều.”\n“Cậu đến đó rồi à?”\n“Chưa.” A Minh nói. “Nhưng từ đó thì đâu nhìn thấy hai đứa mình.”\nTiểu Vĩ cười. Tiếng cười đã nghe hai mươi năm, mà nghe như mới. Tấm bản đồ trải giữa hai người, đang xuôi hay ngược, trời sẩm tối rồi, chẳng còn nhìn ra được nữa."
+      "Nhìn ngược lại thì thành phố nào cũng thành một thành phố khác, chỉ có điều chẳng có gì nhắc cho ta biết. Sáng hôm ấy, A Minh giơ tấm bản đồ đi trước, dáng điệu như anh bồi bưng khay. Lầu thành, chùa, bảo tàng, trên bản đồ chẳng thiếu thứ gì, thứ nào cũng có tên hẳn hoi; còn chuyện chữ nào cũng lộn ngược thì cậu cho là phong tục địa phương.\n“Hay mình hỏi thử ai đó đi?” hai tiếng sau, Tiểu Vĩ đề nghị.\n“Hỏi gì mà hỏi? Sắp đến nơi rồi.”\nHọ sắp đến đủ mọi nơi, chỉ trừ đúng nơi ấy.",
+      "Con dê kia, họ gặp cả thảy ba lần. Lần đầu thì thấy hay hay; lần thứ hai thì chào nó; đến lần thứ ba, Tiểu Vĩ quay sang nói với một cái ống thoát nước: “Hai mươi năm rồi.” Chỉ có thế. Nhưng thế là đủ, A Minh đứng lại.\n“Hai mươi năm gì cơ?”\n“Tớ lẽo đẽo theo cậu hai mươi năm rồi. Tớ chẳng than phiền gì đâu, chỉ muốn tâm sự với cái ống này một tiếng.”\nĐúng lúc ngượng ngùng ấy, một cánh cửa mở ra, mùi bánh hoa quế thoảng tới. Bà chủ nhìn bản đồ, nhìn hai cậu, hiểu ngay đầu đuôi câu chuyện, bèn đưa một ngón tay xoay ngược tờ giấy lại.\n“À.” A Minh nói.\n“Cũng tùy mình đứng ở phía nào thôi.” Bà bảo. “Hai miếng nhé?”",
+      "Nửa ngày còn lại do Tiểu Vĩ dẫn đường, nghĩa là cậu chẳng dẫn đi đâu cả, mà lại dẫn rất tài. Họ đánh cờ với mấy ông cụ cộng tuổi lại chừng ba trăm, thua sạch. Họ giữ hộ người ta một con thuyền, thuyền ấy tên là “Để Sau Hẵng Hay”. Suốt buổi chiều A Minh không xem đồng hồ lấy một lần. Mãi về sau cậu mới nhận ra điều đó, khi hai người đã ngồi bên bờ sông, và tòa lầu bên kia đang sáng lên từng ô cửa một.\n“Đẹp thật,” cậu nói, “từ đây nhìn còn rõ hơn từ bên đó nhiều.”\n“Cậu sang bên đó rồi à?”\n“Chưa.” A Minh nói. “Nhưng từ bên đó thì đâu nhìn thấy hai đứa mình.”\nTiểu Vĩ cười. Tiếng cười ấy A Minh nghe hai mươi năm rồi mà vẫn như mới. Tấm bản đồ trải giữa hai người, đang xuôi hay ngược thì trời sẩm tối rồi, chẳng còn nhìn ra nữa."
      ]
     },
     "phrases": [
@@ -2726,19 +2726,19 @@ LS.STORIES.push(...[
      ],
      [
       "好主意 ！",
-      "Ý hay đấy!"
+      "Hay đấy!"
      ],
      [
       "我们 是不是 迷路 了 ？",
-      "Có phải mình lạc đường rồi không?"
+      "Có phải mình lạc rồi không?"
      ],
      [
       "您 能 帮 我们 在 地图 上 找 一下 吗 ？",
-      "Anh/chị tìm giúp chúng tôi trên bản đồ được không?"
+      "Anh/chị chỉ giúp chúng tôi trên bản đồ với ạ?"
      ],
      [
       "您 能 给 我们 推荐 点 什么 吗 ？",
-      "Anh/chị có gợi ý gì cho chúng tôi không?"
+      "Theo anh/chị thì chúng tôi nên thử gì ạ?"
      ],
      [
       "你 觉得 呢 ？",
@@ -2746,7 +2746,7 @@ LS.STORIES.push(...[
      ],
      [
       "没关系 。",
-      "Không sao."
+      "Không sao đâu."
      ]
     ],
     "questions": {
@@ -2775,7 +2775,7 @@ LS.STORIES.push(...[
      "B": [
       {
        "q": "怎么问当地人的建议？",
-       "vi": "Hỏi xin gợi ý của người địa phương thế nào?",
+       "vi": "Muốn nhờ người địa phương gợi ý, bạn nói thế nào?",
        "options": [
         "您能给我们推荐点什么吗？",
         "您几点睡觉？",
@@ -2797,7 +2797,7 @@ LS.STORIES.push(...[
      "C": [
       {
        "q": "阿明最后有什么变化？",
-       "vi": "Cuối cùng A Minh thay đổi thế nào?",
+       "vi": "Đến cuối truyện, A Minh đã thay đổi thế nào?",
        "options": [
         "他要做更长的单子",
         "他发现没有计划也可以很开心",
@@ -2807,7 +2807,7 @@ LS.STORIES.push(...[
       },
       {
        "q": "“从那儿，看不见咱们俩”，阿明的意思是：",
-       "vi": "“从那儿，看不见咱们俩”, ý A Minh là:",
+       "vi": "A Minh nói “从那儿，看不见咱们俩” là có ý gì?",
        "options": [
         "城楼太远了",
         "重要的不是景点，是跟朋友在一起",
@@ -2878,40 +2878,40 @@ LS.STORIES.push(...[
     },
     "vi": {
      "A1": [
-      "Tư Tư đi du lịch một mình. Cô thấy một thác nước lớn, đẹp quá!\n“Chào chị, chị chụp giúp em một tấm được không ạ?”\n“Được chứ! Một, hai, ba!”\n“Em cảm ơn chị!”\n“Không có gì. Chị họ Hà, cứ gọi chị là chị Hà nhé.”",
-      "“Hôm nay trời đẹp thật.” Tư Tư nói.\n“Ừ, nhưng chiều sẽ mưa đấy.”\nHai chị em đi cùng nhau. Rồi trời mưa thật! Họ chạy vào một căn nhà cũ, ở đó ăn bánh mì, uống trà nóng.",
-      "Mưa tạnh rồi.\n“Bao giờ em về nhà?” chị Hà hỏi.\n“Mai ạ. Mình kết bạn WeChat nhé chị?”\n“Được chứ! Chị gửi ảnh cho em.”\nBuổi tối, Tư Tư xem ảnh. Cô trong ảnh cười rất vui."
+      "Tư Tư đi du lịch một mình. Cô đến một thác nước lớn, đẹp ơi là đẹp!\n“Chào chị, chị chụp giúp em một tấm được không ạ?”\n“Được chứ! Một, hai, ba!”\n“Em cảm ơn chị!”\n“Có gì đâu. Chị họ Hà, em cứ gọi chị Hà nhé.”",
+      "“Hôm nay trời đẹp thật chị nhỉ.” Tư Tư nói.\n“Ừ, nhưng chiều sẽ mưa đấy em.”\nHai chị em cùng nhau đi dạo. Rồi trời mưa thật! Họ chạy vào một căn nhà cũ, ngồi ăn bánh mì, uống trà nóng.",
+      "Mưa đã tạnh.\n“Bao giờ em về?” chị Hà hỏi.\n“Dạ, mai ạ. Chị cho em kết bạn WeChat nhé?”\n“Được chứ! Để chị gửi ảnh cho em.”\nBuổi tối, Tư Tư mở ảnh ra xem. Trong ảnh, cô cười thật tươi."
      ],
      "A2": [
-      "Tư Tư chụp rất nhiều ảnh: núi, cầu, mèo. Nhưng chẳng tấm nào có mình, vì cô đi một mình. Trước thác nước, cuối cùng cô lấy hết can đảm hỏi người bên cạnh.\n“Xin lỗi chị, chị chụp giúp em một tấm được không ạ?”\n“Được chứ! Đứng sang trái một chút. Đúng rồi, đẹp lắm! Chụp thêm tấm nữa nhé?”\n“Dạ, em cảm ơn chị! Chị có cần em chụp cho một tấm không ạ?”\n“Được, thế chị không khách sáo nhé.” Chị ấy cười.",
-      "“Mình may mắn thật, trời đẹp thế này!” Tư Tư nói.\n“Ừ, nhưng nghe nói chiều có mưa đấy. Em đi một mình à?”\n“Vâng, còn chị ạ?”\n“Chị cũng vậy, năm nay là lần đầu đi một mình. Mình cùng dạo nhé?”\nHai tiếng sau, mưa rất to. Họ ngồi trong một cối xay cũ, chia nhau một thanh sô cô la.",
-      "Chị Hà kể cho cô nghe bao nhiêu chuyện du lịch ngày trước, lâu lắm rồi Tư Tư mới cười nhiều đến thế.\n“Em phải đi rồi, xe em sáu giờ chạy.”\n“Kết bạn WeChat nhé? Chị gửi ảnh cho em.”\n“Dạ! Khi nào chị đến thành phố của em, nhất định phải báo em nhé!”\nTrên xe, điện thoại reo. Trong ảnh, Tư Tư đứng trước thác nước. Bên dưới viết: “Em xem, em cũng ở đây mà.”"
+      "Tư Tư chụp bao nhiêu là ảnh: núi, cầu, mèo. Nhưng chẳng tấm nào có cô, vì cô đi một mình. Đến trước thác nước, cô mới lấy hết can đảm nhờ người đứng bên cạnh.\n“Chị ơi, chị chụp giúp em một tấm được không ạ?”\n“Được chứ! Em đứng sang trái một chút. Đúng rồi, đẹp lắm! Chụp thêm tấm nữa nhé?”\n“Dạ, em cảm ơn chị! Để em chụp cho chị một tấm nhé?”\n“Thế thì chị không khách sáo đâu nhé.” Chị ấy cười.",
+      "“Mình may thật chị nhỉ, trời đẹp thế này!” Tư Tư nói.\n“Ừ, nhưng nghe nói chiều có mưa đấy. Em đi một mình à?”\n“Vâng ạ, còn chị?”\n“Chị cũng thế, năm nay là lần đầu chị đi một mình. Hai chị em mình đi dạo nhé?”\nHai tiếng sau, trời đổ mưa to. Hai chị em ngồi trong một cối xay cũ, chia nhau thanh sô cô la.",
+      "Chị Hà kể bao nhiêu chuyện đi đây đi đó ngày trước. Lâu lắm rồi Tư Tư mới cười nhiều đến thế.\n“Em phải đi rồi chị ạ, sáu giờ là xe em chạy.”\n“Mình kết bạn WeChat nhé? Để chị gửi ảnh cho em.”\n“Dạ! Khi nào chị đến chỗ em chơi, chị nhất định phải báo em đấy nhé!”\nĐang ngồi trên xe thì điện thoại báo có tin nhắn. Trong ảnh, Tư Tư đứng trước thác nước. Bên dưới có dòng chữ: “Em xem này, em cũng đã đến đây mà.”"
      ],
      "B1": [
-      "Chuyến đi này, Tư Tư chụp cả thảy ba trăm mười hai tấm ảnh, và tấm nào cũng thiếu cùng một người: chính cô. Cô thích đi du lịch một mình, phần lớn thời gian là thế. Chỉ có điều trước thác nước, đâu đâu cũng là các cặp đôi, các gia đình chụp ảnh cho nhau, bỗng dưng cô thấy mình hơi giống người vô hình.\n“Xin lỗi, phiền chị chụp giúp em một tấm được không ạ? Chị bấm vào đây là được.”\n“Không vấn đề gì.” Người đáp là một chị tóc hoa râm tết bím, đi đôi giày leo núi đỏ chót. “Có muốn lấy hết cả thác không? Vậy em lùi thêm một bước. Đừng lùi nhiều quá nhé!”",
-      "“Em xem, ưng không?”\n“Đẹp quá, em cảm ơn chị! Để em chụp cho chị một tấm nhé?”\n“Ảnh của chị nhiều đủ rồi. Nhưng nếu em thích, chị dẫn em đến một chỗ không có ai chụp ảnh. Phải nhanh lên, nghe nói chiều có mưa giông đấy.”\nTrên đường, họ nói chuyện thời tiết, rồi chuyện giày dép, rồi nói đến chồng chị Hà. Trước kia, năm nào hai vợ chồng chị cũng đến đây. “Năm nay là lần đầu không có anh ấy.” Chị nói. “Trước khi đi, chị không biết mình có làm được không.”\n“Thế giờ chị thấy được không ạ?”\n“Từ một tiếng trước đến giờ thì khá ổn.”",
-      "Cơn giông nhốt hai người trong cối xay cũ. Bên ngoài sấm nổ, họ ăn bánh mì, chia nhau thanh sô cô la, và trong lúc trò chuyện, chẳng biết từ lúc nào đã bỏ hết những tiếng thưa gửi khách sáo.\nChập tối, xe của Tư Tư sắp rời ngôi làng dưới núi.\n“Mình giữ liên lạc chị nhé?” cô hỏi. “Kết bạn WeChat được không ạ?”\n“Được, chị gửi ảnh cho em.”\nChưa xuống xe thì ảnh đã đến. Nhưng không phải tấm chụp trước thác. Lúc ở cối xay, chị Hà đã chụp trộm một tấm: Tư Tư tóc ướt nhẹp, miệng nhồi đầy bánh, đang cười ngặt nghẽo. Đó là tấm ảnh đẹp nhất của cả chuyến đi."
+      "Chuyến đi này, Tư Tư chụp cả thảy ba trăm mười hai tấm ảnh, và tấm nào cũng thiếu đúng một người: chính cô. Cô thích đi một mình, phần lớn thời gian là thế. Nhưng đứng trước thác nước, nhìn đâu cũng thấy các đôi, các gia đình chụp ảnh cho nhau, bỗng dưng cô thấy mình như người vô hình.\n“Chị ơi, chị chụp giúp em một tấm được không ạ? Chị bấm vào đây là được.”\n“Được chứ em.” Người đáp là một chị tóc hoa râm tết bím, đi đôi giày leo núi đỏ chót. “Em muốn lấy hết cả thác không? Vậy lùi thêm một bước nữa. Đừng lùi nhiều quá đấy nhé!”",
+      "“Em xem đi, ưng không?”\n“Đẹp quá, em cảm ơn chị! Để em chụp cho chị một tấm nhé?”\n“Ảnh của chị nhiều lắm rồi. Nhưng nếu em thích, chị dẫn em đến một chỗ chẳng ai chụp ảnh cả. Phải nhanh chân lên, nghe nói chiều có mưa giông đấy.”\nDọc đường, hai chị em nói chuyện thời tiết, chuyện giày dép, rồi đến chuyện chồng chị Hà. Trước kia, năm nào hai vợ chồng chị cũng đến đây. “Năm nay là lần đầu chị đi mà không có anh ấy.” Chị nói. “Trước khi đi, chị chẳng biết mình có chịu nổi không.”\n“Thế giờ chị thấy sao ạ?”\n“Từ một tiếng trước đến giờ thì cũng ổn lắm.”",
+      "Cơn giông giữ chân hai người trong cối xay cũ. Ngoài trời sấm nổ đì đùng, bên trong họ ăn bánh mì, chia nhau thanh sô cô la, chuyện trò một lúc thì chẳng còn chút khách sáo nào.\nChập tối, xe của Tư Tư sắp rời ngôi làng dưới chân núi.\n“Chị em mình giữ liên lạc nhé?” cô hỏi. “Chị cho em kết bạn WeChat được không ạ?”\n“Được chứ, để chị gửi ảnh cho em.”\nXe chưa đến nơi thì ảnh đã tới. Nhưng không phải tấm chụp trước thác. Lúc ở cối xay, chị Hà đã chụp trộm một tấm: Tư Tư tóc ướt nhẹp, miệng đầy bánh mì, đang cười ngặt nghẽo. Đó là tấm ảnh đẹp nhất của cả chuyến đi."
      ],
      "B2": [
-      "Đi du lịch một mình thì giường được nằm trọn, đường được tự chọn, chỉ có mỗi một bài toán khó: ai chụp ảnh cho? Tư Tư đã thử tự sướng, kết quả nếu không thiếu cô thì lại thiếu cái thác.\n“Chào chị, em nhờ chị một chút được không ạ? Chụp giúp em một tấm thôi.”\nMột chị đi giày leo núi đỏ chót đón lấy điện thoại, vẻ mặt nghiêm trang như bác sĩ phẫu thuật. “Đừng đứng như chụp ảnh thẻ thế. Nghĩ đến chuyện gì vui đi.”\n“Ví dụ như chuyện gì ạ?”\n“Ví dụ, vừa nãy có một con sóc trộm mất cái bánh mì của chị.”\nTư Tư bật cười, tách một cái. “Đấy,” chị nói, “thế là có rồi còn gì.”",
-      "Theo lệ thường, nói cảm ơn xong thì đường ai nấy đi. Vậy mà cả hai cứ đứng yên, nhìn nước từ trên cao đổ xuống.\n“Hôm nay may thật, trời đẹp thế này.” Một lúc sau Tư Tư nói.\n“Còn đẹp được hai tiếng nữa. Đến ba giờ, chắc chắn có mưa giông.”\n“Sao chị biết rõ thế ạ?”\n“Chị đến đây hai mươi hai lần rồi. Trước là đi với chồng chị, từ năm nay thì chỉ còn mình chị.” Chị nói rất bình thản. “À, lát nữa mà cần chỗ khô ráo thì chị biết một cái cối xay cũ.”\nBình thường Tư Tư không dễ gì đi theo người lạ. Nhưng đi theo một người biết dự báo mưa giông thì có khi lại là cách khôn ngoan nhất.",
-      "Ba giờ năm phút, tiếng sấm đầu tiên vang lên. Trong cối xay có mùi gỗ ẩm, họ ngồi trên một thớt đá cũ, mở ba lô của cả hai, gom lại thành một bữa dã ngoại ra trò.\n“Đừng thưa gửi khách sáo mãi thế, cứ gọi chị là chị Hà đi.” Chị Hà nói. “Đã nghe sấm cùng nhau thì coi như người quen rồi.”\n“Em là Tư Tư ạ.”\n“Chị biết, trên ba lô có ghi kia kìa.”\nRồi cả hai đều phải ra xe cho kịp, hai hướng ngược hẳn nhau. “Mình phải giữ liên lạc thật đấy nhé, đừng chỉ nói miệng.” Chị Hà bảo.\n“Sang năm, cũng ngày này, cũng ba giờ ạ?”\n“Ba giờ năm. Mưa giông không bao giờ đến sớm đâu.”"
+      "Đi du lịch một mình thì tha hồ nằm giữa giường, tha hồ chọn đường mà đi, chỉ khó mỗi chuyện: ai chụp ảnh cho mình? Tư Tư đã thử tự chụp, kết quả là không mất cô thì lại mất cái thác.\n“Chị ơi, em nhờ chị một chút được không ạ? Chị chụp giúp em một tấm thôi.”\nMột chị đi giày leo núi đỏ chót đón lấy điện thoại, mặt nghiêm như bác sĩ sắp vào ca mổ. “Đừng đứng như chụp ảnh thẻ thế. Em nghĩ đến chuyện gì vui vui đi.”\n“Chuyện gì bây giờ ạ?”\n“Ví dụ như vừa nãy có con sóc cuỗm mất cái bánh mì của chị.”\nTư Tư bật cười, thế là tách một cái. “Đấy,” chị nói, “có ảnh đẹp rồi còn gì.”",
+      "Theo lẽ thường, cảm ơn xong thì đường ai nấy đi. Vậy mà cả hai cứ đứng yên đó, ngắm nước từ trên cao đổ xuống.\n“Hôm nay may thật chị nhỉ, trời đẹp thế này.” Một lúc sau Tư Tư nói.\n“Đẹp được hai tiếng nữa thôi. Ba giờ thế nào cũng có mưa giông.”\n“Sao chị rành thế ạ?”\n“Chị đến đây hai mươi hai lần rồi. Trước thì đi với chồng chị, từ năm nay thì chỉ còn mình chị.” Chị nói nhẹ như không. “À, lát nữa mà cần chỗ trú mưa thì chị biết một cái cối xay cũ.”\nBình thường Tư Tư chẳng dễ gì đi theo người lạ. Nhưng đi theo một người biết đoán mưa giông thì có khi lại là khôn ngoan nhất.",
+      "Ba giờ năm phút, tiếng sấm đầu tiên nổ ra. Trong cối xay thoang thoảng mùi gỗ ẩm, hai chị em ngồi trên một thớt đá cũ, dốc hết đồ ăn trong ba lô ra, gom lại thành một bữa dã ngoại hẳn hoi.\n“Đừng khách sáo thế nữa, em cứ gọi chị Hà đi.” Chị nói. “Đã nghe sấm cùng nhau thì là người quen rồi.”\n“Em là Tư Tư ạ.”\n“Chị biết rồi, trên ba lô có ghi kia mà.”\nRồi cả hai đều phải ra cho kịp xe, mỗi người một ngả. “Mình phải giữ liên lạc thật đấy nhé, đừng chỉ nói suông.” Chị Hà dặn.\n“Thế sang năm, đúng ngày này, đúng ba giờ nhé chị?”\n“Ba giờ năm. Mưa giông có đến sớm bao giờ đâu.”"
      ],
      "C1": [
-      "Tư Tư lướt xem những tấm ảnh mình chụp suốt dọc đường: chỗ nào cũng đẹp, chỗ nào cũng không có người. Bất cứ ai cũng có thể chụp ra những tấm ảnh này, và chính điều đó khiến cô thấy không yên. Đến ngày thứ mười của chuyến đi, lần đầu tiên cô có cảm giác dường như phải có một ai đó chứng minh rằng cô đã thật sự đến đây.\n“Xin lỗi, em làm phiền chị một chút, chị có tiện chụp giúp em một tấm không ạ?”\nNgười phụ nữ ấy đứng trước thác nước như đứng trước một người quen cũ. Chị chậm rãi quay lại. “Cái đó còn tùy,” chị nói, “em muốn một tấm đẹp, hay một tấm thật?”\n“Không thể có cả hai ạ?”\n“Hiếm khi được lắm. Nhưng mình cứ thử xem sao.”",
-      "Họ thử, và trong lúc thử thì bắt chuyện, mở đầu cũng như tất cả mọi người, bao giờ cũng từ thời tiết.\n“May thật chị nhỉ? Trên trời chẳng có gợn mây nào.”\n“Cái này thì,” chị Hà nói, “chồng chị vẫn hay bảo, trời mà xanh đến thế này thì trong bụng thế nào cũng đang ủ mưu gì đấy.” Mấy chữ “vẫn hay bảo” lơ lửng giữa hai người một thoáng. Tư Tư không giả vờ như không nghe thấy.\n“Trước đây anh chị hay đến đây ạ?”\n“Hai mươi hai năm. Năm nay ai cũng khuyên chị đừng đi một mình. Nhưng rồi chị nghĩ, không đi thì cũng ở nhà một mình chứ khác gì.”\nChưa đầy một tiếng sau, cái mưu kia đã lăn từ bên kia núi sang. Họ co chân chạy, một người ba mươi tuổi, một người sáu mươi chín, vừa chạy vừa la hét như hai cô nữ sinh trốn học, chạy một mạch vào cái cối xay cũ.",
-      "Suốt hai tiếng, nước mưa chảy ròng ròng qua ô cửa sổ không kính, họ biết được về nhau bao nhiêu chuyện, có những chuyện mà người nhà phải nhiều năm sau mới biết. Rồi mưa tạnh, cũng dứt khoát như lúc đến.\n“Mình giữ liên lạc nhé,” chị Hà nói, “chị biết, ai cũng nói thế. Nhưng chị đây là người nói là làm.”\nĐến tối, ảnh được gửi tới, cả thảy hai tấm. Tấm thứ nhất là thác nước, trước thác, một người phụ nữ cười rất đẹp. Tấm thứ hai chụp nhòe, ánh sáng cũng tệ, trong đó Tư Tư cười gập cả người, tay còn cầm một ổ bánh mì phô mai bẹp dí.\nBên dưới ghi: “Tấm đầu là tấm đẹp.”"
+      "Tư Tư lướt xem những tấm ảnh chụp dọc đường: tấm nào cũng đẹp, tấm nào cũng vắng người. Ảnh thế này thì ai mà chẳng chụp được, và chính điều đó làm cô thấy gờn gợn. Đến ngày thứ mười của chuyến đi, lần đầu tiên cô có cảm giác mình cần ai đó làm chứng rằng cô đã đến đây thật.\n“Xin lỗi chị, em làm phiền chị một chút, chị chụp giúp em một tấm được không ạ?”\nNgười phụ nữ đứng trước thác nước như đứng trước một người quen cũ. Chị thong thả quay lại. “Còn tùy,” chị nói, “em muốn một tấm đẹp hay một tấm thật?”\n“Không được cả hai ạ?”\n“Hiếm lắm em ạ. Nhưng mình cứ thử xem sao.”",
+      "Họ thử, và vừa thử vừa bắt chuyện, mở đầu cũng như mọi người trên đời, bao giờ cũng từ thời tiết.\n“Mình may thật chị nhỉ? Trời chẳng có gợn mây nào.”\n“Cái này thì,” chị Hà nói, “chồng chị vẫn hay bảo, trời mà xanh đến thế này là trong bụng thế nào cũng đang ủ mưu gì đấy.” Mấy chữ “vẫn hay bảo” lơ lửng giữa hai người một thoáng. Tư Tư không vờ như không nghe thấy.\n“Trước đây anh chị hay đến đây ạ?”\n“Hai mươi hai năm rồi. Năm nay ai cũng can, bảo chị đừng đi một mình. Nhưng chị nghĩ, không đi thì cũng ở nhà một mình chứ khác gì.”\nChưa đầy một tiếng sau, cái mưu kia đã ùn ùn kéo từ bên kia núi sang. Hai người co cẳng chạy, một người ba mươi tuổi, một người sáu mươi chín, vừa chạy vừa la hét như hai cô học trò trốn học, chạy một mạch vào cái cối xay cũ.",
+      "Suốt hai tiếng, mưa chảy ròng ròng qua ô cửa sổ không kính, và họ biết về nhau bao nhiêu chuyện, có những chuyện đến người nhà cũng phải nhiều năm mới biết. Rồi mưa tạnh, dứt khoát như lúc đến.\n“Mình giữ liên lạc nhé,” chị Hà nói, “chị biết, câu này ai chẳng nói. Nhưng chị thì nói là làm đấy.”\nTối đến, ảnh được gửi tới, cả thảy hai tấm. Tấm thứ nhất là thác nước, trước thác có một cô gái cười rất đẹp. Tấm thứ hai thì mờ nhòe, ánh sáng cũng dở, trong đó Tư Tư cười gập cả người, tay còn cầm ổ bánh mì phô mai bẹp dí.\nBên dưới có dòng chữ: “Tấm đầu là tấm đẹp.”"
      ],
      "C2": [
-      "Một tấm ảnh chứng minh được rằng đã có người đến đó, và người ấy chính là người không thấy trong ảnh. Xét theo tiêu chuẩn này thì suốt chuyến đi, Tư Tư e là người có bằng chứng đầy đủ nhất thế gian: chẳng tấm nào thiếu được cô, mà cũng chẳng tấm nào tìm thấy cô. Chuyện này cô vốn không bận tâm; hay phải nói là, mãi đến sáng nay cô vẫn chưa bận tâm. Sáng nay, bên thác nước, một đứa bé chỉ vào cô mà hỏi mẹ: “Thế ai chụp cho cô kia ạ?”\nThôi được. “Xin lỗi chị,” cô nói với người đứng gần nhất, một chị đi giày leo núi đỏ chót, “phiền chị cho em, nói sao nhỉ, vào ảnh một lần được không ạ?”\n“Thế thì em phải đứng xa cái mép ra,” chị nói, “trông em đứng kìa, cứ như lúc nào cũng sẵn sàng xin lỗi một tiếng rồi bước ra khỏi ảnh ấy.”",
-      "Chụp xong, chị nói: “Hôm nay trời đẹp thật.” Tư Tư đáp: “Vâng, mong là cứ đẹp mãi thế này.” Nói đến đó thì coi như đã trọn phép lịch sự. Vậy mà chẳng ai trong hai người bỏ đi. Đằng nào thì một mình thác nước cũng đã nói hộ cả phần hai người.\n“Chẳng đẹp được lâu đâu,” một lúc sau chị nói, “ba giờ sẽ có một trận mưa to. Hồi trước toàn là chồng chị báo giờ, không sai một phút, cái đầu gối anh ấy nhạy lắm.” Chị cúi nhìn đôi giày của mình. “Kể cũng lạ, chị nhớ nhất, lại là cái đầu gối ấy của anh.”\nCó những lời mà người nghe chẳng biết đáp thế nào, khi ấy thì phải làm một điều gì đó.\n“Chị có biết quanh đây chỗ nào trú mưa được không ạ?” Tư Tư hỏi. Trên đầu họ, trời xanh không một gợn mây.\n“Biết,” chị chậm rãi nói, “cái này thì chị biết.”",
-      "Cối xay ấy trăm năm nay ngoài thời gian ra thì chẳng xay thứ gì. Ba giờ tám phút, mấy giọt mưa đầu tiên gõ lên mái; đến ba giờ mười lăm, hai người phụ nữ ngồi dưới mái đã kịp cãi nhau xem sô cô la rốt cuộc phải bẻ thế nào mới đúng. Chị Hà thắng. Theo lời chị thì trong khoản “chị đúng”, chị được rèn luyện bài bản lắm, chỉ là dạo này ít dịp quá.\n“Chị gửi ảnh cho em nhé?” sau đó Tư Tư hỏi, lúc rừng cây còn nhỏ nước và chiếc xe đã bật đèn xi nhan.\n“Tấm nào? Chị chụp mười bảy tấm.”\nTrên xe, cô xem từng tấm một. Tư Tư nhìn từ phía sau, trên con đường nhỏ trong rừng. Tư Tư nhường đường cho một con ốc sên. Tư Tư cười lăn ra trên thớt đá. Thì ra, khi có ai đó ở bên, cô trông như thế này. Ở tấm cuối cùng, chị Hà đã xoay ống kính lại, để chứng minh rằng chị đã có mặt ở đó, và lần này, trong ảnh nhìn thấy chị."
+      "Một tấm ảnh chứng minh rằng đã có người đến đó, và người ấy lại chính là người không có mặt trong ảnh. Nếu tính như thế thì suốt chuyến đi này, Tư Tư e là người có nhiều bằng chứng nhất thế gian: không có cô thì chẳng có tấm nào, mà tìm cô thì tấm nào cũng chẳng thấy. Chuyện này cô vốn không bận tâm; hay đúng hơn, mãi đến sáng nay cô mới bận tâm. Sáng nay, bên thác nước, có đứa bé chỉ vào cô mà hỏi mẹ: “Thế ai chụp cho cô kia ạ?”\nThôi được. “Chị ơi,” cô nói với người đứng gần nhất, một chị đi giày leo núi đỏ chót, “chị cho em, nói sao nhỉ, vào ảnh một lần được không ạ?”\n“Thế thì em đừng nép sát mép ảnh nữa,” chị nói, “trông em đứng kìa, cứ như chỉ chực xin lỗi rồi bước ra khỏi hình ấy.”",
+      "Chụp xong, chị nói: “Hôm nay trời đẹp thật.” Tư Tư đáp: “Vâng, mong là đẹp được cả ngày.” Thế là đã đủ phép lịch sự. Vậy mà chẳng ai bỏ đi. Đằng nào thì thác nước cũng đã nói hộ phần của cả hai người.\n“Chẳng đẹp được lâu đâu,” một lúc sau chị nói, “ba giờ là mưa to đấy. Hồi trước toàn chồng chị báo giờ, không sai một phút, cái đầu gối anh ấy nhạy lắm.” Chị cúi nhìn đôi giày của mình. “Kể cũng lạ, thứ chị nhớ nhất lại là cái đầu gối ấy.”\nCó những lời mà nghe xong chẳng biết đáp thế nào. Những lúc ấy thì phải làm một điều gì đó.\n“Chị có biết quanh đây có chỗ nào trú mưa không ạ?” Tư Tư hỏi. Trên đầu họ, trời xanh không một gợn mây.\n“Biết chứ,” chị chậm rãi nói, “cái này thì chị biết.”",
+      "Trăm năm nay, cối xay ấy chẳng xay gì ngoài thời gian. Ba giờ tám phút, mấy giọt mưa đầu tiên gõ lên mái; đến ba giờ mười lăm, hai người phụ nữ bên dưới đã kịp cãi nhau xem bẻ sô cô la thế nào mới đúng. Chị Hà thắng. Theo lời chị thì cái khoản “chị nói đúng” chị luyện đã lâu lắm rồi, chỉ là dạo này ít dịp dùng.\n“Chị gửi ảnh cho em nhé?” sau đó Tư Tư hỏi, lúc rừng cây còn nhỏ nước mà xe đã bật đèn xi nhan.\n“Tấm nào? Chị chụp mười bảy tấm.”\nTrên xe, cô xem từng tấm một. Tư Tư nhìn từ phía sau, trên con đường nhỏ trong rừng. Tư Tư nhường đường cho một con ốc sên. Tư Tư cười lăn ra trên thớt đá. Thì ra, khi có ai đó ở bên, trông cô là như thế này. Đến tấm cuối cùng, chị Hà xoay ống kính lại, để làm chứng rằng chị cũng đã ở đó, và lần này, trong ảnh có chị."
      ]
     },
     "phrases": [
      [
       "不好意思 ， 能 帮 我 拍 张 照 吗 ？",
-      "Xin lỗi, chụp giúp tôi một tấm được không?"
+      "Anh/chị chụp giúp tôi một tấm được không ạ?"
      ],
      [
       "要 我 也 帮 您 拍 一 张 吗 ？",
@@ -2927,7 +2927,7 @@ LS.STORIES.push(...[
      ],
      [
       "一起 走 走 吧 ？",
-      "Mình cùng dạo nhé?"
+      "Mình đi dạo một lát nhé?"
      ],
      [
       "我们 加 个 微信 吧 ？",
@@ -2935,7 +2935,7 @@ LS.STORIES.push(...[
      ],
      [
       "保持 联系 ！",
-      "Giữ liên lạc nhé!"
+      "Mình giữ liên lạc nhé!"
      ]
     ],
     "questions": {
@@ -2964,7 +2964,7 @@ LS.STORIES.push(...[
      "B": [
       {
        "q": "怎么请别人帮你拍照？",
-       "vi": "Nhờ người khác chụp ảnh giúp thế nào?",
+       "vi": "Muốn nhờ người khác chụp ảnh giúp, bạn nói thế nào?",
        "options": [
         "我不喜欢照片。",
         "不好意思，能帮我拍张照吗？",
@@ -2974,7 +2974,7 @@ LS.STORIES.push(...[
       },
       {
        "q": "“我们加个微信吧”，是想做什么？",
-       "vi": "“我们加个微信吧” là muốn làm gì?",
+       "vi": "Nói “我们加个微信吧” là muốn làm gì?",
        "options": [
         "想买东西",
         "想以后保持联系",
@@ -2996,7 +2996,7 @@ LS.STORIES.push(...[
       },
       {
        "q": "今年的旅行对何姐来说有什么特别？",
-       "vi": "Chuyến đi năm nay có gì đặc biệt với chị Hà?",
+       "vi": "Với chị Hà, chuyến đi năm nay có gì khác mọi năm?",
        "options": [
         "第一次没有丈夫陪着来",
         "第一次看见瀑布",
