@@ -132,13 +132,26 @@ window.LS = window.LS || {};
   };
 
   /* ───────────── Text-to-speech (Web Speech API) ───────────── */
+  /* Best-sounding voices first. Neural voices (Edge "Natural", Apple "Premium"/"Enhanced"/Siri, Google) beat
+   * the plain system voices; the old synthetic ones (Eddy, Grandma, Rocko …) are only used if nothing else exists. */
+  const ROBOTIC = /^(?:eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley|albert|fred|ralph|junior|kathy)\b|espeak/i;
+  const voiceScore = (v, code) => {
+    const n = `${v.name} ${v.voiceURI}`;
+    let s = /natural|neural/i.test(n) ? 60 : /premium/i.test(n) ? 55 : /enhanced|siri/i.test(n) ? 45
+      : /^(?:helena|martin|li-?mu|yu-?shu)\b/i.test(v.name) ? 40 : /google/i.test(n) ? 35 : 20;
+    if (ROBOTIC.test(v.name)) s = 0;
+    if (v.lang.replace('_', '-').toLowerCase() === code.toLowerCase()) s += 100; // zh-CN before zh-TW and zh-HK
+    return s;
+  };
   const speech = {
     supported: 'speechSynthesis' in window,
     voicesFor(lang) {
       if (!this.supported) return [];
       const code = (LS.LANGUAGES[lang] || {}).bcp47 || lang;
       const all = speechSynthesis.getVoices();
-      return all.filter((v) => v.lang.replace('_', '-').toLowerCase().startsWith(code.slice(0, 2).toLowerCase()));
+      const mine = all.filter((v) => v.lang.replace('_', '-').toLowerCase().startsWith(code.slice(0, 2).toLowerCase()));
+      const good = mine.filter((v) => !ROBOTIC.test(v.name));
+      return (good.length ? good : mine).sort((a, b) => voiceScore(b, code) - voiceScore(a, code));
     },
     speak(text, { lang = 'de', rate = 1, voiceURI, onend, onstart } = {}) {
       if (!this.supported) return null;
@@ -146,7 +159,7 @@ window.LS = window.LS || {};
       u.lang = (LS.LANGUAGES[lang] || {}).bcp47 || lang;
       u.rate = rate;
       const voices = this.voicesFor(lang);
-      const v = voices.find((x) => x.voiceURI === voiceURI) || voices.find((x) => /google|premium|enhanced|natural/i.test(x.name)) || voices[0];
+      const v = voices.find((x) => x.voiceURI === voiceURI) || voices[0]; // sorted best first
       if (v) u.voice = v;
       if (onend) u.onend = onend;
       if (onstart) u.onstart = onstart;
