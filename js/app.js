@@ -731,11 +731,11 @@
     if (!box) return;
     box.hidden = !list.length;
     box.innerHTML = `<header><h2>Useful phrases</h2><p class="muted">From this story, ready to use today. Tap the speaker to hear one.</p></header>
-      <ul>${list.map(([t, gloss]) => `<li>
-        <button class="iconbtn sm" data-say="${esc(T.plain(t))}" title="Hear it" aria-label="Hear it">${icon('sound')}</button>
+      <ul>${list.map(([t, gloss], n) => `<li>
+        <button class="iconbtn sm" data-ph="${n}" data-say="${esc(T.plain(t))}" title="Hear it" aria-label="Hear it">${icon('sound')}</button>
         <div><p class="ph-t" translate="no" lang="${T.lang}"><span class="s" data-t="${esc(T.plain(t))}">${T.tokenize(t, null)}</span></p>
         <p class="ph-g" translate="no">${esc(gloss)}</p></div></li>`).join('')}</ul>`;
-    $$('[data-say]', box).forEach((b) => (b.onclick = () => { Audio.pause(); LS.Smart.speech.speak(b.dataset.say, { lang: T.lang, rate: set().rate, voiceURI: set().voice }); }));
+    $$('[data-say]', box).forEach((b) => (b.onclick = () => { Audio.pause(); if (Audio.phrase(+b.dataset.ph, list.length)) return; LS.Smart.speech.speak(b.dataset.say, { lang: T.lang, rate: set().rate, voiceURI: set().voice }); }));
   }
 
   /* Whole-chapter translation. Built-in stories carry a hand-written English translation;
@@ -1021,28 +1021,75 @@
   const Audio = {
     playing: false, idx: 0, token: 0,
     sentences: () => $$('#text .s'),
+    /* Built-in Chinese stories have recorded voices (js/data/audio-zh.js); everything else uses the device's own. */
+    track(part, count) {
+      const b = R.book;
+      if (!b || b.kind !== 'story' || !b.base || R.ch !== 0 || set().recorded === false || this.failed) return null;
+      const t = (((LS.AUDIO || {})[b.lang] || {})[b.base] || {})[part];
+      return t && t.length === count + 1 ? { src: `assets/audio/${b.lang}/${b.base}-${part}.m4a?v=${LS.AUDIO.v || 1}`, t } : null;
+    },
+    rec() { return this.track(R.level, this.sentences().length); },
+    /* Play the recording from one time to another; tick runs while it plays, done at the end. */
+    playFile(tk, from, to, { rate = 1, tick, done }) {
+      const el = this.el || (this.el = document.createElement('audio'));
+      clearInterval(this.timer);
+      const run = (this.run = {}); // a newer call takes over
+      const go = () => { if (this.run === run) { el.currentTime = from; el.playbackRate = rate; } };
+      if (el.dataset.src !== tk.src) { el.dataset.src = tk.src; el.src = tk.src; }
+      el.preservesPitch = true;
+      if (el.readyState >= 1) go(); else el.addEventListener('loadedmetadata', go, { once: true });
+      const fail = () => {
+        if (this.run !== run) return;
+        this.halt(); this.failed = true; // no connection or no file: carry on with the device's voice
+        if (this.playing) { this.dock(); this.say(this.idx); }
+      };
+      el.onerror = fail;
+      const p = el.play();
+      if (p) p.catch((e) => { if (e.name !== 'AbortError') fail(); });
+      this.timer = setInterval(() => {
+        if (this.run !== run || el.readyState < 2 || el.seeking) return;
+        if (el.ended || el.currentTime >= to) { this.halt(); if (done) done(); } else if (tick) tick(el.currentTime);
+      }, 60);
+    },
+    halt() { clearInterval(this.timer); this.run = null; if (this.el) this.el.pause(); },
+    phrase(n, count) {
+      const tk = this.track('ph', count);
+      if (!tk) return false;
+      LS.Smart.speech.cancel();
+      this.playFile(tk, tk.t[n], tk.t[n + 1] - (n === count - 1 ? 0 : 0.35), { rate: set().recRate || 1 });
+      return true;
+    },
     dock() {
       const d = $('#audio-dock');
-      if (!LS.Smart.speech.supported) { LS.toast('Read-aloud isn’t supported in this browser.'); return null; }
+      const tk = this.rec(), hasRec = !!tk || !!(set().recorded === false && !this.failed && R.book && R.book.base && ((LS.AUDIO || {})[R.book.lang] || {})[R.book.base]);
+      if (!tk && !LS.Smart.speech.supported) { LS.toast('Read-aloud isn’t supported in this browser.'); return null; }
       const lang = (R.book && R.book.lang) || set().learn;
       const voices = LS.Smart.speech.voicesFor(lang);
+      const rate = tk ? set().recRate || 1 : +set().rate;
+      const picked = tk ? 'recorded' : set().voice;
       d.innerHTML = `
         <button class="iconbtn" data-a="prev" title="Previous sentence">${icon('prev')}</button>
         <button class="iconbtn big" data-a="play" title="Play / pause">${icon(this.playing ? 'pause' : 'play')}</button>
         <button class="iconbtn" data-a="next" title="Next sentence">${icon('next')}</button>
-        <div class="a-info"><strong>Read aloud</strong> ${badge('live', 'Your device’s own text-to-speech voices')}<span class="a-pos"></span></div>
-        <label class="a-rate">Speed <select data-a="rate">${[0.6, 0.75, 0.9, 1, 1.15, 1.3].map((r) => `<option value="${r}" ${+set().rate === r ? 'selected' : ''}>${r}×</option>`).join('')}</select></label>
-        ${voices.length > 1 ? `<select data-a="voice" class="a-voice" aria-label="Voice">${voices.map((v) => `<option value="${esc(v.voiceURI)}" ${v.voiceURI === set().voice ? 'selected' : ''}>${esc(v.name)}</option>`).join('')}</select>` : ''}
+        <div class="a-info"><strong>Read aloud</strong> ${badge('live', tk ? 'Recorded voices, one for each character' : 'Your device’s own text-to-speech voices')}<span class="a-pos"></span></div>
+        <label class="a-rate">Speed <select data-a="rate">${[0.6, 0.75, 0.9, 1, 1.15, 1.3].map((r) => `<option value="${r}" ${rate === r ? 'selected' : ''}>${r}×</option>`).join('')}</select></label>
+        ${voices.length + (hasRec ? 1 : 0) > 1 ? `<select data-a="voice" class="a-voice" aria-label="Voice">${hasRec ? `<option value="recorded" ${tk ? 'selected' : ''}>Story voices</option>` : ''}${voices.map((v) => `<option value="${esc(v.voiceURI)}" ${v.voiceURI === picked ? 'selected' : ''}>${esc(v.name)}</option>`).join('')}</select>` : ''}
         <button class="iconbtn" data-a="close" title="Close">${icon('x')}</button>`;
-      if (!voices.length) LS.toast(`No ${langName(lang)} voice is installed on this device — using the default voice.`, 4000);
+      if (!tk && !voices.length) LS.toast(`No ${langName(lang)} voice is installed on this device — using the default voice.`, 4000);
       d.classList.add('open');
       $('[data-a="play"]', d).onclick = () => (this.playing ? this.pause() : this.play());
       $('[data-a="prev"]', d).onclick = () => this.jump(-1);
       $('[data-a="next"]', d).onclick = () => this.jump(1);
       $('[data-a="close"]', d).onclick = () => this.stop(true);
-      $('[data-a="rate"]', d).onchange = (e) => { S.setting('rate', +e.target.value); if (this.playing) this.say(this.idx); };
+      $('[data-a="rate"]', d).onchange = (e) => { S.setting(this.rec() ? 'recRate' : 'rate', +e.target.value); if (this.playing) this.say(this.idx); };
       const vs = $('[data-a="voice"]', d);
-      if (vs) vs.onchange = (e) => { S.setting('voice', e.target.value); if (this.playing) this.say(this.idx); };
+      if (vs) vs.onchange = (e) => {
+        const r = e.target.value === 'recorded';
+        S.setting('recorded', r);
+        if (!r) S.setting('voice', e.target.value);
+        this.dock(); // the two kinds of voice keep their own speed
+        if (this.playing) this.say(this.idx); else this.mark();
+      };
       return d;
     },
     toggle() {
@@ -1055,9 +1102,9 @@
       return Math.max(0, i);
     },
     play() { this.playing = true; this.say(this.idx); this.ui(); },
-    pause() { this.playing = false; this.token++; LS.Smart.speech.cancel(); this.ui(); },
+    pause() { this.playing = false; this.token++; this.halt(); LS.Smart.speech.cancel(); this.ui(); },
     stop(close) {
-      this.playing = false; this.token++; LS.Smart.speech.cancel();
+      this.playing = false; this.token++; this.halt(); LS.Smart.speech.cancel();
       $$('.s.speaking').forEach((s) => s.classList.remove('speaking'));
       if (close !== false) $('#audio-dock').classList.remove('open');
       this.ui();
@@ -1079,7 +1126,20 @@
       if (i >= ss.length) { this.stop(false); this.idx = 0; LS.toast('Finished reading this chapter aloud.'); return; }
       const tok = ++this.token;
       LS.Smart.speech.cancel();
-      this.idx = i; this.mark();
+      this.idx = i; this.mark(); this.halt();
+      const tk = this.rec();
+      if (tk) { // one continuous recording: the highlight follows the voice
+        this.playFile(tk, tk.t[i], tk.t[ss.length] - 0.05, {
+          rate: set().recRate || 1,
+          tick: (now) => {
+            let k = this.idx;
+            while (k + 1 < ss.length && now >= tk.t[k + 1] - 0.03) k++;
+            if (k !== this.idx) { this.idx = k; this.mark(); }
+          },
+          done: () => { if (tok === this.token && this.playing) this.say(ss.length); },
+        });
+        return;
+      }
       let started = false;
       const t0 = Date.now();
       LS.Smart.speech.speak(ss[i].dataset.t || ss[i].textContent, {
@@ -1501,7 +1561,7 @@
       ['live', 'Compare levels', 'Word-level differences computed in your browser.'],
       ['live', 'Tap a word', `Offline learner dictionary (${LS.Smart.dictLookup ? 'about 2,500 words' : ''}) with grammar notes. ${tr ? 'Your browser’s built-in translator is available and fills gaps.' : 'Chrome’s built-in translator (when available) fills gaps; otherwise you get a Wiktionary link.'}`],
       ['live', 'Explanation language', tr ? 'Glosses are translated on-device into your explanation language.' : 'Non-English explanations need a browser with a built-in translator, or an AI service; otherwise English is shown.'],
-      ['live', 'Read aloud', 'Your device’s own voices (Web Speech API): play, pause, speed, sentence highlighting.'],
+      ['live', 'Read aloud', 'Chinese stories: recorded voices, one for each character. Everything else: your device’s own voices (Web Speech API).'],
       ['live', 'Vocabulary, flashcards, progress', 'Saved in this browser only (localStorage). Export as CSV.'],
       ['live', 'Book scanner & image upload', 'Text recognition with Tesseract.js, running in your browser.'],
       ['live', 'PDF, EPUB, TXT upload', 'pdf.js and JSZip, running in your browser. Scanned PDFs without a text layer are not supported.'],

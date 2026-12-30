@@ -449,6 +449,9 @@ main { max-width: 1180px; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 2.5rem) 6r
   .audio-dock { border-radius: 20px; flex-wrap: wrap; justify-content: center; width: calc(100vw - 24px); }
   .a-info { min-width: 0; flex: 1; }
   .a-voice { display: none; }
+  .a-info strong { white-space: nowrap; }
+  .a-info .badge { display: none; }
+  .a-rate { font-size: 0; }
   .celebrate { flex-direction: column; text-align: center; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
