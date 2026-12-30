@@ -1067,7 +1067,10 @@
       const voices = LS.Smart.speech.voicesFor(lang);
       const rate = tk ? set().recRate || 1 : +set().rate;
       const picked = tk ? 'recorded' : set().voice;
+      const mmss = (x) => `${Math.floor(x / 60)}:${String(Math.floor(x % 60)).padStart(2, '0')}`;
+      const len = tk ? tk.t[tk.t.length - 1] : 0;
       d.innerHTML = `
+        ${tk ? `<div class="a-seek"><span class="a-now">0:00</span><input type="range" data-a="seek" min="0" max="${len}" step="0.1" value="0" aria-label="Position in the story"><span>${mmss(len)}</span></div>` : ''}
         <button class="iconbtn" data-a="prev" title="Previous sentence">${icon('prev')}</button>
         <button class="iconbtn big" data-a="play" title="Play / pause">${icon(this.playing ? 'pause' : 'play')}</button>
         <button class="iconbtn" data-a="next" title="Next sentence">${icon('next')}</button>
@@ -1077,11 +1080,35 @@
         <button class="iconbtn" data-a="close" title="Close">${icon('x')}</button>`;
       if (!tk && !voices.length) LS.toast(`No ${langName(lang)} voice is installed on this device — using the default voice.`, 4000);
       d.classList.add('open');
+      const seek = $('[data-a="seek"]', d);
+      this.showTime = !seek ? null : (x) => {
+        seek.value = x;
+        seek.style.setProperty('--p', `${(x / len) * 100}%`);
+        seek.setAttribute('aria-valuetext', mmss(x));
+        $('.a-now', d).textContent = mmss(x);
+      };
+      this.dragging = false;
+      if (seek) {
+        // Drag back and forth at any time, playing or paused: the highlight follows, the voice continues on release.
+        seek.oninput = () => {
+          this.dragging = true;
+          const x = +seek.value;
+          this.showTime(x);
+          const k = this.sentenceAt(tk, x);
+          if (k !== this.idx) { this.idx = k; this.mark(true); }
+        };
+        seek.onchange = () => {
+          this.dragging = false;
+          const x = Math.min(+seek.value, len - 0.3);
+          this.at = x; this.idx = this.sentenceAt(tk, x); this.mark(true);
+          if (this.playing) this.say(this.idx, x);
+        };
+      }
       $('[data-a="play"]', d).onclick = () => (this.playing ? this.pause() : this.play());
       $('[data-a="prev"]', d).onclick = () => this.jump(-1);
       $('[data-a="next"]', d).onclick = () => this.jump(1);
       $('[data-a="close"]', d).onclick = () => this.stop(true);
-      $('[data-a="rate"]', d).onchange = (e) => { S.setting(this.rec() ? 'recRate' : 'rate', +e.target.value); if (this.playing) this.say(this.idx); };
+      $('[data-a="rate"]', d).onchange = (e) => { S.setting(this.rec() ? 'recRate' : 'rate', +e.target.value); if (this.playing) this.say(this.idx, this.now()); };
       const vs = $('[data-a="voice"]', d);
       if (vs) vs.onchange = (e) => {
         const r = e.target.value === 'recorded';
@@ -1093,7 +1120,7 @@
       return d;
     },
     toggle() {
-      if (!$('#audio-dock').classList.contains('open')) { if (!this.dock()) return; this.idx = this.firstVisible(); this.play(); }
+      if (!$('#audio-dock').classList.contains('open')) { if (!this.dock()) return; this.idx = this.firstVisible(); this.at = null; this.play(); }
       else this.playing ? this.pause() : this.play();
     },
     firstVisible() {
@@ -1101,40 +1128,47 @@
       const i = this.sentences().findIndex((s) => s.getBoundingClientRect().bottom > top);
       return Math.max(0, i);
     },
-    play() { this.playing = true; this.say(this.idx); this.ui(); },
-    pause() { this.playing = false; this.token++; this.halt(); LS.Smart.speech.cancel(); this.ui(); },
+    sentenceAt(tk, x) { let k = 0; while (k + 2 < tk.t.length && x >= tk.t[k + 1] - 0.03) k++; return k; },
+    /* Where the recording is right now, or null with a device voice. */
+    now() { return this.run && this.rec() && this.el ? this.el.currentTime : null; },
+    play() { this.playing = true; this.say(this.idx, this.at); this.ui(); },
+    pause() { if (this.playing) this.at = this.now(); this.playing = false; this.token++; this.halt(); LS.Smart.speech.cancel(); this.ui(); },
     stop(close) {
-      this.playing = false; this.token++; this.halt(); LS.Smart.speech.cancel();
+      this.playing = false; this.token++; this.halt(); LS.Smart.speech.cancel(); this.at = null;
       $$('.s.speaking').forEach((s) => s.classList.remove('speaking'));
       if (close !== false) $('#audio-dock').classList.remove('open');
       this.ui();
     },
-    jump(d) { this.idx = Math.max(0, Math.min(this.sentences().length - 1, this.idx + d)); if (this.playing) this.say(this.idx); else this.mark(); },
-    mark() {
+    jump(d) { this.idx = Math.max(0, Math.min(this.sentences().length - 1, this.idx + d)); this.at = null; if (this.playing) this.say(this.idx); else this.mark(); },
+    mark(keepTime) {
       const ss = this.sentences();
       ss.forEach((s, i) => s.classList.toggle('speaking', i === this.idx));
       const el = ss[this.idx];
       if (el) {
         const r = el.getBoundingClientRect();
-        if (r.top < TOP() || r.bottom > window.innerHeight - 110) window.scrollTo({ top: window.scrollY + r.top - window.innerHeight / 3, behavior: 'smooth' });
+        if (r.top < TOP() || r.bottom > window.innerHeight - $('#audio-dock').offsetHeight - 30) window.scrollTo({ top: window.scrollY + r.top - window.innerHeight / 3, behavior: 'smooth' });
       }
+      const tk = !keepTime && this.showTime && this.rec();
+      if (tk) this.showTime(this.at ?? tk.t[this.idx]);
       const pos = $('.a-pos');
       if (pos) pos.textContent = `Sentence ${this.idx + 1} of ${ss.length}`;
     },
-    say(i) {
+    /* Read from sentence i; with a recording, optionally from an exact time inside it. */
+    say(i, at = null) {
       const ss = this.sentences();
-      if (i >= ss.length) { this.stop(false); this.idx = 0; LS.toast('Finished reading this chapter aloud.'); return; }
+      if (i >= ss.length) { this.stop(false); this.idx = 0; if (this.showTime) this.showTime(0); LS.toast('Finished reading this chapter aloud.'); return; }
       const tok = ++this.token;
       LS.Smart.speech.cancel();
-      this.idx = i; this.mark(); this.halt();
+      this.idx = i; this.at = at; this.mark(); this.at = null; this.halt();
       const tk = this.rec();
       if (tk) { // one continuous recording: the highlight follows the voice
-        this.playFile(tk, tk.t[i], tk.t[ss.length] - 0.05, {
+        this.playFile(tk, at ?? tk.t[i], tk.t[ss.length] - 0.05, {
           rate: set().recRate || 1,
           tick: (now) => {
-            let k = this.idx;
-            while (k + 1 < ss.length && now >= tk.t[k + 1] - 0.03) k++;
-            if (k !== this.idx) { this.idx = k; this.mark(); }
+            if (this.dragging) return;
+            if (this.showTime) this.showTime(now);
+            const k = this.sentenceAt(tk, now);
+            if (k !== this.idx) { this.idx = k; this.mark(true); }
           },
           done: () => { if (tok === this.token && this.playing) this.say(ss.length); },
         });

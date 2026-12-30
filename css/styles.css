@@ -319,6 +319,18 @@ main { max-width: 1180px; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 2.5rem) 6r
 .audio-dock.open { transform: translate(-50%, 0); }
 .audio-dock .ic { fill: currentColor; }
 .audio-dock [data-a="close"] .ic { fill: none; }
+.audio-dock:has(.a-seek) { border-radius: 22px; flex-wrap: wrap; justify-content: center; width: min(640px, calc(100vw - 24px)); row-gap: 0.1rem; }
+.audio-dock:has(.a-seek) .a-info { flex: 1; }
+.a-seek { flex: 0 0 100%; display: flex; align-items: center; gap: 0.6rem; padding: 0 0.5rem; color: var(--muted); font-size: 0.74rem; font-variant-numeric: tabular-nums; }
+.a-seek input { flex: 1; min-width: 0; height: 28px; margin: 0; padding: 0; border: 0; background: none; -webkit-appearance: none; appearance: none; cursor: pointer; touch-action: none; }
+.a-seek input::-webkit-slider-runnable-track { height: 5px; border-radius: 9px; background: linear-gradient(to right, #b8634f var(--p, 0%), rgba(59, 50, 41, 0.15) var(--p, 0%)); }
+.a-seek input::-moz-range-track { height: 5px; border-radius: 9px; background: linear-gradient(to right, #b8634f var(--p, 0%), rgba(59, 50, 41, 0.15) var(--p, 0%)); }
+.a-seek input::-webkit-slider-thumb { -webkit-appearance: none; width: 18px; height: 18px; margin-top: -6.5px; border-radius: 50%; background: #b8634f; border: 3px solid var(--card); box-shadow: 0 1px 4px rgba(59, 50, 41, 0.35); }
+.a-seek input::-moz-range-thumb { width: 13px; height: 13px; border-radius: 50%; background: #b8634f; border: 3px solid var(--card); box-shadow: 0 1px 4px rgba(59, 50, 41, 0.35); }
+.a-seek input, .a-seek input:focus, .a-seek input:focus-visible { outline: none; box-shadow: none; border: 0; }
+.a-seek input:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 4px rgba(184, 99, 79, 0.28); }
+.a-seek input:focus-visible::-moz-range-thumb { box-shadow: 0 0 0 4px rgba(184, 99, 79, 0.28); }
+.a-info .badge { align-self: flex-start; }
 .a-info { display: flex; flex-direction: column; padding: 0 0.4rem; min-width: 120px; }
 .a-info strong { display: flex; gap: 0.4rem; align-items: center; }
 .a-pos { color: var(--muted); font-size: 0.74rem; }

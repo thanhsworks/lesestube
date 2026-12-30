@@ -73,7 +73,7 @@
     'Questions for your own books are generated automatically. Without an AI service this is a simple gap-fill from the text.': 'Câu hỏi cho sách của bạn được tạo tự động. Nếu không có dịch vụ AI, đây chỉ là bài điền từ đơn giản.',
     'Retake': 'Làm lại', 'Next chapter': 'Chương tiếp', 'Original': 'Nguyên bản',
     // read aloud
-    'Pause': 'Tạm dừng', 'Read aloud': 'Đọc to', 'Read aloud controls': 'Điều khiển đọc to', 'Speed': 'Tốc độ', 'Voice': 'Giọng đọc',
+    'Pause': 'Tạm dừng', 'Position in the story': 'Vị trí trong truyện', 'Read aloud': 'Đọc to', 'Read aloud controls': 'Điều khiển đọc to', 'Speed': 'Tốc độ', 'Voice': 'Giọng đọc',
     'Previous sentence': 'Câu trước', 'Play / pause': 'Phát / tạm dừng', 'Next sentence': 'Câu sau',
     'Recorded voices, one for each character': 'Giọng thu sẵn, mỗi nhân vật một giọng', 'Story voices': 'Giọng kể chuyện',
     'Your device’s own text-to-speech voices': 'Giọng đọc có sẵn trên thiết bị của bạn',
